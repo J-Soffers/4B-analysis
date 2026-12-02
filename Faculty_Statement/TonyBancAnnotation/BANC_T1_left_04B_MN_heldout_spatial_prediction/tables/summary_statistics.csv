@@ -1,0 +1,7 @@
+metric,value
+connected_mean_overlap,0.1606668339879726
+unconnected_mean_overlap,0.05036433854872544
+connected_vs_unconnected_MW_p,0.0
+connected_strength_spearman_rho,0.46948083412549274
+connected_strength_spearman_p,2.3681054896056918e-67
+median_within_04B_rho,0.5451020666878953

@@ -1,0 +1,99 @@
+segment,source_type,left_instances,right_instances,left_total_synapses,right_total_synapses,left_top_MN,right_top_MN,LR_cosine_similarity
+T1,IN04B047,1,1,87,66,Tergopleural/Pleural promotor MN,Tergopleural/Pleural promotor MN,1.0
+T1,IN04B015,3,3,941,840,Sternal anterior rotator MN,Sternal anterior rotator MN,0.9985508873834985
+T1,IN04B081,4,5,424,1002,Sternal anterior rotator MN,Sternal anterior rotator MN,0.9866532176399843
+T1,AN04B004,1,1,60,71,Fe reductor MN,Fe reductor MN,0.9748601854008316
+T1,IN04B101,4,4,430,292,Tergopleural/Pleural promotor MN,Tergopleural/Pleural promotor MN,0.9715983233501926
+T1,IN04B034,1,2,122,205,Tergopleural/Pleural promotor MN,Tergopleural/Pleural promotor MN,0.9680088940580887
+T1,IN04B086,1,1,162,201,Tergopleural/Pleural promotor MN,Tergopleural/Pleural promotor MN,0.9593561755286991
+T1,IN04B038,1,1,145,177,Tergopleural/Pleural promotor MN,Fe reductor MN,0.9195074689415641
+T1,IN04B073,2,1,209,109,Tergopleural/Pleural promotor MN,Tergopleural/Pleural promotor MN,0.8905745295346672
+T1,IN04B039,1,1,72,110,Tergopleural/Pleural promotor MN,Tergopleural/Pleural promotor MN,0.8662144710415035
+T1,IN04B094,5,1,316,36,Tergopleural/Pleural promotor MN,Tergopleural/Pleural promotor MN,0.852410434706707
+T1,IN04B078,3,2,86,104,Fe reductor MN,Acc. ti flexor MN,0.7959563715005448
+T1,IN04B100,3,4,200,116,Fe reductor MN,Fe reductor MN,0.7870873988890094
+T1,IN04B031,3,2,427,333,Ti extensor MN,Ti extensor MN,0.7703095757490923
+T1,IN04B091,3,3,228,165,Acc. ti flexor MN,Ti flexor MN,0.7098575503956289
+T1,IN04B019,1,2,73,155,Tergopleural/Pleural promotor MN,Ti extensor MN,0.6685715136047736
+T1,AN04B001,1,1,146,102,Tr extensor MN,Sternotrochanter MN,0.6661440015055216
+T1,IN04B085,2,2,369,437,Tr flexor MN,Ti extensor MN,0.5709194556238293
+T1,IN04B053,1,1,31,35,Tergopleural/Pleural promotor MN,Ti extensor MN,0.564401987802168
+T1,IN04B069,1,1,49,140,Tr flexor MN,Ti extensor MN,0.5237321387308815
+T1,IN04B098,2,3,175,306,Tergotr. MN,Ti extensor MN,0.33948402131879846
+T1,IN04B020,1,1,66,101,Pleural remotor/abductor MN,Sternal posterior rotator MN,0.328960638480845
+T1,IN04B093,2,2,103,227,Tergotr. MN,Ti flexor MN,0.24020509354328512
+T1,IN04B102,2,4,193,636,Tergotr. MN,Ti flexor MN,0.20596676918939527
+T1,IN04B097,1,1,61,63,Tergotr. MN,Ti extensor MN,0.1423018350719442
+T1,IN04B111,1,2,38,217,Fe reductor MN,Sternal posterior rotator MN,0.11402270775811325
+T1,IN04B104,1,1,172,161,Tergotr. MN,Ti extensor MN,0.08757851897674654
+T1,IN04B050,2,2,111,94,Tergotr. MN,Ti extensor MN,0.07065333634966355
+T1,IN04B041,2,3,21,49,Sternotrochanter MN,Ti extensor MN,0.0
+T1,IN04B070,2,2,66,194,Tergotr. MN,Ti extensor MN,0.0
+T1,IN04B067,2,2,64,39,Sternotrochanter MN,Acc. ti flexor MN,0.0
+T1,IN04B066,1,2,13,109,Tergotr. MN,Ti extensor MN,0.0
+T1,IN04B092,1,2,86,140,Tergotr. MN,Ti extensor MN,0.0
+T2,IN04B109,1,1,22,10,Ti flexor MN,Ti flexor MN,1.0
+T2,IN04B049,2,3,72,110,Ti extensor MN,Ti extensor MN,1.0
+T2,IN04B027,2,4,298,363,Ti extensor MN,Ti extensor MN,0.9989613004907266
+T2,IN04B011,3,1,144,41,Ti extensor MN,Ti extensor MN,0.9333456062030596
+T2,IN04B031,1,1,105,160,Ti extensor MN,Ti extensor MN,0.9224473377429687
+T2,IN04B006,1,1,215,159,MNwm35,MNwm35,0.9168813651085539
+T2,IN04B055,2,1,192,213,Ti extensor MN,Tr flexor MN,0.9012764427397879
+T2,AN04B001,1,1,353,301,Sternotrochanter MN,Sternotrochanter MN,0.8851958416704673
+T2,IN04B089,1,1,131,77,Ti flexor MN,Ti flexor MN,0.8430286669682447
+T2,IN04B102,1,3,170,422,Ti flexor MN,Ti flexor MN,0.838372067048557
+T2,IN04B106,1,1,80,43,Sternal anterior rotator MN,Sternal anterior rotator MN,0.7840458244617614
+T2,IN04B097,2,2,242,139,Ti flexor MN,Ti flexor MN,0.7476261296685729
+T2,IN04B074,2,2,366,274,Sternal anterior rotator MN,Sternal anterior rotator MN,0.7048130371001105
+T2,IN04B081,4,5,540,686,Sternal anterior rotator MN,Sternal anterior rotator MN,0.6895493060871015
+T2,IN04B062,3,2,135,335,Ti extensor MN,Ti extensor MN,0.672879275816727
+T2,IN04B008,1,1,185,185,Sternal anterior rotator MN,Ti extensor MN,0.650215054110562
+T2,IN04B056,1,1,52,72,Ti extensor MN,Ti extensor MN,0.6178325105793445
+T2,IN04B025,1,1,25,45,Tr extensor MN,MNml79,0.563064398266232
+T2,IN04B057,2,2,85,49,Tr extensor MN,MNml79,0.5193859361439152
+T2,IN04B036,5,4,155,215,Ti extensor MN,Acc. ti flexor MN,0.5060624581668717
+T2,IN04B035,1,1,84,96,Tr extensor MN,Sternotrochanter MN,0.503908352306221
+T2,IN04B046,2,2,168,268,Tr extensor MN,Sternotrochanter MN,0.4725202794101745
+T2,IN04B058,1,1,72,54,Sternal adductor MN,iii1 MN,0.44718162678173656
+T2,IN04B108,3,2,213,116,Sternal anterior rotator MN,Acc. ti flexor MN,0.375779069617205
+T2,IN04B033,2,2,58,89,Tr extensor MN,Sternotrochanter MN,0.24032497494417818
+T2,IN04B071,4,3,336,559,Ti flexor MN,Acc. ti flexor MN,0.18894395907340458
+T2,IN04B026,1,1,80,103,Tr extensor MN,Sternotrochanter MN,0.1646814727503185
+T2,IN04B092,1,1,149,177,Tr extensor MN,Sternotrochanter MN,0.1022150845898758
+T2,IN04B103,4,4,264,295,Tr extensor MN,Sternotrochanter MN,0.03614787669356059
+T2,IN04B082,2,1,30,12,MNml81,Ti extensor MN,0.0
+T2,IN04B090,2,2,21,28,Ti extensor MN,Pleural remotor/abductor MN,0.0
+T2,IN04B084,2,3,26,63,Tr extensor MN,Pleural remotor/abductor MN,0.0
+T2,IN04B100,2,1,49,19,Ti extensor MN,Acc. ti flexor MN,0.0
+T2,IN04B104,2,1,111,105,Tr extensor MN,Sternotrochanter MN,0.0
+T3,IN04B037,1,3,128,337,Ti extensor MN,Ti extensor MN,0.9972486980904635
+T3,IN04B031,1,3,131,317,Ti extensor MN,Ti extensor MN,0.9958249045631323
+T3,IN04B062,2,1,192,102,Ti extensor MN,Ti extensor MN,0.9923136384997125
+T3,IN04B088,2,2,80,109,Pleural remotor/abductor MN,Pleural remotor/abductor MN,0.9875297847602427
+T3,IN04B078,2,2,101,79,Ti extensor MN,Ti extensor MN,0.9770658582491499
+T3,IN04B068,7,7,551,516,Ti extensor MN,Ti extensor MN,0.9676058314457076
+T3,IN04B044,3,2,353,151,Ti extensor MN,Ti extensor MN,0.9657095775336262
+T3,IN04B004,2,1,27,55,Tr flexor MN,Tr flexor MN,0.9591694577560163
+T3,IN04B063,3,2,461,158,Ti extensor MN,Ti extensor MN,0.9486709264194053
+T3,IN04B029,3,3,98,63,Ti extensor MN,Ti extensor MN,0.8989888800677919
+T3,IN04B022,2,1,286,40,ltm1-tibia MN,ltm1-tibia MN,0.8679862266607085
+T3,IN04B100,2,2,328,84,Ti extensor MN,Ti extensor MN,0.8191859252191273
+T3,IN04B092,1,1,168,71,Pleural remotor/abductor MN,Pleural remotor/abductor MN,0.7972144624044246
+T3,IN04B074,7,8,865,551,Sternal anterior rotator MN,Sternal anterior rotator MN,0.7897694459675489
+T3,IN04B008,1,1,129,97,Ti extensor MN,Sternotrochanter MN,0.7726023681000104
+T3,IN04B075,1,2,54,106,Ti extensor MN,Ti extensor MN,0.7583167199710228
+T3,IN04B005,1,1,28,26,Ti extensor MN,MNhl67,0.6507913734559686
+T3,IN04B054,5,4,345,155,Sternal anterior rotator MN,Sternotrochanter MN,0.568820488087881
+T3,IN04B110,3,2,203,224,MNhl02,Sternotrochanter MN,0.5598848721580726
+T3,IN04B001,1,1,455,306,Tr extensor MN,Sternotrochanter MN,0.4554351854042231
+T3,IN04B042,1,1,176,124,Ti extensor MN,MNhl67,0.4083733090827678
+T3,IN04B096,2,2,71,27,Pleural remotor/abductor MN,Sternotrochanter MN,0.4047464552619432
+T3,IN04B114,4,2,292,131,Sternal anterior rotator MN,MNhl68,0.3940586124540977
+T3,IN04B043,2,3,384,419,MNhl02,MNhl68,0.3094090215373397
+T3,IN04B007,1,1,90,97,Pleural remotor/abductor MN,Tr flexor MN,0.27668919453717167
+T3,IN04B105,3,3,340,287,Ti flexor MN,MNhl68,0.19673976047981095
+T3,IN04B080,2,2,203,117,Sternal anterior rotator MN,Tr flexor MN,0.1583534114561355
+T3,IN04B052,1,1,218,214,MNhl02,MNhl67,0.09759620427913109
+T3,IN04B107,4,4,561,563,Ti flexor MN,MNhl68,0.06606105673966553
+T3,IN04B064,2,1,97,21,Pleural remotor/abductor MN,MNhl65,0.0
+T3,IN04B095,1,1,75,63,Ti flexor MN,MNhl68,0.0

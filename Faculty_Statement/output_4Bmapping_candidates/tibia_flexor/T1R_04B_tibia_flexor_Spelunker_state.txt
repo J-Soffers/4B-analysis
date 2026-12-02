@@ -1,0 +1,518 @@
+{
+  "layout": "xy-3d",
+  "dimensions": {
+    "x": [
+      4e-09,
+      "m"
+    ],
+    "y": [
+      4e-09,
+      "m"
+    ],
+    "z": [
+      4.5e-08,
+      "m"
+    ]
+  },
+  "crossSectionScale": 1.0,
+  "projectionScale": 50000.0,
+  "showSlices": false,
+  "layers": [
+    {
+      "type": "image",
+      "source": [
+        {
+          "url": "precomputed://gs://seunglab_lee_fly_cns_001_alignment/aligned/v0",
+          "transform": {
+            "outputDimensions": {
+              "x": [
+                4e-09,
+                "m"
+              ],
+              "y": [
+                4e-09,
+                "m"
+              ],
+              "z": [
+                4.5e-08,
+                "m"
+              ]
+            }
+          },
+          "subsources": {},
+          "enableDefaultSubsources": true
+        }
+      ],
+      "name": "banc"
+    },
+    {
+      "type": "segmentation",
+      "source": [
+        {
+          "url": "gs://lee-lab_brain-and-nerve-cord-fly-connectome/region_outlines/|neuroglancer-precomputed:",
+          "transform": {
+            "outputDimensions": {
+              "x": [
+                4e-09,
+                "m"
+              ],
+              "y": [
+                4e-09,
+                "m"
+              ],
+              "z": [
+                4.5e-08,
+                "m"
+              ]
+            }
+          },
+          "subsources": {},
+          "enableDefaultSubsources": true
+        }
+      ],
+      "segments": [
+        "1",
+        "3"
+      ],
+      "selectedAlpha": 0.2,
+      "notSelectedAlpha": 0.0,
+      "objectAlpha": 0.05,
+      "segmentColors": {
+        "1": "#2A7FFF",
+        "3": "#D343D6"
+      },
+      "meshSilhouetteRendering": 0.0,
+      "pick": true,
+      "name": "reg"
+    },
+    {
+      "type": "segmentation",
+      "source": [
+        {
+          "url": "graphene://middleauth+https://cave.fanc-fly.com/segmentation/table/wclee_fly_cns_001",
+          "transform": {
+            "outputDimensions": {
+              "x": [
+                4e-09,
+                "m"
+              ],
+              "y": [
+                4e-09,
+                "m"
+              ],
+              "z": [
+                4.5e-08,
+                "m"
+              ]
+            }
+          },
+          "subsources": {},
+          "enableDefaultSubsources": true
+        }
+      ],
+      "segments": [
+        "!720575941567220270",
+        "!720575941470382347",
+        "!720575941559933455",
+        "!720575941514758755"
+      ],
+      "selectedAlpha": 0.2,
+      "notSelectedAlpha": 0.0,
+      "objectAlpha": 0.9,
+      "segmentColors": {},
+      "meshSilhouetteRendering": 0.0,
+      "pick": true,
+      "name": "T1R_tibia_flexor_rank01-04"
+    },
+    {
+      "type": "segmentation",
+      "source": [
+        {
+          "url": "graphene://middleauth+https://cave.fanc-fly.com/segmentation/table/wclee_fly_cns_001",
+          "transform": {
+            "outputDimensions": {
+              "x": [
+                4e-09,
+                "m"
+              ],
+              "y": [
+                4e-09,
+                "m"
+              ],
+              "z": [
+                4.5e-08,
+                "m"
+              ]
+            }
+          },
+          "subsources": {},
+          "enableDefaultSubsources": true
+        }
+      ],
+      "segments": [
+        "!720575941563363638",
+        "!720575941473178208",
+        "!720575941514624355",
+        "!720575941557451502"
+      ],
+      "selectedAlpha": 0.2,
+      "notSelectedAlpha": 0.0,
+      "objectAlpha": 0.9,
+      "segmentColors": {},
+      "meshSilhouetteRendering": 0.0,
+      "pick": true,
+      "name": "T1R_tibia_flexor_rank05-08"
+    },
+    {
+      "type": "segmentation",
+      "source": [
+        {
+          "url": "graphene://middleauth+https://cave.fanc-fly.com/segmentation/table/wclee_fly_cns_001",
+          "transform": {
+            "outputDimensions": {
+              "x": [
+                4e-09,
+                "m"
+              ],
+              "y": [
+                4e-09,
+                "m"
+              ],
+              "z": [
+                4.5e-08,
+                "m"
+              ]
+            }
+          },
+          "subsources": {},
+          "enableDefaultSubsources": true
+        }
+      ],
+      "segments": [
+        "!720575941411715985",
+        "!720575941538431381",
+        "!720575941472138026",
+        "!720575941501043179"
+      ],
+      "selectedAlpha": 0.2,
+      "notSelectedAlpha": 0.0,
+      "objectAlpha": 0.9,
+      "segmentColors": {},
+      "meshSilhouetteRendering": 0.0,
+      "pick": true,
+      "name": "T1R_tibia_flexor_rank09-12"
+    },
+    {
+      "type": "segmentation",
+      "source": [
+        {
+          "url": "graphene://middleauth+https://cave.fanc-fly.com/segmentation/table/wclee_fly_cns_001",
+          "transform": {
+            "outputDimensions": {
+              "x": [
+                4e-09,
+                "m"
+              ],
+              "y": [
+                4e-09,
+                "m"
+              ],
+              "z": [
+                4.5e-08,
+                "m"
+              ]
+            }
+          },
+          "subsources": {},
+          "enableDefaultSubsources": true
+        }
+      ],
+      "segments": [
+        "!720575941488542414",
+        "!720575941518476211",
+        "!720575941437607509",
+        "!720575941466408982"
+      ],
+      "selectedAlpha": 0.2,
+      "notSelectedAlpha": 0.0,
+      "objectAlpha": 0.9,
+      "segmentColors": {},
+      "meshSilhouetteRendering": 0.0,
+      "pick": true,
+      "name": "T1R_tibia_flexor_rank13-16"
+    },
+    {
+      "type": "segmentation",
+      "source": [
+        {
+          "url": "graphene://middleauth+https://cave.fanc-fly.com/segmentation/table/wclee_fly_cns_001",
+          "transform": {
+            "outputDimensions": {
+              "x": [
+                4e-09,
+                "m"
+              ],
+              "y": [
+                4e-09,
+                "m"
+              ],
+              "z": [
+                4.5e-08,
+                "m"
+              ]
+            }
+          },
+          "subsources": {},
+          "enableDefaultSubsources": true
+        }
+      ],
+      "segments": [
+        "!720575941502859351",
+        "!720575941605539001",
+        "!720575941472520055",
+        "!720575941595849116"
+      ],
+      "selectedAlpha": 0.2,
+      "notSelectedAlpha": 0.0,
+      "objectAlpha": 0.9,
+      "segmentColors": {},
+      "meshSilhouetteRendering": 0.0,
+      "pick": true,
+      "name": "T1R_tibia_flexor_rank17-20"
+    },
+    {
+      "type": "segmentation",
+      "source": [
+        {
+          "url": "graphene://middleauth+https://cave.fanc-fly.com/segmentation/table/wclee_fly_cns_001",
+          "transform": {
+            "outputDimensions": {
+              "x": [
+                4e-09,
+                "m"
+              ],
+              "y": [
+                4e-09,
+                "m"
+              ],
+              "z": [
+                4.5e-08,
+                "m"
+              ]
+            }
+          },
+          "subsources": {},
+          "enableDefaultSubsources": true
+        }
+      ],
+      "segments": [
+        "!720575941529820088",
+        "!720575941461957587",
+        "!720575941497884288",
+        "!720575941545340296"
+      ],
+      "selectedAlpha": 0.2,
+      "notSelectedAlpha": 0.0,
+      "objectAlpha": 0.9,
+      "segmentColors": {},
+      "meshSilhouetteRendering": 0.0,
+      "pick": true,
+      "name": "T1R_tibia_flexor_rank21-24"
+    },
+    {
+      "type": "segmentation",
+      "source": [
+        {
+          "url": "graphene://middleauth+https://cave.fanc-fly.com/segmentation/table/wclee_fly_cns_001",
+          "transform": {
+            "outputDimensions": {
+              "x": [
+                4e-09,
+                "m"
+              ],
+              "y": [
+                4e-09,
+                "m"
+              ],
+              "z": [
+                4.5e-08,
+                "m"
+              ]
+            }
+          },
+          "subsources": {},
+          "enableDefaultSubsources": true
+        }
+      ],
+      "segments": [
+        "!720575941405862062",
+        "!720575941593110385",
+        "!720575941547187848",
+        "!720575941414305681"
+      ],
+      "selectedAlpha": 0.2,
+      "notSelectedAlpha": 0.0,
+      "objectAlpha": 0.9,
+      "segmentColors": {},
+      "meshSilhouetteRendering": 0.0,
+      "pick": true,
+      "name": "T1R_tibia_flexor_rank25-28"
+    },
+    {
+      "type": "segmentation",
+      "source": [
+        {
+          "url": "graphene://middleauth+https://cave.fanc-fly.com/segmentation/table/wclee_fly_cns_001",
+          "transform": {
+            "outputDimensions": {
+              "x": [
+                4e-09,
+                "m"
+              ],
+              "y": [
+                4e-09,
+                "m"
+              ],
+              "z": [
+                4.5e-08,
+                "m"
+              ]
+            }
+          },
+          "subsources": {},
+          "enableDefaultSubsources": true
+        }
+      ],
+      "segments": [
+        "!720575941554796033",
+        "!720575941563978294",
+        "!720575941411176107",
+        "!720575941579598161"
+      ],
+      "selectedAlpha": 0.2,
+      "notSelectedAlpha": 0.0,
+      "objectAlpha": 0.9,
+      "segmentColors": {},
+      "meshSilhouetteRendering": 0.0,
+      "pick": true,
+      "name": "T1R_tibia_flexor_rank29-32"
+    },
+    {
+      "type": "segmentation",
+      "source": [
+        {
+          "url": "graphene://middleauth+https://cave.fanc-fly.com/segmentation/table/wclee_fly_cns_001",
+          "transform": {
+            "outputDimensions": {
+              "x": [
+                4e-09,
+                "m"
+              ],
+              "y": [
+                4e-09,
+                "m"
+              ],
+              "z": [
+                4.5e-08,
+                "m"
+              ]
+            }
+          },
+          "subsources": {},
+          "enableDefaultSubsources": true
+        }
+      ],
+      "segments": [
+        "!720575941534946024",
+        "!720575941481026301",
+        "!720575941492364414",
+        "!720575941661294648"
+      ],
+      "selectedAlpha": 0.2,
+      "notSelectedAlpha": 0.0,
+      "objectAlpha": 0.9,
+      "segmentColors": {},
+      "meshSilhouetteRendering": 0.0,
+      "pick": true,
+      "name": "T1R_tibia_flexor_rank33-36"
+    },
+    {
+      "type": "segmentation",
+      "source": [
+        {
+          "url": "graphene://middleauth+https://cave.fanc-fly.com/segmentation/table/wclee_fly_cns_001",
+          "transform": {
+            "outputDimensions": {
+              "x": [
+                4e-09,
+                "m"
+              ],
+              "y": [
+                4e-09,
+                "m"
+              ],
+              "z": [
+                4.5e-08,
+                "m"
+              ]
+            }
+          },
+          "subsources": {},
+          "enableDefaultSubsources": true
+        }
+      ],
+      "segments": [
+        "!720575941610883046",
+        "!720575941507447169",
+        "!720575941702171610",
+        "!720575941613270425"
+      ],
+      "selectedAlpha": 0.2,
+      "notSelectedAlpha": 0.0,
+      "objectAlpha": 0.9,
+      "segmentColors": {},
+      "meshSilhouetteRendering": 0.0,
+      "pick": true,
+      "name": "T1R_tibia_flexor_rank37-40"
+    },
+    {
+      "type": "segmentation",
+      "source": [
+        {
+          "url": "graphene://middleauth+https://cave.fanc-fly.com/segmentation/table/wclee_fly_cns_001",
+          "transform": {
+            "outputDimensions": {
+              "x": [
+                4e-09,
+                "m"
+              ],
+              "y": [
+                4e-09,
+                "m"
+              ],
+              "z": [
+                4.5e-08,
+                "m"
+              ]
+            }
+          },
+          "subsources": {},
+          "enableDefaultSubsources": true
+        }
+      ],
+      "segments": [
+        "!720575941436019232",
+        "!720575941459313478"
+      ],
+      "selectedAlpha": 0.2,
+      "notSelectedAlpha": 0.0,
+      "objectAlpha": 0.9,
+      "segmentColors": {},
+      "meshSilhouetteRendering": 0.0,
+      "pick": true,
+      "name": "T1R_tibia_flexor_rank41-42"
+    }
+  ],
+  "perspectiveViewBackgroundColor": "#ffffff",
+  "crossSectionBackgroundColor": "#ffffff"
+}

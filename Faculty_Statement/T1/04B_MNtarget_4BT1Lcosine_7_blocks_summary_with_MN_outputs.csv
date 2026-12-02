@@ -1,0 +1,52 @@
+cosine_block,block_total,04B_type,n_neurons,MN_output_1,MN_output_2,MN_output_3,MN_output_4,MN_output_5,MN_output_6,MN_output_7,MN_output_8,MN_output_9,MN_output_10,,Expected movement,,
+,,Proximal leg extension — extending/repositioning the femur/trochanter relative to the body,,,,,,,,,,,,,,,
+1,4,IN04B067,2,sternotrochanter_extensor (0.517),trochanter_extensor (0.403),long_tendon_muscle (0.079),,,,,,,,,,,
+1,4,AN04B001,1,sternotrochanter_extensor (1.000),,,,,,,,,,,,,
+1,4,IN04B041,1,sternotrochanter_extensor (1.000),,,,,,,,,,,,,
+,,"Tibial flexion / folding of the leg — decreasing the femur–tibia angle, sometimes coordinated with proximal extension",,,,,,,,,,,,,,,
+2,4,IN04B091,3,accessory_tibia_flexor (0.330),tibia_flexor (0.297),trochanter_extensor (0.248),sternotrochanter_extensor (0.080),tergopleural_promotor_pleural_promotor (0.045),,,,,,,,,
+2,4,IN04B078,1,accessory_tibia_flexor (1.000),,,,,,,,,,,,,
+,,Leg straightening — extending the tibia while also extending the leg proximally,,,,,,,,,,,,,,,
+3,4,IN04B031,2,tibia_extensor (0.607),tergotrochanter_extensor (0.197),tergopleural_promotor_pleural_promotor (0.139),trochanter_extensor (0.057),,,,,,,,,,
+3,4,IN04B094,2,trochanter_extensor (0.477),tibia_extensor (0.388),tergotrochanter_extensor (0.135),,,,,,,,,,,
+,,,,"clsuter 4: Proximal extension, often combined with tibial flexion or leg rotation",,A common proximal-extension motor program diversified by secondary joint actions.,,,,,,,,,,,
+4,19,IN04B059,2,tergotrochanter_extensor (0.818),trochanter_extensor (0.093),sternotrochanter_extensor (0.089),,,,,,,,,,TT extensor 82% + other proximal extensors,Strong proximal leg extension / push-off
+4,19,IN04B070,2,tergotrochanter_extensor (1.000),,,,,,,,,,,,TT extensor 100%,Very pure proximal extension / push-off
+4,19,IN04B085,2,trochanter_flexor (0.292),tergotrochanter_extensor (0.230),sternal_posterior_rotator (0.213),pleural_remotor_and_abductor (0.084),sternal_anterior_rotator (0.075),accessory_tibia_flexor (0.059),femur_reductor (0.047),,,,,,trochanter flexor + TT extensor + posterior rotation + remotor/abductor + tibia flexor,"Complex leg repositioning, probably combining proximal movement with posterior/outward rotation and tibial flexion"
+4,19,IN04B093,2,tergotrochanter_extensor (0.818),tibia_flexor (0.182),,,,,,,,,,,TT extensor 82% + tibia flexor 18%,Proximal extension coupled to tibial flexion
+4,19,IN04B098,2,tergotrochanter_extensor (0.526),sternal_anterior_rotator (0.341),sternotrochanter_extensor (0.134),,,,,,,,,,TT extensor 53% + anterior rotator 34%,Extension + anterior rotation/reorientation
+4,19,IN04B102,2,tergotrochanter_extensor (0.777),tibia_flexor (0.223),,,,,,,,,,,TT extensor 78% + tibia flexor 22%,Proximal extension coupled to tibial flexion
+4,19,IN04B041,1,tergotrochanter_extensor (1.000),,,,,,,,,,,,TT extensor 100%,Very pure proximal extension / push-off
+4,19,IN04B050,1,tergotrochanter_extensor (0.475),pleural_remotor_and_abductor (0.275),sternal_anterior_rotator (0.250),,,,,,,,,,TT extensor 48% + remotor/abductor 28% + anterior rotator 25%,Extension with outward/posterior repositioning and rotation
+4,19,IN04B066,1,trochanter_extensor (0.519),tergotrochanter_extensor (0.481),,,,,,,,,,,trochanter extensor 52% + TT extensor 48%,"Coordinated proximal extension, probably a particularly strong extension synergy"
+4,19,IN04B092,1,tergotrochanter_extensor (0.732),sternotrochanter_extensor (0.144),trochanter_extensor (0.124),,,,,,,,,,TT extensor 73% + two other proximal extensors,Broad proximal extension / push-off synergy
+4,19,IN04B097,1,tergotrochanter_extensor (0.770),tibia_flexor (0.230),,,,,,,,,,,TT extensor 77% + tibia flexor 23%,Proximal extension coupled to tibial flexion
+4,19,IN04B100,1,sternal_posterior_rotator (0.407),tergotrochanter_extensor (0.398),pleural_remotor_and_abductor (0.110),sternotrochanter_extensor (0.085),,,,,,,,,posterior rotator 41% + TT extensor 40% + remotor/abductor,Posterior rotation/retraction of the leg coupled to extension
+4,19,IN04B104,1,tergotrochanter_extensor (0.552),trochanter_extensor (0.135),sternotrochanter_extensor (0.130),femur_reductor (0.094),sternal_anterior_rotator (0.089),,,,,,,,TT extensor 55% + several extensors + femur reductor + anterior rotator,Broad proximal extension with femoral repositioning/rotation
+,,Femur reduction/ repositioning,,,,,,,,,,,,,,,
+5,7,IN04B078,2,femur_reductor (0.505),accessory_tibia_flexor (0.358),tibia_extensor (0.137),,,,,,,,,,,
+5,7,IN04B100,2,femur_reductor (1.000),,,,,,,,,,,,,
+5,7,AN04B004,1,femur_reductor (0.583),trochanter_flexor (0.417),,,,,,,,,,,,
+5,7,IN04B050,1,tergotrochanter_extensor (0.269),femur_reductor (0.209),pleural_remotor_and_abductor (0.179),trochanter_extensor (0.179),sternal_anterior_rotator (0.164),,,,,,,,,
+5,7,IN04B111,1,femur_reductor (0.480),trochanter_extensor (0.280),tergotrochanter_extensor (0.240),,,,,,,,,,,
+,,Posterior/outward leg movement (remotion/abduction),,,,,,,,,,,,,,,
+6,1,IN04B020,1,pleural_remotor_and_abductor (0.507),sternal_posterior_rotator (0.328),tergopleural_promotor_pleural_promotor (0.164),,,,,,,,,,,
+,,Anterior/protractive leg movement and rotation,,,,,,,,,,,,,,,
+7,31,IN04B081,4,sternal_anterior_rotator (0.751),tergopleural_promotor_pleural_promotor (0.249),,,,,,,,,,,,
+7,31,IN04B101,4,tergopleural_promotor_pleural_promotor (0.620),sternal_anterior_rotator (0.145),femur_reductor (0.140),trochanter_flexor (0.095),,,,,,,,,,
+7,31,IN04B015,3,sternal_anterior_rotator (0.611),tergopleural_promotor_pleural_promotor (0.291),femur_reductor (0.069),trochanter_flexor (0.029),,,,,,,,,,
+7,31,IN04B094,3,tergopleural_promotor_pleural_promotor (0.564),femur_reductor (0.142),accessory_tibia_flexor (0.137),trochanter_extensor (0.114),tibia_extensor (0.043),,,,,,,,,
+7,31,IN04B028,2,tergopleural_promotor_pleural_promotor (1.000),,,,,,,,,,,,,
+7,31,IN04B034,2,tergopleural_promotor_pleural_promotor (0.666),trochanter_flexor (0.235),femur_reductor (0.099),,,,,,,,,,,
+7,31,IN04B073,2,tergopleural_promotor_pleural_promotor (0.410),trochanter_extensor (0.265),femur_reductor (0.149),sternotrochanter_extensor (0.091),tergotrochanter_extensor (0.084),,,,,,,,,
+7,31,IN04B008,1,sternal_anterior_rotator (0.609),femur_reductor (0.391),,,,,,,,,,,,
+7,31,IN04B014,1,tergopleural_promotor_pleural_promotor (0.590),tibia_extensor (0.217),tergotrochanter_extensor (0.127),sternotrochanter_extensor (0.066),,,,,,,,,,
+7,31,IN04B019,1,tergopleural_promotor_pleural_promotor (0.795),tibia_extensor (0.205),,,,,,,,,,,,
+7,31,IN04B031,1,tergopleural_promotor_pleural_promotor (0.686),tibia_extensor (0.314),,,,,,,,,,,,
+7,31,IN04B038,1,tergopleural_promotor_pleural_promotor (0.455),femur_reductor (0.400),tibia_extensor (0.145),,,,,,,,,,,
+7,31,IN04B039,1,tergopleural_promotor_pleural_promotor (0.404),trochanter_extensor (0.368),pleural_remotor_and_abductor (0.140),sternal_posterior_rotator (0.088),,,,,,,,,,
+7,31,IN04B047,1,tergopleural_promotor_pleural_promotor (0.777),pleural_remotor_and_abductor (0.116),trochanter_extensor (0.107),,,,,,,,,,,
+7,31,IN04B053,1,tergopleural_promotor_pleural_promotor (0.488),femur_reductor (0.268),trochanter_extensor (0.244),,,,,,,,,,,
+7,31,IN04B069,1,trochanter_flexor (0.447),accessory_tibia_flexor (0.277),tergopleural_promotor_pleural_promotor (0.277),,,,,,,,,,,
+7,31,IN04B086,1,tergopleural_promotor_pleural_promotor (0.722),femur_reductor (0.216),sternal_anterior_rotator (0.062),,,,,,,,,,,
+7,31,Sternal anterior rotator MN,1,sternal_anterior_rotator (1.000),,,,,,,,,,,,,

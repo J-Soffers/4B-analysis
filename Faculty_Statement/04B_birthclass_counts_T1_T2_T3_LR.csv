@@ -1,0 +1,6 @@
+birth_class,T1_left,T1_right,T2_left,T2_right,T3_left,T3_right,T1_LR_difference,T2_LR_difference,T3_LR_difference
+primary,4,3,3,4,6,5,1,1,1
+early secondary,18,20,14,15,6,8,2,1,2
+secondary,57,57,61,58,68,66,0,3,2
+unknown,0,0,0,0,0,0,0,0,0
+TOTAL_04B,79,80,78,77,80,79,1,1,1
