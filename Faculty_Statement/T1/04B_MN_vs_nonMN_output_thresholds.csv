@@ -1,4 +1,0 @@
-threshold,n_4B,percent_of_4B
->= 25% non-MN,70,100.0
->= 50% non-MN,70,100.0
->= 75% non-MN,70,100.0

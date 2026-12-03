@@ -1,3 +1,0 @@
-analysis,n_04B,n_features,n_04B_types,mean_same_type_cosine,median_same_type_cosine,mean_different_type_cosine,median_different_type_cosine,same_vs_different_MW_stat,same_vs_different_MW_p,silhouette_score
-individual_MN,65,31,35,0.5759661255805957,0.6838560936729096,0.15421294111414102,0.0,76115.0,1.3677802625897525e-16,0.011638680245902889
-muscle_level,70,13,38,0.7041490309158998,0.8490407115116765,0.24281495132084832,0.09154029721613818,96239.5,3.4413748869202045e-17,0.04783696748026719

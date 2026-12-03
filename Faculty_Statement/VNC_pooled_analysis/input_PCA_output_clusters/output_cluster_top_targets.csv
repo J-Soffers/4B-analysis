@@ -1,9 +1,0 @@
-output_cluster,n_4B,target_1,target_1_mean_weight,target_2,target_2_mean_weight,target_3,target_3_mean_weight,target_4,target_4_mean_weight,target_5,target_5_mean_weight,target_6,target_6_mean_weight,top6_cumulative_weight
-O1,5,pleural_remotor_and_abductor,0.337,sternal_posterior_rotator,0.251,tergopleural_promotor_pleural_promotor,0.102,sternotrochanter_extensor,0.075,trochanter_flexor,0.05,tibia_extensor,0.045,0.859
-O2,55,tergopleural_promotor_pleural_promotor,0.358,sternal_anterior_rotator,0.259,femur_reductor,0.109,trochanter_extensor,0.044,trochanter_flexor,0.042,tibia_extensor,0.041,0.852
-O3,48,sternal_promotor,0.586,pleural_promotor,0.143,accessory_tibia_flexor,0.078,tibia_extensor,0.033,tibia_flexor,0.027,femur_reductor,0.026,0.893
-O4,51,tergotrochanter_extensor,0.498,sternal_posterior_rotator,0.063,sternotrochanter_extensor,0.055,tibia_flexor,0.053,sternal_anterior_rotator,0.052,accessory_tibia_flexor,0.045,0.766
-O5,57,tibia_flexor,0.477,long_tendon_muscle,0.176,accessory_tibia_flexor,0.109,tergotrochanter_extensor,0.078,sternotrochanter_extensor,0.053,trochanter_extensor,0.026,0.919
-O6,8,trochanter_flexor,0.44,tibia_extensor,0.111,sternal_remotor,0.099,tarsus_depressor,0.064,accessory_tibia_flexor,0.063,accessory_trochanter_flexor,0.052,0.83
-O7,5,pleural_trochanter_flexor,0.396,femur_reductor,0.105,sternal_promotor,0.092,tibia_extensor,0.088,accessory_tibia_flexor,0.071,tarsus_depressor,0.052,0.804
-O8,237,tibia_extensor,0.272,accessory_tibia_flexor,0.163,sternotrochanter_extensor,0.122,femur_reductor,0.107,trochanter_extensor,0.079,tergotrochanter_extensor,0.06,0.803
