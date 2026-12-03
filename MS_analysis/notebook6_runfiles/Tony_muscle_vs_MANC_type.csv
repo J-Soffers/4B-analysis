@@ -1,0 +1,94 @@
+muscle,MANC_type,MN_count,Neuromeres
+VUM,EN00B008,3,"left_right_t1, left_right_t2, left_right_t3"
+VUM,EN00B015,1,left_right_t1
+VUM,EN00B017,1,left_right_t3
+accessory_tibia_flexor,Acc. ti flexor MN,40,"left_t1, left_t2, left_t3, right_t1, right_t2, right_t3"
+accessory_tibia_flexor,Ti flexor MN,4,"left_t2, right_t1"
+accessory_tibia_flexor,MNhl67,3,right_t3
+accessory_tibia_flexor,MNml80,3,left_t2
+accessory_tibia_flexor,Ta depressor MN,3,right_t1
+accessory_tibia_flexor,Ti extensor MN,3,"left_t3, right_t3"
+accessory_tibia_flexor,ltm MN,3,"left_t3, right_t3"
+accessory_tibia_flexor,MNhl02,2,left_t3
+accessory_tibia_flexor,,2,"left_t2, left_t3"
+accessory_tibia_flexor,IN19A007,1,right_t2
+accessory_tibia_flexor,MNhl63,1,right_t3
+accessory_tibia_flexor,MNhl68,1,right_t3
+accessory_tibia_flexor,MNhl75,1,right_t3
+accessory_tibia_flexor,MNml78,1,left_t2
+accessory_tibia_flexor,MNml82,1,left_t2
+accessory_tibia_flexor,Sternotrochanter MN,1,left_t3
+accessory_trochanter_flexor,Acc. tr flexor MN,11,"left_t2, right_t1, right_t2, right_t3"
+accessory_trochanter_flexor,Tr flexor MN,4,"left_t1, left_t3"
+accessory_trochanter_flexor,MNhl29,1,left_t3
+accessory_trochanter_flexor,Sternal adductor MN,1,left_t2
+accessory_trochanter_flexor,,1,left_t3
+femur_reductor,Fe reductor MN,20,"left_t1, left_t2, left_t3, right_t1, right_t2, right_t3"
+femur_reductor,Pleural remotor/abductor MN,11,"left_t2, left_t3, right_t2, right_t3"
+femur_reductor,,2,"left_t2, right_t3"
+femur_reductor,Sternal adductor MN,1,right_t3
+long_tendon_muscle,ltm1-tibia MN,28,"left_t1, left_t2, left_t3, right_t1, right_t2, right_t3"
+long_tendon_muscle,ltm MN,14,"left_t1, left_t2, right_t1, right_t2, right_t3"
+long_tendon_muscle,MNhl60,1,right_t3
+long_tendon_muscle,MNhl64,1,left_t3
+long_tendon_muscle,MNml79,1,left_t2
+long_tendon_muscle,ltm2-femur MN,1,left_t3
+long_tendon_muscle,,1,left_t2
+pleural_promotor,MNhl62,1,right_t3
+pleural_promotor,Sternal anterior rotator MN,1,left_t3
+pleural_remotor,MNhl29,2,"left_t3, right_t3"
+pleural_remotor_and_abductor,,2,"left_t1, right_t1"
+pleural_remotor_and_abductor,Pleural remotor/abductor MN,1,left_t1
+pleural_remotor_and_abductor,Sternal adductor MN,1,right_t1
+pleural_trochanter_flexor,Tr flexor MN,9,"left_t2, right_t2"
+pleural_trochanter_flexor,Sternal adductor MN,2,left_t2
+pleural_trochanter_flexor,,1,left_t2
+sternal_adductor,Sternal adductor MN,2,"left_t1, right_t1"
+sternal_anterior_rotator,Sternal anterior rotator MN,4,"left_t1, right_t1"
+sternal_posterior_rotator,Sternal posterior rotator MN,7,"left_t1, right_t1"
+sternal_posterior_rotator,IN03A066,1,left_t1
+sternal_promotor,Sternal anterior rotator MN,7,"left_t2, left_t3, right_t2, right_t3"
+sternal_promotor,Ti extensor MN,1,right_t2
+sternal_remotor,Sternal posterior rotator MN,11,"left_t2, right_t2, right_t3"
+sternal_remotor,,4,left_t3
+sternal_remotor,MNml29,3,"left_t2, right_t2"
+sternotrochanter_extensor,Sternotrochanter MN,9,"left_t1, left_t3, right_t2, right_t3"
+sternotrochanter_extensor,Tr extensor MN,3,"left_t2, right_t1"
+sternotrochanter_extensor,Tergotr. MN,2,"left_t2, right_t2"
+sternotrochanter_extensor,MNhl02,1,left_t3
+sternotrochanter_extensor,,1,right_t1
+tarsus_depressor,Acc. ti flexor MN,6,"left_t1, right_t1, right_t3"
+tarsus_depressor,MNml78,3,left_t2
+tarsus_depressor,Ta depressor MN,3,"left_t1, right_t1"
+tarsus_depressor,MNhl64,2,"left_t3, right_t3"
+tarsus_depressor,MNhl68,2,left_t3
+tarsus_depressor,MNml79,2,"left_t2, right_t2"
+tarsus_depressor,MNml80,2,right_t2
+tarsus_depressor,MNhl61,1,left_t3
+tarsus_depressor,MNhl65,1,right_t3
+tarsus_depressor,MNml81,1,left_t2
+tarsus_levator,MNml81,2,"left_t2, right_t2"
+tarsus_levator,MNml77,1,right_t2
+tarsus_levator,Pleural remotor/abductor MN,1,left_t3
+tarsus_levator,Ta depressor MN,1,left_t1
+tarsus_levator,Ta levator MN,1,right_t1
+tarsus_retro_depressor,Ta levator MN,2,"left_t1, right_t1"
+tergopleural_promotor_pleural_promotor,Tergopleural/Pleural promotor MN,8,"left_t1, right_t1"
+tergotrochanter_extensor,Tergotr. MN,5,"left_t1, right_t3"
+tergotrochanter_extensor,STTMm,4,"left_t2, right_t2"
+tergotrochanter_extensor,MNhl02,3,"left_t3, right_t3"
+tergotrochanter_extensor,Ti extensor MN,3,right_t1
+tergotrochanter_extensor,MNhl01,2,"left_t3, right_t3"
+tergotrochanter_extensor,TTMn,2,"left_t2, right_t2"
+tergotrochanter_extensor,,1,right_t1
+tibia_extensor,Ti extensor MN,12,"left_t1, left_t2, left_t3, right_t1, right_t2, right_t3"
+tibia_flexor,Ti flexor MN,22,"left_t1, left_t2, left_t3, right_t1, right_t2"
+tibia_flexor,MNhl68,5,right_t3
+tibia_flexor,Acc. ti flexor MN,2,"left_t3, right_t2"
+tibia_flexor,,1,left_t3
+trochanter_extensor,Tr extensor MN,5,"left_t2, left_t3, right_t2, right_t3"
+trochanter_extensor,Sternotrochanter MN,4,"left_t1, left_t3, right_t2, right_t3"
+trochanter_extensor,,3,"left_t1, right_t1"
+trochanter_flexor,Tr flexor MN,26,"left_t1, left_t2, left_t3, right_t1, right_t2, right_t3"
+trochanter_flexor,,4,left_t3
+trochanter_flexor,Sternal anterior rotator MN,2,left_t3
