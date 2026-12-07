@@ -1,0 +1,96 @@
+muscle_excel,muscle_cave,MANC_type,n_MNs
+VUM,VUM,EN00B008,3
+VUM,VUM,EN00B015,1
+VUM,VUM,EN00B017,1
+accessory_tibia_flexor,accessory_tibia_flexor,Acc. ti flexor MN,40
+accessory_tibia_flexor,accessory_tibia_flexor,IN19A007,1
+accessory_tibia_flexor,accessory_tibia_flexor,MNhl02,2
+accessory_tibia_flexor,accessory_tibia_flexor,MNhl63,1
+accessory_tibia_flexor,accessory_tibia_flexor,MNhl67,3
+accessory_tibia_flexor,accessory_tibia_flexor,MNhl68,1
+accessory_tibia_flexor,accessory_tibia_flexor,MNhl75,1
+accessory_tibia_flexor,accessory_tibia_flexor,MNml78,1
+accessory_tibia_flexor,accessory_tibia_flexor,MNml80,3
+accessory_tibia_flexor,accessory_tibia_flexor,MNml82,1
+accessory_tibia_flexor,accessory_tibia_flexor,Sternotrochanter MN,1
+accessory_tibia_flexor,accessory_tibia_flexor,Ta depressor MN,3
+accessory_tibia_flexor,accessory_tibia_flexor,Ti extensor MN,3
+accessory_tibia_flexor,accessory_tibia_flexor,Ti flexor MN,4
+accessory_tibia_flexor,accessory_tibia_flexor,ltm MN,3
+accessory_tibia_flexor,accessory_tibia_flexor,,2
+accessory_trochanter_flexor,accessory_trochanter_flexor,Acc. tr flexor MN,11
+accessory_trochanter_flexor,accessory_trochanter_flexor,MNhl29,1
+accessory_trochanter_flexor,accessory_trochanter_flexor,Sternal adductor MN,1
+accessory_trochanter_flexor,accessory_trochanter_flexor,Tr flexor MN,4
+accessory_trochanter_flexor,accessory_trochanter_flexor,,1
+femur_reductor,femur_reductor,Fe reductor MN,20
+femur_reductor,femur_reductor,Pleural remotor/abductor MN,11
+femur_reductor,femur_reductor,Sternal adductor MN,1
+femur_reductor,femur_reductor,,2
+long_tendon_muscle,long_tendon_muscle,MNhl60,1
+long_tendon_muscle,long_tendon_muscle,MNml79,2
+long_tendon_muscle,long_tendon_muscle,ltm MN,14
+long_tendon_muscle,long_tendon_muscle,ltm1-tibia MN,28
+long_tendon_muscle,long_tendon_muscle,ltm2-femur MN,1
+long_tendon_muscle,tarsus_depressor,MNhl64,1
+pleural_promotor,sternal_adductor,MNhl62,1
+pleural_promotor,sternal_adductor,Sternal anterior rotator MN,1
+pleural_remotor,pleural_remotor_and_abductor,MNhl29,2
+pleural_remotor_and_abductor,pleural_remotor_and_abductor,Pleural remotor/abductor MN,1
+pleural_remotor_and_abductor,pleural_remotor_and_abductor,Sternal adductor MN,1
+pleural_remotor_and_abductor,pleural_remotor_and_abductor,,2
+pleural_trochanter_flexor,trochanter_flexor,Sternal adductor MN,2
+pleural_trochanter_flexor,trochanter_flexor,Tr flexor MN,10
+sternal_adductor,sternal_adductor,Sternal adductor MN,2
+sternal_anterior_rotator,sternal_anterior_rotator,Sternal anterior rotator MN,4
+sternal_posterior_rotator,sternal_posterior_rotator,IN03A066,1
+sternal_posterior_rotator,sternal_posterior_rotator,Sternal posterior rotator MN,7
+sternal_promotor,sternal_anterior_rotator,Sternal anterior rotator MN,7
+sternal_promotor,sternal_anterior_rotator,Ti extensor MN,1
+sternal_remotor,pleural_remotor_and_abductor,MNml29,1
+sternal_remotor,sternal_adductor,MNml29,1
+sternal_remotor,sternal_posterior_rotator,MNml29,1
+sternal_remotor,sternal_posterior_rotator,Sternal posterior rotator MN,11
+sternal_remotor,sternal_posterior_rotator,,4
+sternotrochanter_extensor,sternotrochanter_extensor,MNhl02,1
+sternotrochanter_extensor,sternotrochanter_extensor,Sternotrochanter MN,9
+sternotrochanter_extensor,sternotrochanter_extensor,Tergotr. MN,2
+sternotrochanter_extensor,sternotrochanter_extensor,Tr extensor MN,3
+sternotrochanter_extensor,sternotrochanter_extensor,,1
+tarsus_depressor,accessory_tibia_flexor,Acc. ti flexor MN,1
+tarsus_depressor,long_tendon_muscle,MNml79,1
+tarsus_depressor,tarsus_depressor,Acc. ti flexor MN,5
+tarsus_depressor,tarsus_depressor,MNhl61,1
+tarsus_depressor,tarsus_depressor,MNhl64,2
+tarsus_depressor,tarsus_depressor,MNhl65,1
+tarsus_depressor,tarsus_depressor,MNhl68,2
+tarsus_depressor,tarsus_depressor,MNml78,3
+tarsus_depressor,tarsus_depressor,MNml79,1
+tarsus_depressor,tarsus_depressor,MNml80,2
+tarsus_depressor,tarsus_depressor,MNml81,1
+tarsus_depressor,tarsus_depressor,Ta depressor MN,3
+tarsus_levator,tarsus_levator,MNml77,1
+tarsus_levator,tarsus_levator,MNml81,2
+tarsus_levator,tarsus_levator,Pleural remotor/abductor MN,1
+tarsus_levator,tarsus_levator,Ta depressor MN,1
+tarsus_levator,tarsus_levator,Ta levator MN,1
+tarsus_retro_depressor,tarsus_depressor,Ta levator MN,2
+tergopleural_promotor_pleural_promotor,tergopleural_promotor_pleural_promotor,Tergopleural/Pleural promotor MN,8
+tergotrochanter_extensor,tergotrochanter_extensor,MNhl01,2
+tergotrochanter_extensor,tergotrochanter_extensor,MNhl02,3
+tergotrochanter_extensor,tergotrochanter_extensor,STTMm,4
+tergotrochanter_extensor,tergotrochanter_extensor,TTMn,2
+tergotrochanter_extensor,tergotrochanter_extensor,Tergotr. MN,5
+tergotrochanter_extensor,tergotrochanter_extensor,Ti extensor MN,3
+tergotrochanter_extensor,tergotrochanter_extensor,,1
+tibia_extensor,tibia_extensor,Ti extensor MN,12
+tibia_flexor,tibia_flexor,Acc. ti flexor MN,2
+tibia_flexor,tibia_flexor,MNhl68,5
+tibia_flexor,tibia_flexor,Ti flexor MN,22
+tibia_flexor,tibia_flexor,,1
+trochanter_extensor,trochanter_extensor,Sternotrochanter MN,4
+trochanter_extensor,trochanter_extensor,Tr extensor MN,5
+trochanter_extensor,trochanter_extensor,,3
+trochanter_flexor,trochanter_flexor,Sternal anterior rotator MN,2
+trochanter_flexor,trochanter_flexor,Tr flexor MN,26
+trochanter_flexor,trochanter_flexor,,4

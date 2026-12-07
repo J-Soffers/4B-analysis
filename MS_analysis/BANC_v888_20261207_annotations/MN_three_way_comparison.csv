@@ -1,0 +1,396 @@
+pt_supervoxel_id,neuropil,order,muscle_excel,mn_identifier_excel,pt_root_id,muscle_cave,mn_identifier_cave,MANC_type,_merge,Excel_CAVE_muscle_changed
+77832710881747405,left_right_t1,0,VUM,left_ProAN_left_DProN_right_DProN_right_VProN,720575941400501795,VUM,left_ProAN_left_DProN_right_DProN_right_VProN,EN00B015,both,False
+75721648087040281,left_right_t1,1,VUM,left_ProAN_left_ProLN_left_VProN_right_ProAN_right_VProN_right_ProLN,720575941457290733,VUM,left_ProAN_left_ProLN_left_VProN_right_ProAN_right_VProN_right_ProLN,EN00B008,both,False
+75653066585744191,left_right_t2,0,VUM,left_MesoLN_right_MesoLN,720575941529322884,VUM,left_MesoLN_right_MesoLN,EN00B008,both,False
+74950685283776906,left_right_t3,0,VUM,left_MetaLN_right_MetaLN,720575941572940943,VUM,left_MetaLN_right_MetaLN,EN00B017,both,False
+75091697583320851,left_right_t3,1,VUM,left_MetaLN_right_MetaLN,720575941644108961,VUM,left_MetaLN_right_MetaLN,EN00B008,both,False
+77621673368775699,left_t1,45,accessory_tibia_flexor,A_out_of_bundle,720575941515355795,accessory_tibia_flexor,A_out_of_bundle,Acc. ti flexor MN,both,False
+77762410857137924,left_t1,46,accessory_tibia_flexor,A,720575941406488494,accessory_tibia_flexor,A,Acc. ti flexor MN,both,False
+77762479576619564,left_t1,47,accessory_tibia_flexor,A,720575941643180901,accessory_tibia_flexor,A,Acc. ti flexor MN,both,False
+77762410857137965,left_t1,48,accessory_tibia_flexor,A,720575941450546857,accessory_tibia_flexor,A,Acc. ti flexor MN,both,False
+77691904673880398,left_t1,49,accessory_tibia_flexor,A,720575941590872171,accessory_tibia_flexor,A,Acc. ti flexor MN,both,False
+77691973393493546,left_t1,50,accessory_tibia_flexor,B,720575941595856540,accessory_tibia_flexor,B,Acc. ti flexor MN,both,False
+77691973393493392,left_t1,51,accessory_tibia_flexor,B,720575941610029642,accessory_tibia_flexor,B,Acc. ti flexor MN,both,False
+77621535929790162,left_t1,52,accessory_tibia_flexor,B,720575941479472258,accessory_tibia_flexor,B,Acc. ti flexor MN,both,False
+77692042112963331,left_t1,53,accessory_tibia_flexor,B,720575941627155238,accessory_tibia_flexor,B,Acc. ti flexor MN,both,False
+77691973393483375,left_t1,54,accessory_tibia_flexor,B,720575941464194902,accessory_tibia_flexor,B,Acc. ti flexor MN,both,False
+77621604649331664,left_t1,55,accessory_tibia_flexor,C,720575941583323358,accessory_tibia_flexor,C,Acc. ti flexor MN,both,False
+77059823330140216,left_t2,38,accessory_tibia_flexor,A,720575941611369705,accessory_tibia_flexor,A,Acc. ti flexor MN,both,False
+77059823330113393,left_t2,39,accessory_tibia_flexor,A,720575941556245156,accessory_tibia_flexor,A,Ti flexor MN,both,False
+77060510457449591,left_t2,40,accessory_tibia_flexor,A_out_of_bundle,720575941574383247,accessory_tibia_flexor,A,Acc. ti flexor MN,both,False
+77059823330188541,left_t2,41,accessory_tibia_flexor,A,720575941611054154,accessory_tibia_flexor,A,Ti flexor MN,both,False
+77059823330148331,left_t2,42,accessory_tibia_flexor,A,720575941523135223,accessory_tibia_flexor,A,Ti flexor MN,both,False
+77059823330051665,left_t2,43,accessory_tibia_flexor,B,720575941447844430,accessory_tibia_flexor,B,MNml78,both,False
+77059823330162358,left_t2,44,accessory_tibia_flexor,B,720575941558995950,accessory_tibia_flexor,B,MNml80,both,False
+77059823330151220,left_t2,45,accessory_tibia_flexor,B,720575941542417500,accessory_tibia_flexor,B,MNml80,both,False
+77130947854284295,left_t2,46,accessory_tibia_flexor,B,720575941462096528,accessory_tibia_flexor,B,MNml82,both,False
+77059823330132199,left_t2,47,accessory_tibia_flexor,B,720575941505496610,accessory_tibia_flexor,B,MNml80,both,False
+77059823330182038,left_t2,48,accessory_tibia_flexor,C,720575941596095877,accessory_tibia_flexor,C,,both,False
+76006354154070339,left_t3,38,accessory_tibia_flexor,A,720575941643248328,accessory_tibia_flexor,A,Acc. ti flexor MN,both,False
+75935985342685086,left_t3,39,accessory_tibia_flexor,A_out_of_bundle,720575941451737978,accessory_tibia_flexor,A_out_of_bundle,Acc. ti flexor MN,both,False
+76006354154037969,left_t3,40,accessory_tibia_flexor,A,720575941409035691,accessory_tibia_flexor,A,Acc. ti flexor MN,both,False
+76006354154151651,left_t3,41,accessory_tibia_flexor,A,720575941612256476,accessory_tibia_flexor,A,,both,False
+76006354154010462,left_t3,42,accessory_tibia_flexor,A,720575941454830131,accessory_tibia_flexor,A,MNhl02,both,False
+76006354087331892,left_t3,43,accessory_tibia_flexor,B,720575941484865346,accessory_tibia_flexor,B,Acc. ti flexor MN,both,False
+76006354087236228,left_t3,44,accessory_tibia_flexor,B,720575941612158026,accessory_tibia_flexor,B,ltm MN,both,False
+76006354153938643,left_t3,45,accessory_tibia_flexor,B,720575941487732432,accessory_tibia_flexor,B,Ti extensor MN,both,False
+76076722898311915,left_t3,46,accessory_tibia_flexor,B,720575941526615554,accessory_tibia_flexor,B,Sternotrochanter MN,both,False
+76006354153902782,left_t3,47,accessory_tibia_flexor,B,720575941524172875,accessory_tibia_flexor,B,Acc. ti flexor MN,both,False
+76006354087046355,left_t3,48,accessory_tibia_flexor,B,720575941528662438,accessory_tibia_flexor,B,MNhl02,both,False
+76076722831516205,left_t3,49,accessory_tibia_flexor,C,720575941499865211,accessory_tibia_flexor,C,Ti extensor MN,both,False
+75722129190100188,right_t1,45,accessory_tibia_flexor,A,720575941630970604,accessory_tibia_flexor,A,Acc. ti flexor MN,both,False
+75792497867491952,right_t1,46,accessory_tibia_flexor,A_out_of_bundle,720575941590014007,accessory_tibia_flexor,A_out_of_bundle,Acc. ti flexor MN,both,False
+75722129123333591,right_t1,47,accessory_tibia_flexor,A,720575941447846990,accessory_tibia_flexor,A,Acc. ti flexor MN,both,False
+75722129123174342,right_t1,48,accessory_tibia_flexor,A_slow,720575941526437988,accessory_tibia_flexor,A_slow,Acc. ti flexor MN,both,False
+75722129123445853,right_t1,49,accessory_tibia_flexor,A,720575941559281679,accessory_tibia_flexor,A,Ti flexor MN,both,False
+75722129123064312,right_t1,50,accessory_tibia_flexor,B,720575941494146176,accessory_tibia_flexor,B,Acc. ti flexor MN,both,False
+75722129122967069,right_t1,51,accessory_tibia_flexor,B,720575941469045111,accessory_tibia_flexor,B,Ta depressor MN,both,False
+75722129122994456,right_t1,52,accessory_tibia_flexor,B,720575941430029449,accessory_tibia_flexor,B,Acc. ti flexor MN,both,False
+75722129123210464,right_t1,53,accessory_tibia_flexor,B,720575941549819710,accessory_tibia_flexor,B,Ta depressor MN,both,False
+75722129123093592,right_t1,54,accessory_tibia_flexor,B,720575941452885043,accessory_tibia_flexor,B,Ta depressor MN,both,False
+75722129055804716,right_t1,55,accessory_tibia_flexor,C,720575941565553920,accessory_tibia_flexor,C,Acc. ti flexor MN,both,False
+75723435262880071,right_t2,38,accessory_tibia_flexor,A,720575941641621330,accessory_tibia_flexor,A,Acc. ti flexor MN,both,False
+75653066518694091,right_t2,39,accessory_tibia_flexor,A,720575941558562093,accessory_tibia_flexor,A,Acc. ti flexor MN,both,False
+75723435195748514,right_t2,40,accessory_tibia_flexor,A,720575941641623327,accessory_tibia_flexor,A,Acc. ti flexor MN,both,False
+75653066518640213,right_t2,41,accessory_tibia_flexor,A,720575941505891422,accessory_tibia_flexor,A,Acc. ti flexor MN,both,False
+75653066518820329,right_t2,42,accessory_tibia_flexor,A,720575941589587710,accessory_tibia_flexor,A,Acc. ti flexor MN,both,False
+75653066451642502,right_t2,43,accessory_tibia_flexor,B,720575941555493156,accessory_tibia_flexor,B,Acc. ti flexor MN,both,False
+75653066451804180,right_t2,44,accessory_tibia_flexor,B,720575941543648105,accessory_tibia_flexor,B,Acc. ti flexor MN,both,False
+75653066451916374,right_t2,45,accessory_tibia_flexor,B,720575941519971511,accessory_tibia_flexor,B,Acc. ti flexor MN,both,False
+75653066452047779,right_t2,46,accessory_tibia_flexor,B,720575941556850771,accessory_tibia_flexor,B,Acc. ti flexor MN,both,False
+75653066384994054,right_t2,47,accessory_tibia_flexor,B,720575941436960735,accessory_tibia_flexor,B,Acc. ti flexor MN,both,False
+75653066451562737,right_t2,48,accessory_tibia_flexor,B,720575941535897098,accessory_tibia_flexor,B,Acc. ti flexor MN,both,False
+75653066451707833,right_t2,49,accessory_tibia_flexor,C,720575941587428151,accessory_tibia_flexor,C,IN19A007,both,False
+75162066260606898,right_t3,38,accessory_tibia_flexor,A,720575941431154647,accessory_tibia_flexor,A,Acc. ti flexor MN,both,False
+75232435004556993,right_t3,39,accessory_tibia_flexor,A_out_of_bundle,720575941625549211,accessory_tibia_flexor,A_out_of_bundle,MNhl63,both,False
+75162066260649713,right_t3,40,accessory_tibia_flexor,A,720575941602293177,accessory_tibia_flexor,A,Acc. ti flexor MN,both,False
+75162066260584848,right_t3,41,accessory_tibia_flexor,A,720575941410034859,accessory_tibia_flexor,A,Acc. ti flexor MN,both,False
+75162066260494406,right_t3,42,accessory_tibia_flexor,A,720575941584932486,accessory_tibia_flexor,A,MNhl68,both,False
+75162066260295100,right_t3,43,accessory_tibia_flexor,B,720575941572076445,accessory_tibia_flexor,B,ltm MN,both,False
+75162066260175964,right_t3,44,accessory_tibia_flexor,B,720575941532464562,accessory_tibia_flexor,B,ltm MN,both,False
+75162066260308659,right_t3,45,accessory_tibia_flexor,B,720575941642444449,accessory_tibia_flexor,B,MNhl75,both,False
+75162066260159706,right_t3,46,accessory_tibia_flexor,B,720575941517889708,accessory_tibia_flexor,B,MNhl67,both,False
+75162066260429006,right_t3,47,accessory_tibia_flexor,B,720575941651528177,accessory_tibia_flexor,B,Acc. ti flexor MN,both,False
+75162066260355164,right_t3,48,accessory_tibia_flexor,B,720575941496149473,accessory_tibia_flexor,B,MNhl67,both,False
+75162066260181464,right_t3,49,accessory_tibia_flexor,B,720575941630145989,accessory_tibia_flexor,B,MNhl67,both,False
+75162066260014104,right_t3,50,accessory_tibia_flexor,C,720575941463793552,accessory_tibia_flexor,C,Ti extensor MN,both,False
+77762410857129167,left_t1,29,accessory_trochanter_flexor,_,720575941545479868,accessory_trochanter_flexor,_,Tr flexor MN,both,False
+77691973393485109,left_t1,30,accessory_trochanter_flexor,posterior_soma_ProLN,720575941531504357,accessory_trochanter_flexor,posterior_soma_ProLN,Tr flexor MN,both,False
+77691904673865060,left_t1,31,accessory_trochanter_flexor,posterior_soma_ProLN,720575941573516296,accessory_trochanter_flexor,posterior_soma_ProLN,Tr flexor MN,both,False
+77060579177321250,left_t2,22,accessory_trochanter_flexor,_,720575941668553639,accessory_trochanter_flexor,_,Acc. tr flexor MN,both,False
+76990210432860947,left_t2,23,accessory_trochanter_flexor,_,720575941481583814,accessory_trochanter_flexor,_,Acc. tr flexor MN,both,False
+76990210432894809,left_t2,24,accessory_trochanter_flexor,_,720575941537008370,accessory_trochanter_flexor,_,Sternal adductor MN,both,False
+75865616665814785,left_t3,23,accessory_trochanter_flexor,_,720575941497037218,accessory_trochanter_flexor,_,Tr flexor MN,both,False
+75935985409843375,left_t3,24,accessory_trochanter_flexor,_,720575941509003792,accessory_trochanter_flexor,_,MNhl29,both,False
+75935985409964019,left_t3,25,accessory_trochanter_flexor,_,720575941632311739,accessory_trochanter_flexor,_,,both,False
+75722129190261043,right_t1,29,accessory_trochanter_flexor,_,720575941527171000,accessory_trochanter_flexor,_,Acc. tr flexor MN,both,False
+75722129190242131,right_t1,30,accessory_trochanter_flexor,_,720575941623147978,accessory_trochanter_flexor,_,Acc. tr flexor MN,both,False
+75722129190140118,right_t1,31,accessory_trochanter_flexor,_,720575941564818688,accessory_trochanter_flexor,_,Acc. tr flexor MN,both,False
+75723435263138536,right_t2,22,accessory_trochanter_flexor,_,720575941642450021,accessory_trochanter_flexor,_,Acc. tr flexor MN,both,False
+75723435263101207,right_t2,23,accessory_trochanter_flexor,_,720575941610358761,accessory_trochanter_flexor,_,Acc. tr flexor MN,both,False
+75723435263059378,right_t2,24,accessory_trochanter_flexor,_,720575941459438224,accessory_trochanter_flexor,_,Acc. tr flexor MN,both,False
+75162066327305734,right_t3,23,accessory_trochanter_flexor,MetaLN,720575941445324564,accessory_trochanter_flexor,MetaLN,Acc. tr flexor MN,both,False
+75162066327305713,right_t3,24,accessory_trochanter_flexor,MetaLN,720575941665281011,accessory_trochanter_flexor,MetaLN,Acc. tr flexor MN,both,False
+75162066327253320,right_t3,25,accessory_trochanter_flexor,MetaLN,720575941531470821,accessory_trochanter_flexor,MetaLN,Acc. tr flexor MN,both,False
+77691904673867992,left_t1,32,femur_reductor,tiny,720575941563973174,femur_reductor,tiny,Fe reductor MN,both,False
+77762273417930276,left_t1,33,femur_reductor,tiny,720575941508205185,femur_reductor,tiny,Fe reductor MN,both,False
+77691904673869575,left_t1,34,femur_reductor,_,720575941469052535,femur_reductor,_,Fe reductor MN,both,False
+77691973393478793,left_t1,35,femur_reductor,_,720575941486064962,femur_reductor,_,Fe reductor MN,both,False
+77691904673869567,left_t1,36,femur_reductor,_,720575941460703245,femur_reductor,_,Fe reductor MN,both,False
+77691904673873744,left_t1,37,femur_reductor,_,720575941561204626,femur_reductor,_,Fe reductor MN,both,False
+77060579177149598,left_t2,25,femur_reductor,tiny,720575941637140597,femur_reductor,tiny,Fe reductor MN,both,False
+77060373153213980,left_t2,26,femur_reductor,tiny,720575941637141109,femur_reductor,tiny,Fe reductor MN,both,False
+77060579177176609,left_t2,27,femur_reductor,_,720575941483728326,femur_reductor,_,Fe reductor MN,both,False
+77130947921227638,left_t2,28,femur_reductor,_,720575941470371851,femur_reductor,_,Pleural remotor/abductor MN,both,False
+77060579177244910,left_t2,29,femur_reductor,_,720575941471300448,femur_reductor,_,Pleural remotor/abductor MN,both,False
+77060579177297188,left_t2,30,femur_reductor,_,720575941494963582,femur_reductor,_,,both,False
+75935985476886029,left_t3,26,femur_reductor,tiny,720575941502759767,femur_reductor,tiny,Fe reductor MN,both,False
+75935985476899507,left_t3,27,femur_reductor,tiny,720575941632094880,femur_reductor,tiny,Fe reductor MN,both,False
+76006354154463368,left_t3,28,femur_reductor,dorsomedial_ribbon,720575941595299111,femur_reductor,dorsomedial_ribbon,Pleural remotor/abductor MN,both,False
+75935985476702026,left_t3,29,femur_reductor,dorsomedial_ribbon,720575941414478484,femur_reductor,dorsomedial_ribbon,Pleural remotor/abductor MN,both,False
+76006354221036501,left_t3,30,femur_reductor,dorsomedial_ribbon,720575941454495145,femur_reductor,dorsomedial_ribbon,Pleural remotor/abductor MN,both,False
+75722129123048418,right_t1,32,femur_reductor,tiny,720575941553597502,femur_reductor,tiny,Fe reductor MN,both,False
+75722129123038557,right_t1,33,femur_reductor,tiny,720575941566924135,femur_reductor,tiny,Fe reductor MN,both,False
+75722129122927839,right_t1,34,femur_reductor,_,720575941649909489,femur_reductor,_,Fe reductor MN,both,False
+75722129123110033,right_t1,35,femur_reductor,_,720575941608273226,femur_reductor,_,Fe reductor MN,both,False
+75651622939722204,right_t1,36,femur_reductor,_,720575941631837856,femur_reductor,_,Fe reductor MN,both,False
+75722129123355575,right_t1,37,femur_reductor,_,720575941448798133,femur_reductor,_,Fe reductor MN,both,False
+75653066519087988,right_t2,25,femur_reductor,tiny,720575941507883649,femur_reductor,tiny,Fe reductor MN,both,False
+75653066519093952,right_t2,26,femur_reductor,tiny,720575941415175196,femur_reductor,tiny,Fe reductor MN,both,False
+75653066518895798,right_t2,27,femur_reductor,_,720575941513362252,femur_reductor,_,Pleural remotor/abductor MN,both,False
+75653066519108610,right_t2,28,femur_reductor,_,720575941478307380,femur_reductor,_,Pleural remotor/abductor MN,both,False
+75653066518993774,right_t2,29,femur_reductor,_,720575941505580066,femur_reductor,_,Pleural remotor/abductor MN,both,False
+75653066518976862,right_t2,30,femur_reductor,_,720575941585484766,femur_reductor,_,Pleural remotor/abductor MN,both,False
+75091697583046096,right_t3,26,femur_reductor,tiny,720575941513385306,femur_reductor,tiny,Sternal adductor MN,both,False
+75091697583072481,right_t3,27,femur_reductor,_,720575941559314989,femur_reductor,_,Fe reductor MN,both,False
+75091697582965291,right_t3,28,femur_reductor,_,720575941501934423,femur_reductor,_,,both,False
+75091697582984247,right_t3,29,femur_reductor,_,720575941431976718,femur_reductor,_,Pleural remotor/abductor MN,both,False
+75091697583184629,right_t3,30,femur_reductor,_,720575941524856164,femur_reductor,_,Pleural remotor/abductor MN,both,False
+77762410857138214,left_t1,56,long_tendon_muscle,A,720575941524365337,long_tendon_muscle,A,ltm MN,both,False
+77621673368822410,left_t1,57,long_tendon_muscle,A,720575941501929010,long_tendon_muscle,A,ltm MN,both,False
+77692042112958494,left_t1,58,long_tendon_muscle,B,720575941505660801,long_tendon_muscle,B,ltm1-tibia MN,both,False
+77692110832457576,left_t1,59,long_tendon_muscle,B_femur,720575941435830546,long_tendon_muscle,B,ltm1-tibia MN,both,False
+77692110832451464,left_t1,60,long_tendon_muscle,B,720575941411838612,long_tendon_muscle,B,ltm1-tibia MN,both,False
+77762410857153313,left_t1,61,long_tendon_muscle,B,720575941489123047,long_tendon_muscle,B,ltm1-tibia MN,both,False
+77692042112960925,left_t1,62,long_tendon_muscle,B,720575941464925462,long_tendon_muscle,B,ltm1-tibia MN,both,False
+77692110832473141,left_t1,63,long_tendon_muscle,B_femur,720575941524748877,long_tendon_muscle,B,ltm1-tibia MN,both,False
+77060441804966690,left_t2,49,long_tendon_muscle,A_dipalpha,720575941491494606,long_tendon_muscle,A_dipalpha,MNml79,both,False
+77059823330086130,left_t2,50,long_tendon_muscle,A_dipalpha,720575941587334199,long_tendon_muscle,A_dipalpha,MNml79,both,False
+77059823330182050,left_t2,51,long_tendon_muscle,B,720575941580680825,long_tendon_muscle,B,ltm1-tibia MN,both,False
+77059823330116053,left_t2,52,long_tendon_muscle,B,720575941512935779,long_tendon_muscle,B,ltm MN,both,False
+77059823330073065,left_t2,53,long_tendon_muscle,B_femur,720575941680979133,long_tendon_muscle,B_femur,ltm1-tibia MN,both,False
+77059823330132197,left_t2,54,long_tendon_muscle,B_tibia,720575941547132040,long_tendon_muscle,B_tibia,ltm MN,both,False
+77059823396643959,left_t2,55,long_tendon_muscle,B_femur,720575941517661356,long_tendon_muscle,B_femur,ltm1-tibia MN,both,False
+77059823396550759,left_t2,56,long_tendon_muscle,B_tibia,720575941611652627,long_tendon_muscle,B_tibia,ltm1-tibia MN,both,False
+75935985410040843,left_t3,50,long_tendon_muscle,A,720575941479728291,tarsus_depressor,A,MNhl64,both,True
+75935985342881640,left_t3,51,long_tendon_muscle,ltm_B,720575941461624845,long_tendon_muscle,ltm_B,ltm1-tibia MN,both,False
+76006354087216624,left_t3,52,long_tendon_muscle,ltm_B,720575941610567597,long_tendon_muscle,ltm_B,ltm1-tibia MN,both,False
+76006354087334684,left_t3,53,long_tendon_muscle,ltm_B,720575941689495515,long_tendon_muscle,ltm_B,ltm1-tibia MN,both,False
+76006354086977672,left_t3,54,long_tendon_muscle,ltm_B,720575941415020572,long_tendon_muscle,ltm_B,ltm1-tibia MN,both,False
+75935985342813835,left_t3,55,long_tendon_muscle,ltm_B,720575941549456673,long_tendon_muscle,ltm_B,ltm2-femur MN,both,False
+76006354087216602,left_t3,56,long_tendon_muscle,ltm_B,720575941496173947,long_tendon_muscle,ltm_B,ltm1-tibia MN,both,False
+75792497867845413,right_t1,56,long_tendon_muscle,A,720575941524966169,long_tendon_muscle,A,ltm MN,both,False
+75722129123237865,right_t1,57,long_tendon_muscle,A,720575941592581671,long_tendon_muscle,A,ltm MN,both,False
+75792497934479109,right_t1,58,long_tendon_muscle,B,720575941538128626,long_tendon_muscle,B,ltm1-tibia MN,both,False
+75792497934481848,right_t1,59,long_tendon_muscle,B,720575941640958053,long_tendon_muscle,B,ltm1-tibia MN,both,False
+75722129190400151,right_t1,60,long_tendon_muscle,B_femur,720575941511197516,long_tendon_muscle,B_femur,ltm1-tibia MN,both,False
+75792497934498655,right_t1,61,long_tendon_muscle,B_femur,720575941439667986,long_tendon_muscle,B_femur,ltm MN,both,False
+75792497934317372,right_t1,62,long_tendon_muscle,B,720575941501926706,long_tendon_muscle,B,ltm MN,both,False
+75792497934279799,right_t1,63,long_tendon_muscle,B,720575941488203209,long_tendon_muscle,B,ltm1-tibia MN,both,False
+75723435195817081,right_t2,50,long_tendon_muscle,A_dipalpha,720575941609393766,long_tendon_muscle,A_dipalpha,ltm MN,both,False
+75653066451879979,right_t2,51,long_tendon_muscle,A_dipalpha,720575941454080237,long_tendon_muscle,A_dipalpha,ltm MN,both,False
+75723435196069307,right_t2,52,long_tendon_muscle,B,720575941527245496,long_tendon_muscle,B,ltm MN,both,False
+75723435195887972,right_t2,53,long_tendon_muscle,B,720575941611750419,long_tendon_muscle,B,ltm MN,both,False
+75723435196233829,right_t2,54,long_tendon_muscle,B_femur,720575941638063391,long_tendon_muscle,B_femur,ltm1-tibia MN,both,False
+75723435195926922,right_t2,55,long_tendon_muscle,B,720575941542738524,long_tendon_muscle,B,ltm1-tibia MN,both,False
+75723435195839132,right_t2,56,long_tendon_muscle,B,720575941591037547,long_tendon_muscle,B,ltm1-tibia MN,both,False
+75723435196088637,right_t2,57,long_tendon_muscle,B_femur,720575941479987619,long_tendon_muscle,B_femur,ltm1-tibia MN,both,False
+75232435004581444,right_t3,51,long_tendon_muscle,A,720575941489684937,long_tendon_muscle,A,ltm MN,both,False
+75162066260654344,right_t3,52,long_tendon_muscle,A,720575941475791722,long_tendon_muscle,A,MNhl60,both,False
+75232435004469652,right_t3,53,long_tendon_muscle,B,720575941428327160,long_tendon_muscle,B,ltm MN,both,False
+75162066260421001,right_t3,54,long_tendon_muscle,B,720575941573296822,long_tendon_muscle,B,ltm1-tibia MN,both,False
+75162066260281259,right_t3,55,long_tendon_muscle,B,720575941507209029,long_tendon_muscle,B,ltm1-tibia MN,both,False
+75232435004451661,right_t3,56,long_tendon_muscle,B_femur,720575941655736344,long_tendon_muscle,B_femur,ltm1-tibia MN,both,False
+75232435004651057,right_t3,57,long_tendon_muscle,B,720575941486583046,long_tendon_muscle,B,ltm1-tibia MN,both,False
+75232435004680675,right_t3,58,long_tendon_muscle,B_femur,720575941447103669,long_tendon_muscle,B_femur,ltm1-tibia MN,both,False
+76146816898967696,left_t3,2,pleural_promotor,MetaAN_miller_82,720575941611945389,sternal_adductor,MetaAN,Sternal anterior rotator MN,both,True
+74950685283634344,right_t3,2,pleural_promotor,MetaAN_miller_82,720575941503422187,sternal_adductor,MetaAN,MNhl62,both,True
+75865616732519101,left_t3,3,pleural_remotor,dorsomedial_ribbon_miller_83,720575941537495489,pleural_remotor_and_abductor,dorsomedial_ribbon,MNhl29,both,True
+75162066327351490,right_t3,3,pleural_remotor,dorsomedial_ribbon_miller_83,720575941562065920,pleural_remotor_and_abductor,dorsomedial_ribbon,MNhl29,both,True
+77832710881759309,left_t1,7,pleural_remotor_and_abductor,_,720575941548546696,pleural_remotor_and_abductor,_,,both,False
+77832642162104616,left_t1,8,pleural_remotor_and_abductor,_,720575941494164864,pleural_remotor_and_abductor,_,Pleural remotor/abductor MN,both,False
+75721854244993236,right_t1,7,pleural_remotor_and_abductor,miller_29,720575941691007896,pleural_remotor_and_abductor,miller_29,Sternal adductor MN,both,False
+75721854244993022,right_t1,8,pleural_remotor_and_abductor,miller_29,720575941593715569,pleural_remotor_and_abductor,miller_29,,both,False
+77060441872038765,left_t2,16,pleural_trochanter_flexor,MesoAN,720575941623130108,trochanter_flexor,MesoAN,Tr flexor MN,both,True
+77060441872027687,left_t2,17,pleural_trochanter_flexor,MesoAN,720575941613374172,trochanter_flexor,MesoAN,Tr flexor MN,both,True
+77060579177250544,left_t2,18,pleural_trochanter_flexor,MesoAN,720575941644192200,trochanter_flexor,MesoAN,Tr flexor MN,both,True
+77060579177029367,left_t2,19,pleural_trochanter_flexor,MesoLN_ventral_3,720575941691080155,trochanter_flexor,MesoLN_ventral_3,Sternal adductor MN,both,True
+77060579176889716,left_t2,20,pleural_trochanter_flexor,MesoLN_ventral_3,720575941562367239,trochanter_flexor,MesoLN_ventral_3,Tr flexor MN,both,True
+77130947921133100,left_t2,21,pleural_trochanter_flexor,MesoLN_ventral_3,720575941471300960,trochanter_flexor,MesoLN_ventral_3,Sternal adductor MN,both,True
+75653066519191702,right_t2,16,pleural_trochanter_flexor,MesoAN,720575941404729712,trochanter_flexor,MesoAN,Tr flexor MN,both,True
+75653066519382770,right_t2,17,pleural_trochanter_flexor,MesoAN,720575941594091397,trochanter_flexor,MesoAN,Tr flexor MN,both,True
+75653066518996729,right_t2,18,pleural_trochanter_flexor,MesoAN,720575941553691876,trochanter_flexor,MesoAN,Tr flexor MN,both,True
+75653066451730148,right_t2,19,pleural_trochanter_flexor,MesoLN_ventral_5,720575941631437292,trochanter_flexor,MesoLN_ventral_5,Tr flexor MN,both,True
+75653066451858275,right_t2,20,pleural_trochanter_flexor,MesoLN_ventral_5,720575941569766302,trochanter_flexor,MesoLN_ventral_5,Tr flexor MN,both,True
+75653066451562735,right_t2,21,pleural_trochanter_flexor,MesoLN_ventral_5,720575941733197355,trochanter_flexor,MesoLN_ventral_5,Tr flexor MN,both,True
+77621604783871541,left_t1,6,sternal_adductor,_,720575941527847608,sternal_adductor,_,Sternal adductor MN,both,False
+75721854244999066,right_t1,6,sternal_adductor,ProAN,720575941499964555,sternal_adductor,ProAN,Sternal adductor MN,both,False
+77621261119249522,left_t1,4,sternal_anterior_rotator,_,720575941531923147,sternal_anterior_rotator,_,Sternal anterior rotator MN,both,False
+77621261119174212,left_t1,5,sternal_anterior_rotator,_,720575941455787245,sternal_anterior_rotator,_,Sternal anterior rotator MN,both,False
+75792016830983412,right_t1,4,sternal_anterior_rotator,miller_31,720575941692129243,sternal_anterior_rotator,miller_31,Sternal anterior rotator MN,both,False
+75721716806204103,right_t1,5,sternal_anterior_rotator,miller_31,720575941531180261,sternal_anterior_rotator,miller_31,Sternal anterior rotator MN,both,False
+77832710881750393,left_t1,9,sternal_posterior_rotator,_,720575941518133464,sternal_posterior_rotator,_,Sternal posterior rotator MN,both,False
+77832710881747350,left_t1,10,sternal_posterior_rotator,_,720575941549009663,sternal_posterior_rotator,_,IN03A066,both,False
+77832710881756116,left_t1,11,sternal_posterior_rotator,_,720575941625808330,sternal_posterior_rotator,_,Sternal posterior rotator MN,both,False
+77832710881750135,left_t1,12,sternal_posterior_rotator,_,720575941402088304,sternal_posterior_rotator,_,Sternal posterior rotator MN,both,False
+75721785525574790,right_t1,9,sternal_posterior_rotator,miller_32,720575941559978797,sternal_posterior_rotator,miller_32,Sternal posterior rotator MN,both,False
+75721785525572381,right_t1,10,sternal_posterior_rotator,miller_32,720575941595712448,sternal_posterior_rotator,miller_32,Sternal posterior rotator MN,both,False
+75721785525572204,right_t1,11,sternal_posterior_rotator,miller_32,720575941636735861,sternal_posterior_rotator,miller_32,Sternal posterior rotator MN,both,False
+75721785525576968,right_t1,12,sternal_posterior_rotator,miller_32,720575941353301552,sternal_posterior_rotator,miller_32,Sternal posterior rotator MN,both,False
+77130947921021184,left_t2,0,sternal_promotor,MesoLN_ventral_2_miller_64,720575941519664856,sternal_anterior_rotator,MesoLN_ventral_2,Sternal anterior rotator MN,both,True
+77130947921130527,left_t2,1,sternal_promotor,MesoLN_ventral_2_miller_64,720575941558861839,sternal_anterior_rotator,MesoLN_ventral_2,Sternal anterior rotator MN,both,True
+76076722898592969,left_t3,0,sternal_promotor,ventrolateral_ribbon_miller_84,720575941494740094,sternal_anterior_rotator,ventrolateral_ribbon,Sternal anterior rotator MN,both,True
+76076722898770967,left_t3,1,sternal_promotor,ventrolateral_ribbon_miller_84,720575941538992021,sternal_anterior_rotator,ventrolateral_ribbon,Sternal anterior rotator MN,both,True
+75653066384848796,right_t2,0,sternal_promotor,MesoLN_ventral_2_miller_64,720575941568355066,sternal_anterior_rotator,MesoLN_ventral_1,Sternal anterior rotator MN,both,True
+75653066451683543,right_t2,1,sternal_promotor,MesoLN_ventral_2_miller_64,720575941480138976,sternal_anterior_rotator,MesoLN_ventral_2,Ti extensor MN,both,True
+75091697515863873,right_t3,0,sternal_promotor,ventrolateral_ribbon_miller_84,720575941438181205,sternal_anterior_rotator,ventrolateral_ribbon,Sternal anterior rotator MN,both,True
+75091697515962565,right_t3,1,sternal_promotor,ventrolateral_ribbon_miller_84,720575941574355016,sternal_anterior_rotator,ventrolateral_ribbon,Sternal anterior rotator MN,both,True
+76990210499877137,left_t2,2,sternal_remotor,MesoLN_dorsal_5_miller_65,720575941553503460,pleural_remotor_and_abductor,MesoLN_dorsal_5,MNml29,both,True
+76990210499758535,left_t2,3,sternal_remotor,MesoLN_dorsal_5_miller_65,720575941556144100,sternal_posterior_rotator,MesoLN_dorsal_5,Sternal posterior rotator MN,both,True
+76990210499672409,left_t2,4,sternal_remotor,MesoLN_dorsal_5_miller_65,720575941589657598,sternal_posterior_rotator,MesoLN_dorsal_5,Sternal posterior rotator MN,both,True
+77060579243997558,left_t2,5,sternal_remotor,MesoLN_dorsal_5_miller_65,720575941645259128,sternal_posterior_rotator,MesoLN_dorsal_5,MNml29,both,True
+76990210499968073,left_t2,6,sternal_remotor,MesoLN_dorsal_5_miller_65,720575941684824815,sternal_posterior_rotator,MesoLN_dorsal_5,Sternal posterior rotator MN,both,True
+75935985476973716,left_t3,4,sternal_remotor,dorsomedial_ribbon_miller_85,720575941618260607,sternal_posterior_rotator,dorsomedial_ribbon,,both,True
+75935985476797507,left_t3,5,sternal_remotor,dorsomedial_ribbon_miller_85,720575941679001021,sternal_posterior_rotator,dorsomedial_ribbon,,both,True
+75935985476878188,left_t3,6,sternal_remotor,dorsomedial_ribbon_miller_85,720575941517726936,sternal_posterior_rotator,dorsomedial_ribbon,,both,True
+75935985477058681,left_t3,7,sternal_remotor,dorsomedial_ribbon_miller_85,720575941525586507,sternal_posterior_rotator,dorsomedial_ribbon,,both,True
+75723435263346123,right_t2,2,sternal_remotor,MesoLN_dorsal_5_miller_65,720575941644474312,sternal_adductor,MesoLN_dorsal_5,MNml29,both,True
+75723435263699527,right_t2,3,sternal_remotor,MesoLN_dorsal_5_miller_65,720575941565315638,sternal_posterior_rotator,MesoLN_dorsal_5,Sternal posterior rotator MN,both,True
+75653066585809731,right_t2,4,sternal_remotor,MesoLN_dorsal_5_miller_65,720575941536577880,sternal_posterior_rotator,MesoLN_dorsal_5,Sternal posterior rotator MN,both,True
+75653066585801521,right_t2,5,sternal_remotor,MesoLN_dorsal_5_miller_65,720575941591121463,sternal_posterior_rotator,MesoLN_dorsal_5,Sternal posterior rotator MN,both,True
+75653066585689748,right_t2,6,sternal_remotor,MesoLN_dorsal_5_miller_65,720575941491293415,sternal_posterior_rotator,MesoLN_dorsal_5,Sternal posterior rotator MN,both,True
+75091697583363331,right_t3,4,sternal_remotor,dorsomedial_ribbon_miller_85,720575941481621501,sternal_posterior_rotator,dorsomedial_ribbon,Sternal posterior rotator MN,both,True
+75162066327428296,right_t3,5,sternal_remotor,dorsomedial_ribbon_miller_85,720575941633243067,sternal_posterior_rotator,dorsomedial_ribbon,Sternal posterior rotator MN,both,True
+75162066327340460,right_t3,6,sternal_remotor,dorsomedial_ribbon_miller_85,720575941562150568,sternal_posterior_rotator,dorsomedial_ribbon,Sternal posterior rotator MN,both,True
+75162066327506550,right_t3,7,sternal_remotor,dorsomedial_ribbon_miller_85,720575941498748489,sternal_posterior_rotator,dorsomedial_ribbon,Sternal posterior rotator MN,both,True
+77621261118914102,left_t1,17,sternotrochanter_extensor,_,720575941507031612,sternotrochanter_extensor,_,Sternotrochanter MN,both,False
+77621261119355559,left_t1,18,sternotrochanter_extensor,_,720575941516874094,sternotrochanter_extensor,_,Sternotrochanter MN,both,False
+77060579177275548,left_t2,10,sternotrochanter_extensor,MesoLN_dorsal_3,720575941442381738,sternotrochanter_extensor,MesoLN_dorsal_3,Tr extensor MN,both,False
+77060579177323917,left_t2,11,sternotrochanter_extensor,MesoLN_dorsal_3,720575941595151237,sternotrochanter_extensor,MesoLN_dorsal_3,Tergotr. MN,both,False
+77130947921335550,left_t2,12,sternotrochanter_extensor,MesoLN_dorsal_3,720575941568553330,sternotrochanter_extensor,MesoLN_dorsal_3,Tr extensor MN,both,False
+76006354221089416,left_t3,11,sternotrochanter_extensor,ventrolateral_ribbon,720575941578679121,sternotrochanter_extensor,ventrolateral_ribbon,Sternotrochanter MN,both,False
+76006354220998837,left_t3,12,sternotrochanter_extensor,ventrolateral_ribbon,720575941461179859,sternotrochanter_extensor,ventrolateral_ribbon,Sternotrochanter MN,both,False
+76006354221091941,left_t3,13,sternotrochanter_extensor,ventrolateral_ribbon,720575941481634383,sternotrochanter_extensor,ventrolateral_ribbon,MNhl02,both,False
+75721648087018754,right_t1,17,sternotrochanter_extensor,_,720575941667380979,sternotrochanter_extensor,_,Tr extensor MN,both,False
+75721648087040494,right_t1,18,sternotrochanter_extensor,_,720575941593843589,sternotrochanter_extensor,_,,both,False
+75653066518823294,right_t2,10,sternotrochanter_extensor,MesoLN_dorsal_3,720575941506034049,sternotrochanter_extensor,MesoLN_dorsal_3,Sternotrochanter MN,both,False
+75582697774418135,right_t2,11,sternotrochanter_extensor,MesoLN_dorsal_3,720575941574008502,sternotrochanter_extensor,MesoLN_dorsal_3,Tergotr. MN,both,False
+75653066518691299,right_t2,12,sternotrochanter_extensor,MesoLN_dorsal_3,720575941470082423,sternotrochanter_extensor,MesoLN_dorsal_3,Sternotrochanter MN,both,False
+75091697583140921,right_t3,11,sternotrochanter_extensor,dorsomedial_ribbon,720575941573784990,sternotrochanter_extensor,dorsomedial_ribbon,Sternotrochanter MN,both,False
+75091697582978911,right_t3,12,sternotrochanter_extensor,dorsomedial_ribbon,720575941488644300,sternotrochanter_extensor,dorsomedial_ribbon,Sternotrochanter MN,both,False
+75091697516064961,right_t3,13,sternotrochanter_extensor,dorsomedial_ribbon,720575941623920586,sternotrochanter_extensor,dorsomedial_ribbon,Sternotrochanter MN,both,False
+77692042112954723,left_t1,65,tarsus_depressor,dipalpha_ventralU,720575941621725948,tarsus_depressor,dipalpha_ventralU,Ta depressor MN,both,False
+77691973393489925,left_t1,66,tarsus_depressor,B,720575941561977088,tarsus_depressor,B,Acc. ti flexor MN,both,False
+77691973393486159,left_t1,67,tarsus_depressor,B,720575941570833736,accessory_tibia_flexor,B,Acc. ti flexor MN,both,True
+77059823330009129,left_t2,57,tarsus_depressor,dipalpha_ventralU,720575941631437548,long_tendon_muscle,A_dipalpha,MNml79,both,True
+77059823329932480,left_t2,58,tarsus_depressor,B,720575941478122659,tarsus_depressor,B,MNml78,both,False
+77059823330035566,left_t2,59,tarsus_depressor,B,720575941623403116,tarsus_depressor,B,MNml78,both,False
+77059823330140187,left_t2,60,tarsus_depressor,B,720575941611707923,tarsus_depressor,B,MNml78,both,False
+77059823330075709,left_t2,61,tarsus_depressor,D_tr_flexion,720575941409042603,tarsus_depressor,dipalpha_ventralU,MNml81,both,False
+76006354087274321,left_t3,57,tarsus_depressor,dipalpha_ventralU,720575941624174844,tarsus_depressor,dipalpha_ventralU,MNhl64,both,False
+76006354087294062,left_t3,58,tarsus_depressor,B,720575941482859718,tarsus_depressor,B,MNhl61,both,False
+76006354087268983,left_t3,59,tarsus_depressor,B,720575941435859232,tarsus_depressor,B,MNhl68,both,False
+76006285434385350,left_t3,60,tarsus_depressor,B,720575941480482755,tarsus_depressor,B,MNhl68,both,False
+75721785794578576,right_t1,64,tarsus_depressor,B,720575941626654410,tarsus_depressor,A,Acc. ti flexor MN,both,False
+75722129123009459,right_t1,65,tarsus_depressor,B,720575941571652616,tarsus_depressor,B,Ta depressor MN,both,False
+75792497867543293,right_t1,66,tarsus_depressor,B,720575941496126793,tarsus_depressor,B,Acc. ti flexor MN,both,False
+75722129123208251,right_t1,68,tarsus_depressor,dipalpha_ventralU,720575941722047290,tarsus_depressor,dipalpha_ventralU,Ta depressor MN,both,False
+75653066451823135,right_t2,58,tarsus_depressor,dipalpha_ventralU,720575941627243372,tarsus_depressor,dipalpha_ventralU,MNml79,both,False
+75653066451913601,right_t2,59,tarsus_depressor,B,720575941425056084,tarsus_depressor,B,MNml80,both,False
+75653066451735672,right_t2,60,tarsus_depressor,B,720575941485233616,tarsus_depressor,B,MNml80,both,False
+75162066260284084,right_t3,59,tarsus_depressor,dipalpha_ventralU,720575941503128626,tarsus_depressor,dipalpha_ventralU,MNhl64,both,False
+75162066260240063,right_t3,60,tarsus_depressor,B,720575941552926747,tarsus_depressor,B,Acc. ti flexor MN,both,False
+75162066260303287,right_t3,61,tarsus_depressor,B,720575941610064102,tarsus_depressor,B,Acc. ti flexor MN,both,False
+75162066260151780,right_t3,62,tarsus_depressor,D_reductor,720575941539565916,tarsus_depressor,B,MNhl65,both,False
+77691973393484846,left_t1,68,tarsus_levator,D,720575941611361811,tarsus_levator,D,Ta depressor MN,both,False
+77059823330019812,left_t2,62,tarsus_levator,D_reductor,720575941577004881,tarsus_levator,D,MNml81,both,False
+76076722898195905,left_t3,61,tarsus_levator,D_reductor,720575941519179480,tarsus_levator,D,Pleural remotor/abductor MN,both,False
+75722129123108027,right_t1,69,tarsus_levator,D,720575941561433746,tarsus_levator,D,Ta levator MN,both,False
+75653066451664532,right_t2,61,tarsus_levator,D_tr_flexion,720575941436891103,tarsus_levator,D,MNml77,both,False
+75653066451981812,right_t2,62,tarsus_levator,D_reductor,720575941481071802,tarsus_levator,D,MNml81,both,False
+77621604649332177,left_t1,64,tarsus_retro_depressor,medial,720575941720492346,tarsus_depressor,B,Ta levator MN,both,True
+75722129123163050,right_t1,67,tarsus_retro_depressor,medial,720575941560573608,tarsus_depressor,retro_tarsus_depressor,Ta levator MN,both,True
+77691561076536533,left_t1,0,tergopleural_promotor_pleural_promotor,_,720575941668683687,tergopleural_promotor_pleural_promotor,_,Tergopleural/Pleural promotor MN,both,False
+77691561076538553,left_t1,1,tergopleural_promotor_pleural_promotor,_,720575941582911865,tergopleural_promotor_pleural_promotor,_,Tergopleural/Pleural promotor MN,both,False
+77691561076538697,left_t1,2,tergopleural_promotor_pleural_promotor,_,720575941506261538,tergopleural_promotor_pleural_promotor,_,Tergopleural/Pleural promotor MN,both,False
+77691561076524196,left_t1,3,tergopleural_promotor_pleural_promotor,_,720575941498960546,tergopleural_promotor_pleural_promotor,_,Tergopleural/Pleural promotor MN,both,False
+75932479508360104,right_t1,0,tergopleural_promotor_pleural_promotor,miller_28_30,720575941518204888,tergopleural_promotor_pleural_promotor,miller_28_30,Tergopleural/Pleural promotor MN,both,False
+75862110764106222,right_t1,1,tergopleural_promotor_pleural_promotor,miller_28_30,720575941428654255,tergopleural_promotor_pleural_promotor,miller_28_30,Tergopleural/Pleural promotor MN,both,False
+75932479508335259,right_t1,2,tergopleural_promotor_pleural_promotor,miller_28_30,720575941592225831,tergopleural_promotor_pleural_promotor,miller_28_30,Tergopleural/Pleural promotor MN,both,False
+75932479508479878,right_t1,3,tergopleural_promotor_pleural_promotor,miller_28_30,720575941556297811,tergopleural_promotor_pleural_promotor,miller_28_30,Tergopleural/Pleural promotor MN,both,False
+77621261119129872,left_t1,13,tergotrochanter_extensor,_,720575941639506207,tergotrochanter_extensor,_,Tergotr. MN,both,False
+77621329838605063,left_t1,14,tergotrochanter_extensor,_,720575941408338862,tergotrochanter_extensor,_,Tergotr. MN,both,False
+77621329838552285,left_t1,15,tergotrochanter_extensor,_,720575941642303944,tergotrochanter_extensor,_,Tergotr. MN,both,False
+77621261119217716,left_t1,16,tergotrochanter_extensor,_,720575941461333648,tergotrochanter_extensor,_,Tergotr. MN,both,False
+77200148904054951,left_t2,7,tergotrochanter_extensor,TT_PDMN,720575941476434996,tergotrochanter_extensor,TT_PDMN,TTMn,both,False
+77200148904418963,left_t2,8,tergotrochanter_extensor,PDMN,720575941474769204,tergotrochanter_extensor,PDMN,STTMm,both,False
+77200148970657095,left_t2,9,tergotrochanter_extensor,PDMN,720575941471301728,tergotrochanter_extensor,PDMN,STTMm,both,False
+76146816898896147,left_t3,8,tergotrochanter_extensor,MetaAN,720575941577119825,tergotrochanter_extensor,MetaAN,MNhl01,both,False
+76146816898551847,left_t3,9,tergotrochanter_extensor,MetaAN,720575941622252796,tergotrochanter_extensor,MetaAN,MNhl02,both,False
+76146816898711514,left_t3,10,tergotrochanter_extensor,MetaAN,720575941549899892,tergotrochanter_extensor,MetaAN,MNhl02,both,False
+75721648087048898,right_t1,13,tergotrochanter_extensor,_,720575941593802373,tergotrochanter_extensor,_,,both,False
+75721648087035400,right_t1,14,tergotrochanter_extensor,_,720575941568546418,tergotrochanter_extensor,_,Ti extensor MN,both,False
+75721648087029597,right_t1,15,tergotrochanter_extensor,_,720575941523368779,tergotrochanter_extensor,_,Ti extensor MN,both,False
+75721648087021705,right_t1,16,tergotrochanter_extensor,_,720575941478281440,tergotrochanter_extensor,_,Ti extensor MN,both,False
+75511298641102663,right_t2,7,tergotrochanter_extensor,TT,720575941500579913,tergotrochanter_extensor,TT,TTMn,both,False
+75440929963754645,right_t2,8,tergotrochanter_extensor,_,720575941549915252,tergotrochanter_extensor,_,STTMm,both,False
+75440929963540875,right_t2,9,tergotrochanter_extensor,_,720575941573346120,tergotrochanter_extensor,_,STTMm,both,False
+74950685283679535,right_t3,8,tergotrochanter_extensor,MetaAN,720575941688270744,tergotrochanter_extensor,MetaAN,MNhl01,both,False
+74950685283677580,right_t3,9,tergotrochanter_extensor,MetaAN,720575941530206155,tergotrochanter_extensor,MetaAN,Tergotr. MN,both,False
+74950685283727256,right_t3,10,tergotrochanter_extensor,MetaAN,720575941649945329,tergotrochanter_extensor,MetaAN,MNhl02,both,False
+77762479576632644,left_t1,38,tibia_extensor,SETi,720575941478577231,tibia_extensor,SETi,Ti extensor MN,both,False
+77762479576635255,left_t1,39,tibia_extensor,FETi,720575941639281525,tibia_extensor,FETi,Ti extensor MN,both,False
+77059823464027922,left_t2,31,tibia_extensor,SETi,720575941497863497,tibia_extensor,SETi,Ti extensor MN,both,False
+77059823463977733,left_t2,32,tibia_extensor,FETi,720575941468687581,tibia_extensor,FETi,Ti extensor MN,both,False
+75935985343085352,left_t3,31,tibia_extensor,FETi,720575941471839296,tibia_extensor,FETi,Ti extensor MN,both,False
+75935985409760615,left_t3,32,tibia_extensor,SETi,720575941493231536,tibia_extensor,SETi,Ti extensor MN,both,False
+75722129190397358,right_t1,38,tibia_extensor,SETi,720575941605019582,tibia_extensor,SETi,Ti extensor MN,both,False
+75722129190520832,right_t1,39,tibia_extensor,FETi,720575941488287797,tibia_extensor,FETi,Ti extensor MN,both,False
+75723435262950587,right_t2,31,tibia_extensor,FETi,720575941432965902,tibia_extensor,FETi,Ti extensor MN,both,False
+75723435262826632,right_t2,32,tibia_extensor,SETi,720575941478187841,tibia_extensor,SETi,Ti extensor MN,both,False
+75162066327149392,right_t3,31,tibia_extensor,SETi,720575941525308582,tibia_extensor,SETi,Ti extensor MN,both,False
+75232435071336901,right_t3,32,tibia_extensor,FETi,720575941470212471,tibia_extensor,FETi,Ti extensor MN,both,False
+77762479576643868,left_t1,40,tibia_flexor,_,720575941667370739,tibia_flexor,_,Ti flexor MN,both,False
+77762479576632637,left_t1,41,tibia_flexor,_,720575941488205769,tibia_flexor,_,Ti flexor MN,both,False
+77691973393489196,left_t1,42,tibia_flexor,_,720575941497568199,tibia_flexor,_,Ti flexor MN,both,False
+77621673368791719,left_t1,43,tibia_flexor,_,720575941542454876,tibia_flexor,_,Ti flexor MN,both,False
+77762479576609169,left_t1,44,tibia_flexor,Fast,720575941481179066,tibia_flexor,Fast,Ti flexor MN,both,False
+77059823396911456,left_t2,33,tibia_flexor,_,720575941501921419,tibia_flexor,_,Ti flexor MN,both,False
+77059823396878844,left_t2,34,tibia_flexor,_,720575941574626973,tibia_flexor,_,Ti flexor MN,both,False
+77059823396695424,left_t2,35,tibia_flexor,_,720575941497881417,tibia_flexor,_,Ti flexor MN,both,False
+77059823396782937,left_t2,36,tibia_flexor,_,720575941658392344,tibia_flexor,_,Ti flexor MN,both,False
+77059823396582952,left_t2,37,tibia_flexor,Fast,720575941459422623,tibia_flexor,Fast,Ti flexor MN,both,False
+76006354086850319,left_t3,33,tibia_flexor,_,720575941431160824,tibia_flexor,_,Acc. ti flexor MN,both,False
+76006354087496144,left_t3,34,tibia_flexor,_,720575941521190835,tibia_flexor,_,Ti flexor MN,both,False
+75935985343141516,left_t3,35,tibia_flexor,_,720575941515898873,tibia_flexor,_,Ti flexor MN,both,False
+75935985342914166,left_t3,36,tibia_flexor,_,720575941487752144,tibia_flexor,_,,both,False
+76006354086958672,left_t3,37,tibia_flexor,Fast,720575941508440193,tibia_flexor,Fast,Ti flexor MN,both,False
+75722129123559475,right_t1,40,tibia_flexor,_,720575941557543918,tibia_flexor,_,Ti flexor MN,both,False
+75722129190239416,right_t1,41,tibia_flexor,_,720575941580731001,tibia_flexor,_,Ti flexor MN,both,False
+75792497867751283,right_t1,42,tibia_flexor,_,720575941551010695,tibia_flexor,_,Ti flexor MN,both,False
+75862523483738734,right_t1,43,tibia_flexor,Fast,720575941623218172,tibia_flexor,Fast,Ti flexor MN,both,False
+75722129190168040,right_t1,44,tibia_flexor,_,720575941547393825,tibia_flexor,_,Ti flexor MN,both,False
+75723435196080371,right_t2,33,tibia_flexor,_,720575941685804044,tibia_flexor,_,Ti flexor MN,both,False
+75723435195765000,right_t2,34,tibia_flexor,_,720575941641008741,tibia_flexor,_,Ti flexor MN,both,False
+75723435196303977,right_t2,35,tibia_flexor,_,720575941434753568,tibia_flexor,_,Ti flexor MN,both,False
+75723435196279978,right_t2,36,tibia_flexor,_,720575941474499377,tibia_flexor,_,Ti flexor MN,both,False
+75723435129227454,right_t2,37,tibia_flexor,_,720575941573687049,tibia_flexor,_,Acc. ti flexor MN,both,False
+75232435004368698,right_t3,33,tibia_flexor,_,720575941627566474,tibia_flexor,_,MNhl68,both,False
+75162066260601408,right_t3,34,tibia_flexor,_,720575941633843141,tibia_flexor,_,MNhl68,both,False
+75162066260458071,right_t3,35,tibia_flexor,_,720575941521271475,tibia_flexor,_,MNhl68,both,False
+75232435004184297,right_t3,36,tibia_flexor,_,720575941538082453,tibia_flexor,_,MNhl68,both,False
+75232435004979415,right_t3,37,tibia_flexor,Fast,720575941633013484,tibia_flexor,Fast,MNhl68,both,False
+77691973393491176,left_t1,19,trochanter_extensor,LinJ,720575941483515389,trochanter_extensor,LinJ,Sternotrochanter MN,both,False
+77691973393486047,left_t1,20,trochanter_extensor,_,720575941720479034,trochanter_extensor,_,,both,False
+77060579177056066,left_t2,13,trochanter_extensor,LinJ,720575941443907754,trochanter_extensor,LinJ,Tr extensor MN,both,False
+76990210433015575,left_t2,14,trochanter_extensor,_,720575941687653238,trochanter_extensor,_,Tr extensor MN,both,False
+75935985410195910,left_t3,14,trochanter_extensor,LinJ,720575941502849623,trochanter_extensor,LinJ,Sternotrochanter MN,both,False
+75935985410148932,left_t3,15,trochanter_extensor,_,720575941458992031,trochanter_extensor,_,Tr extensor MN,both,False
+75722129123191138,right_t1,19,trochanter_extensor,LinJ,720575941411709073,trochanter_extensor,LinJ,,both,False
+75862454764657789,right_t1,20,trochanter_extensor,_,720575941508453761,trochanter_extensor,_,,both,False
+75723435263222021,right_t2,13,trochanter_extensor,LinJ,720575941563271058,trochanter_extensor,LinJ,Tr extensor MN,both,False
+75723435263236502,right_t2,14,trochanter_extensor,_,720575941534943937,trochanter_extensor,_,Sternotrochanter MN,both,False
+75162066327329785,right_t3,14,trochanter_extensor,LinJ,720575941604612086,trochanter_extensor,LinJ,Tr extensor MN,both,False
+75162066327359612,right_t3,15,trochanter_extensor,MetaLN,720575941543372649,trochanter_extensor,MetaLN,Sternotrochanter MN,both,False
+77832710881744346,left_t1,21,trochanter_flexor,posterior_soma,720575941511883985,trochanter_flexor,posterior_soma,Tr flexor MN,both,False
+77832710881747511,left_t1,22,trochanter_flexor,ProAN,720575941518851694,trochanter_flexor,ProAN,Tr flexor MN,both,False
+77832710881750298,left_t1,23,trochanter_flexor,posterior_soma,720575941532427754,trochanter_flexor,posterior_soma,Tr flexor MN,both,False
+77832710881751896,left_t1,24,trochanter_flexor,ProAN,720575941536923624,trochanter_flexor,ProAN,Tr flexor MN,both,False
+77832710881746232,left_t1,25,trochanter_flexor,ProAN,720575941527458562,trochanter_flexor,ProAN,Tr flexor MN,both,False
+77621261118989951,left_t1,26,trochanter_flexor,VProN,720575941568724980,trochanter_flexor,VProN,Tr flexor MN,both,False
+77621261118850239,left_t1,27,trochanter_flexor,VProN,720575941524746573,trochanter_flexor,VProN,Tr flexor MN,both,False
+77621329838474121,left_t1,28,trochanter_flexor,VProN,720575941551356570,trochanter_flexor,VProN,Tr flexor MN,both,False
+76990210499703602,left_t2,15,trochanter_flexor,MesoAN_posterior_soma,720575941554765722,trochanter_flexor,MesoAN_posterior_soma,Tr flexor MN,both,False
+75935985476952431,left_t3,16,trochanter_flexor,posterior_soma,720575941538762701,trochanter_flexor,posterior_soma,Tr flexor MN,both,False
+76006354154297687,left_t3,17,trochanter_flexor,ventrolateral_ribbon,720575941531195595,trochanter_flexor,ventrolateral_ribbon,Sternal anterior rotator MN,both,False
+76006354154447291,left_t3,18,trochanter_flexor,ventrolateral_ribbon,720575941491272393,trochanter_flexor,ventrolateral_ribbon,Sternal anterior rotator MN,both,False
+75935985410145988,left_t3,19,trochanter_flexor,dorsomedial_ribbon,720575941554483354,trochanter_flexor,dorsomedial_ribbon,,both,False
+76006354154281889,left_t3,20,trochanter_flexor,ventrolateral_ribbon,720575941468774667,trochanter_flexor,ventrolateral_ribbon,,both,False
+75935985476789361,left_t3,21,trochanter_flexor,dorsomedial_ribbon,720575941631840453,trochanter_flexor,dorsomedial_ribbon,,both,False
+75935985410330976,left_t3,22,trochanter_flexor,dorsomedial_ribbon,720575941611319017,trochanter_flexor,dorsomedial_ribbon,,both,False
+75721785525560570,right_t1,21,trochanter_flexor,posterior_soma_ProAN,720575941391252886,trochanter_flexor,posterior_soma_ProAN,Tr flexor MN,both,False
+75721785525577154,right_t1,22,trochanter_flexor,posterior_soma_ProAN,720575941574013085,trochanter_flexor,posterior_soma_ProAN,Tr flexor MN,both,False
+75721854244993005,right_t1,23,trochanter_flexor,ProAN,720575941505568069,trochanter_flexor,ProAN,Tr flexor MN,both,False
+75721785525574723,right_t1,24,trochanter_flexor,ProAN,720575941399414563,trochanter_flexor,ProAN,Tr flexor MN,both,False
+75721854244993179,right_t1,25,trochanter_flexor,ProAN,720575941450561358,trochanter_flexor,ProAN,Tr flexor MN,both,False
+75721716806205001,right_t1,26,trochanter_flexor,VProN,720575941579753849,trochanter_flexor,VProN,Tr flexor MN,both,False
+75721648087025239,right_t1,27,trochanter_flexor,VProN,720575941656372304,trochanter_flexor,VProN,Tr flexor MN,both,False
+75721716806201364,right_t1,28,trochanter_flexor,VProN,720575941504396567,trochanter_flexor,VProN,Tr flexor MN,both,False
+75723435263415304,right_t2,15,trochanter_flexor,MesoALN_posterior_soma,720575941350444592,trochanter_flexor,MesoALN_posterior_soma,Tr flexor MN,both,False
+75091697583269364,right_t3,16,trochanter_flexor,posterior_soma,720575941559306355,trochanter_flexor,posterior_soma,Tr flexor MN,both,False
+75162066260132951,right_t3,17,trochanter_flexor,ventrolateral_ribbon,720575941451840425,trochanter_flexor,ventrolateral_ribbon,Tr flexor MN,both,False
+75091697583264392,right_t3,18,trochanter_flexor,dorsomedial_ribbon,720575941606209726,trochanter_flexor,dorsomedial_ribbon,Tr flexor MN,both,False
+75091697515897833,right_t3,19,trochanter_flexor,ventrolateral_ribbon,720575941572050077,trochanter_flexor,ventrolateral_ribbon,Tr flexor MN,both,False
+75091697583101319,right_t3,20,trochanter_flexor,dorsomedial_ribbon,720575941527948932,trochanter_flexor,dorsomedial_ribbon,Tr flexor MN,both,False
+75091697516023436,right_t3,21,trochanter_flexor,ventrolateral_ribbon,720575941578439513,trochanter_flexor,ventrolateral_ribbon,Tr flexor MN,both,False
+75162066327269056,right_t3,22,trochanter_flexor,dorsomedial_ribbon,720575941610608604,trochanter_flexor,dorsomedial_ribbon,Tr flexor MN,both,False

@@ -1,0 +1,1201 @@
+source_id,source_type,target_id,target_type,synapses,muscle,mn_identifier,module,order,neuropil,nerve,muscle_origin
+720575941401773091,IN04B078,720575941460703245,Fe reductor MN,4,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941401773091,IN04B078,720575941478577231,Ti extensor MN,2,tibia_extensor,SETi,tibia_extend,38,left_t1,ProLN,femur
+720575941401773091,IN04B078,720575941516874094,Sternotrochanter MN,1,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941401773091,IN04B078,720575941561204626,Fe reductor MN,9,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941401773091,IN04B078,720575941583323358,Acc. ti flexor MN,12,accessory_tibia_flexor,C,tibia_ta_flex_C,55,left_t1,ProLN,femur
+720575941401773091,IN04B078,720575941611361811,Ta depressor MN,1,tarsus_levator,D,tibia_ta_flex_C,68,left_t1,ProLN,tibia
+720575941401773091,IN04B078,720575941668683687,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941417258780,IN04B034,720575941402088304,Sternal posterior rotator MN,2,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941417258780,IN04B034,720575941460703245,Fe reductor MN,3,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941417258780,IN04B034,720575941478577231,Ti extensor MN,3,tibia_extensor,SETi,tibia_extend,38,left_t1,ProLN,femur
+720575941417258780,IN04B034,720575941481179066,Ti flexor MN,1,tibia_flexor,Fast,tibia_ta_flex_A,44,left_t1,ProLN,femur
+720575941417258780,IN04B034,720575941486064962,Fe reductor MN,1,femur_reductor,_,femur_reduct,35,left_t1,ProLN,trochanter
+720575941417258780,IN04B034,720575941498960546,Tergopleural/Pleural promotor MN,25,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941417258780,IN04B034,720575941506261538,Tergopleural/Pleural promotor MN,23,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941417258780,IN04B034,720575941516874094,Sternotrochanter MN,1,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941417258780,IN04B034,720575941518851694,Tr flexor MN,1,trochanter_flexor,ProAN,trochanter_flex,22,left_t1,ProAN,coxa
+720575941417258780,IN04B034,720575941532427754,Tr flexor MN,2,trochanter_flexor,posterior_soma,trochanter_flex,23,left_t1,ProAN,coxa
+720575941417258780,IN04B034,720575941536923624,Tr flexor MN,1,trochanter_flexor,ProAN,trochanter_flex,24,left_t1,ProAN,coxa
+720575941417258780,IN04B034,720575941551356570,Tr flexor MN,1,trochanter_flexor,VProN,trochanter_flex,28,left_t1,VProN,coxa
+720575941417258780,IN04B034,720575941561204626,Fe reductor MN,20,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941417258780,IN04B034,720575941568724980,Tr flexor MN,19,trochanter_flexor,VProN,trochanter_flex,26,left_t1,VProN,coxa
+720575941417258780,IN04B034,720575941573516296,Tr flexor MN,1,accessory_trochanter_flexor,posterior_soma_ProLN,trochanter_flex,31,left_t1,ProLN,coxa
+720575941417258780,IN04B034,720575941582911865,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941417258780,IN04B034,720575941639281525,Ti extensor MN,5,tibia_extensor,FETi,tibia_extend,39,left_t1,ProLN,femur
+720575941417258780,IN04B034,720575941668683687,Tergopleural/Pleural promotor MN,24,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941417258780,IN04B034,720575941720479034,,2,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941429342817,IN04B098,720575941402088304,Sternal posterior rotator MN,2,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941429342817,IN04B098,720575941408338862,Tergotr. MN,25,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941429342817,IN04B098,720575941455787245,Sternal anterior rotator MN,12,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941429342817,IN04B098,720575941461333648,Tergotr. MN,5,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941429342817,IN04B098,720575941479472258,Acc. ti flexor MN,1,accessory_tibia_flexor,B,tibia_ta_flex_B,52,left_t1,ProLN,femur
+720575941429342817,IN04B098,720575941481179066,Ti flexor MN,1,tibia_flexor,Fast,tibia_ta_flex_A,44,left_t1,ProLN,femur
+720575941429342817,IN04B098,720575941516874094,Sternotrochanter MN,7,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941429342817,IN04B098,720575941527847608,Sternal adductor MN,2,sternal_adductor,_,coxa_rotate_adduct,6,left_t1,ProAN,thorax
+720575941429342817,IN04B098,720575941531923147,Sternal anterior rotator MN,30,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941429342817,IN04B098,720575941542454876,Ti flexor MN,1,tibia_flexor,_,tibia_ta_flex_A,43,left_t1,ProLN,femur
+720575941429342817,IN04B098,720575941639506207,Tergotr. MN,7,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941429342817,IN04B098,720575941642303944,Tergotr. MN,10,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941429342817,IN04B098,720575941720479034,,1,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941430650209,IN04B019,720575941406488494,Acc. ti flexor MN,1,accessory_tibia_flexor,A,tibia_ta_flex_A,46,left_t1,ProLN,femur
+720575941430650209,IN04B019,720575941469052535,Fe reductor MN,1,femur_reductor,_,femur_reduct,34,left_t1,ProLN,trochanter
+720575941430650209,IN04B019,720575941478577231,Ti extensor MN,3,tibia_extensor,SETi,tibia_extend,38,left_t1,ProLN,femur
+720575941430650209,IN04B019,720575941498960546,Tergopleural/Pleural promotor MN,28,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941430650209,IN04B019,720575941506261538,Tergopleural/Pleural promotor MN,24,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941430650209,IN04B019,720575941518851694,Tr flexor MN,1,trochanter_flexor,ProAN,trochanter_flex,22,left_t1,ProAN,coxa
+720575941430650209,IN04B019,720575941524365337,ltm MN,1,long_tendon_muscle,A,ltm_A,56,left_t1,ProLN,ltm
+720575941430650209,IN04B019,720575941561204626,Fe reductor MN,1,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941430650209,IN04B019,720575941582911865,Tergopleural/Pleural promotor MN,3,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941430650209,IN04B019,720575941639281525,Ti extensor MN,12,tibia_extensor,FETi,tibia_extend,39,left_t1,ProLN,femur
+720575941430650209,IN04B019,720575941668683687,Tergopleural/Pleural promotor MN,3,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941430650209,IN04B019,720575941720479034,,1,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941433082382,IN04B059,720575941408338862,Tergotr. MN,26,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941433082382,IN04B059,720575941455787245,Sternal anterior rotator MN,3,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941433082382,IN04B059,720575941460703245,Fe reductor MN,2,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941433082382,IN04B059,720575941461333648,Tergotr. MN,20,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941433082382,IN04B059,720575941483515389,Sternotrochanter MN,4,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941433082382,IN04B059,720575941486064962,Fe reductor MN,1,femur_reductor,_,femur_reduct,35,left_t1,ProLN,trochanter
+720575941433082382,IN04B059,720575941507031612,Sternotrochanter MN,4,sternotrochanter_extensor,_,trochanter_extend,17,left_t1,VProN,thorax
+720575941433082382,IN04B059,720575941516874094,Sternotrochanter MN,17,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941433082382,IN04B059,720575941524746573,Tr flexor MN,1,trochanter_flexor,VProN,trochanter_flex,27,left_t1,VProN,coxa
+720575941433082382,IN04B059,720575941531923147,Sternal anterior rotator MN,5,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941433082382,IN04B059,720575941561204626,Fe reductor MN,3,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941433082382,IN04B059,720575941625808330,Sternal posterior rotator MN,3,sternal_posterior_rotator,_,coxa_posterior,11,left_t1,ProAN,thorax
+720575941433082382,IN04B059,720575941639506207,Tergotr. MN,16,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941433082382,IN04B059,720575941642303944,Tergotr. MN,13,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941433082382,IN04B059,720575941720479034,,18,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941435835922,IN04B041,720575941408338862,Tergotr. MN,1,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941435835922,IN04B041,720575941483515389,Sternotrochanter MN,2,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941435835922,IN04B041,720575941486064962,Fe reductor MN,1,femur_reductor,_,femur_reduct,35,left_t1,ProLN,trochanter
+720575941435835922,IN04B041,720575941494164864,Pleural remotor/abductor MN,8,pleural_remotor_and_abductor,_,coxa_posterior,8,left_t1,ProAN,thorax
+720575941435835922,IN04B041,720575941518133464,Sternal posterior rotator MN,3,sternal_posterior_rotator,_,coxa_posterior,9,left_t1,ProAN,thorax
+720575941435835922,IN04B041,720575941527847608,Sternal adductor MN,1,sternal_adductor,_,coxa_rotate_adduct,6,left_t1,ProAN,thorax
+720575941435835922,IN04B041,720575941531923147,Sternal anterior rotator MN,4,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941435835922,IN04B041,720575941549009663,IN03A066,1,sternal_posterior_rotator,_,coxa_posterior,10,left_t1,ProAN,thorax
+720575941435835922,IN04B041,720575941573516296,Tr flexor MN,1,accessory_trochanter_flexor,posterior_soma_ProLN,trochanter_flex,31,left_t1,ProLN,coxa
+720575941435835922,IN04B041,720575941625808330,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,11,left_t1,ProAN,thorax
+720575941435835922,IN04B041,720575941639506207,Tergotr. MN,6,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941435835922,IN04B041,720575941642303944,Tergotr. MN,3,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941435835922,IN04B041,720575941720479034,,4,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941439091407,IN04B095,720575941461333648,Tergotr. MN,1,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941439091407,IN04B095,720575941488205769,Ti flexor MN,1,tibia_flexor,_,tibia_ta_flex_A,41,left_t1,ProLN,femur
+720575941439091407,IN04B095,720575941639506207,Tergotr. MN,1,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941439091407,IN04B095,720575941642303944,Tergotr. MN,5,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941440928975,IN04B067,720575941483515389,Sternotrochanter MN,5,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941440928975,IN04B067,720575941494164864,Pleural remotor/abductor MN,1,pleural_remotor_and_abductor,_,coxa_posterior,8,left_t1,ProAN,thorax
+720575941440928975,IN04B067,720575941507031612,Sternotrochanter MN,5,sternotrochanter_extensor,_,trochanter_extend,17,left_t1,VProN,thorax
+720575941440928975,IN04B067,720575941516874094,Sternotrochanter MN,15,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941440928975,IN04B067,720575941524365337,ltm MN,1,long_tendon_muscle,A,ltm_A,56,left_t1,ProLN,ltm
+720575941440928975,IN04B067,720575941524746573,Tr flexor MN,1,trochanter_flexor,VProN,trochanter_flex,27,left_t1,VProN,coxa
+720575941440928975,IN04B067,720575941582911865,Tergopleural/Pleural promotor MN,2,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941440928975,IN04B067,720575941621725948,Ta depressor MN,1,tarsus_depressor,dipalpha_ventralU,tarsus_depress_ventralU,65,left_t1,ProLN,tibia
+720575941440928975,IN04B067,720575941720479034,,8,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941445299732,IN04B093,720575941402088304,Sternal posterior rotator MN,2,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941445299732,IN04B093,720575941408338862,Tergotr. MN,18,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941445299732,IN04B093,720575941435830546,ltm1-tibia MN,2,long_tendon_muscle,B_femur,ltm_B,59,left_t1,ProLN,ltm
+720575941445299732,IN04B093,720575941455787245,Sternal anterior rotator MN,2,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941445299732,IN04B093,720575941461333648,Tergotr. MN,6,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941445299732,IN04B093,720575941481179066,Ti flexor MN,9,tibia_flexor,Fast,tibia_ta_flex_A,44,left_t1,ProLN,femur
+720575941445299732,IN04B093,720575941488205769,Ti flexor MN,1,tibia_flexor,_,tibia_ta_flex_A,41,left_t1,ProLN,femur
+720575941445299732,IN04B093,720575941497568199,Ti flexor MN,3,tibia_flexor,_,tibia_ta_flex_A,42,left_t1,ProLN,femur
+720575941445299732,IN04B093,720575941501929010,ltm MN,1,long_tendon_muscle,A,ltm_A,57,left_t1,ProLN,ltm
+720575941445299732,IN04B093,720575941524365337,ltm MN,1,long_tendon_muscle,A,ltm_A,56,left_t1,ProLN,ltm
+720575941445299732,IN04B093,720575941542454876,Ti flexor MN,8,tibia_flexor,_,tibia_ta_flex_A,43,left_t1,ProLN,femur
+720575941445299732,IN04B093,720575941625808330,Sternal posterior rotator MN,3,sternal_posterior_rotator,_,coxa_posterior,11,left_t1,ProAN,thorax
+720575941445299732,IN04B093,720575941639506207,Tergotr. MN,1,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941445299732,IN04B093,720575941642303944,Tergotr. MN,17,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941445299732,IN04B093,720575941667370739,Ti flexor MN,3,tibia_flexor,_,tibia_ta_flex_A,40,left_t1,ProLN,femur
+720575941445299732,IN04B093,720575941720479034,,1,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941454042605,IN04B028,720575941455787245,Sternal anterior rotator MN,1,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941454042605,IN04B028,720575941481179066,Ti flexor MN,3,tibia_flexor,Fast,tibia_ta_flex_A,44,left_t1,ProLN,femur
+720575941454042605,IN04B028,720575941498960546,Tergopleural/Pleural promotor MN,7,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941454042605,IN04B028,720575941506261538,Tergopleural/Pleural promotor MN,7,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941454042605,IN04B028,720575941548546696,,1,pleural_remotor_and_abductor,_,coxa_posterior,7,left_t1,ProAN,thorax
+720575941454042605,IN04B028,720575941561204626,Fe reductor MN,2,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941454042605,IN04B028,720575941627155238,Acc. ti flexor MN,1,accessory_tibia_flexor,B,tibia_ta_flex_B,53,left_t1,ProLN,femur
+720575941454042605,IN04B028,720575941639506207,Tergotr. MN,1,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941454042605,IN04B028,720575941668683687,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941454042605,IN04B028,720575941720479034,,1,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941457985951,IN04B070,720575941408338862,Tergotr. MN,12,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941457985951,IN04B070,720575941435830546,ltm1-tibia MN,2,long_tendon_muscle,B_femur,ltm_B,59,left_t1,ProLN,ltm
+720575941457985951,IN04B070,720575941461333648,Tergotr. MN,8,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941457985951,IN04B070,720575941488203209,ltm1-tibia MN,1,long_tendon_muscle,B,ltm_B,63,right_t1,ProLN,ltm
+720575941457985951,IN04B070,720575941516874094,Sternotrochanter MN,1,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941457985951,IN04B070,720575941524365337,ltm MN,1,long_tendon_muscle,A,ltm_A,56,left_t1,ProLN,ltm
+720575941457985951,IN04B070,720575941524748877,ltm1-tibia MN,3,long_tendon_muscle,B_femur,ltm_B,63,left_t1,ProLN,ltm
+720575941457985951,IN04B070,720575941625808330,Sternal posterior rotator MN,5,sternal_posterior_rotator,_,coxa_posterior,11,left_t1,ProAN,thorax
+720575941457985951,IN04B070,720575941639506207,Tergotr. MN,2,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941457985951,IN04B070,720575941642303944,Tergotr. MN,5,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941466447126,IN04B102,720575941402088304,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941466447126,IN04B102,720575941408338862,Tergotr. MN,16,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941466447126,IN04B102,720575941455787245,Sternal anterior rotator MN,6,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941466447126,IN04B102,720575941461333648,Tergotr. MN,11,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941466447126,IN04B102,720575941481179066,Ti flexor MN,5,tibia_flexor,Fast,tibia_ta_flex_A,44,left_t1,ProLN,femur
+720575941466447126,IN04B102,720575941488205769,Ti flexor MN,3,tibia_flexor,_,tibia_ta_flex_A,41,left_t1,ProLN,femur
+720575941466447126,IN04B102,720575941497568199,Ti flexor MN,2,tibia_flexor,_,tibia_ta_flex_A,42,left_t1,ProLN,femur
+720575941466447126,IN04B102,720575941506261538,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941466447126,IN04B102,720575941524748877,ltm1-tibia MN,1,long_tendon_muscle,B_femur,ltm_B,63,left_t1,ProLN,ltm
+720575941466447126,IN04B102,720575941536923624,Tr flexor MN,1,trochanter_flexor,ProAN,trochanter_flex,24,left_t1,ProAN,coxa
+720575941466447126,IN04B102,720575941542454876,Ti flexor MN,6,tibia_flexor,_,tibia_ta_flex_A,43,left_t1,ProLN,femur
+720575941466447126,IN04B102,720575941639506207,Tergotr. MN,7,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941466447126,IN04B102,720575941642303944,Tergotr. MN,31,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941466447126,IN04B102,720575941667370739,Ti flexor MN,3,tibia_flexor,_,tibia_ta_flex_A,40,left_t1,ProLN,femur
+720575941473429290,IN04B085,720575941402088304,Sternal posterior rotator MN,17,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941473429290,IN04B085,720575941408338862,Tergotr. MN,14,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941473429290,IN04B085,720575941450546857,Acc. ti flexor MN,2,accessory_tibia_flexor,A,tibia_ta_flex_A,48,left_t1,ProLN,femur
+720575941473429290,IN04B085,720575941455787245,Sternal anterior rotator MN,3,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941473429290,IN04B085,720575941460703245,Fe reductor MN,6,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941473429290,IN04B085,720575941461333648,Tergotr. MN,7,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941473429290,IN04B085,720575941478577231,Ti extensor MN,1,tibia_extensor,SETi,tibia_extend,38,left_t1,ProLN,femur
+720575941473429290,IN04B085,720575941486064962,Fe reductor MN,3,femur_reductor,_,femur_reduct,35,left_t1,ProLN,trochanter
+720575941473429290,IN04B085,720575941494164864,Pleural remotor/abductor MN,13,pleural_remotor_and_abductor,_,coxa_posterior,8,left_t1,ProAN,thorax
+720575941473429290,IN04B085,720575941497568199,Ti flexor MN,1,tibia_flexor,_,tibia_ta_flex_A,42,left_t1,ProLN,femur
+720575941473429290,IN04B085,720575941498960546,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941473429290,IN04B085,720575941506261538,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941473429290,IN04B085,720575941516874094,Sternotrochanter MN,1,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941473429290,IN04B085,720575941518133464,Sternal posterior rotator MN,5,sternal_posterior_rotator,_,coxa_posterior,9,left_t1,ProAN,thorax
+720575941473429290,IN04B085,720575941518851694,Tr flexor MN,1,trochanter_flexor,ProAN,trochanter_flex,22,left_t1,ProAN,coxa
+720575941473429290,IN04B085,720575941524365337,ltm MN,1,long_tendon_muscle,A,ltm_A,56,left_t1,ProLN,ltm
+720575941473429290,IN04B085,720575941524746573,Tr flexor MN,14,trochanter_flexor,VProN,trochanter_flex,27,left_t1,VProN,coxa
+720575941473429290,IN04B085,720575941527458562,Tr flexor MN,8,trochanter_flexor,ProAN,trochanter_flex,25,left_t1,ProAN,coxa
+720575941473429290,IN04B085,720575941527847608,Sternal adductor MN,1,sternal_adductor,_,coxa_rotate_adduct,6,left_t1,ProAN,thorax
+720575941473429290,IN04B085,720575941531923147,Sternal anterior rotator MN,7,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941473429290,IN04B085,720575941532427754,Tr flexor MN,9,trochanter_flexor,posterior_soma,trochanter_flex,23,left_t1,ProAN,coxa
+720575941473429290,IN04B085,720575941536923624,Tr flexor MN,11,trochanter_flexor,ProAN,trochanter_flex,24,left_t1,ProAN,coxa
+720575941473429290,IN04B085,720575941548546696,,2,pleural_remotor_and_abductor,_,coxa_posterior,7,left_t1,ProAN,thorax
+720575941473429290,IN04B085,720575941551356570,Tr flexor MN,10,trochanter_flexor,VProN,trochanter_flex,28,left_t1,VProN,coxa
+720575941473429290,IN04B085,720575941561204626,Fe reductor MN,11,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941473429290,IN04B085,720575941568724980,Tr flexor MN,29,trochanter_flexor,VProN,trochanter_flex,26,left_t1,VProN,coxa
+720575941473429290,IN04B085,720575941573516296,Tr flexor MN,6,accessory_trochanter_flexor,posterior_soma_ProLN,trochanter_flex,31,left_t1,ProLN,coxa
+720575941473429290,IN04B085,720575941582911865,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941473429290,IN04B085,720575941583323358,Acc. ti flexor MN,7,accessory_tibia_flexor,C,tibia_ta_flex_C,55,left_t1,ProLN,femur
+720575941473429290,IN04B085,720575941590872171,Acc. ti flexor MN,1,accessory_tibia_flexor,A,tibia_ta_flex_A,49,left_t1,ProLN,femur
+720575941473429290,IN04B085,720575941621725948,Ta depressor MN,1,tarsus_depressor,dipalpha_ventralU,tarsus_depress_ventralU,65,left_t1,ProLN,tibia
+720575941473429290,IN04B085,720575941625808330,Sternal posterior rotator MN,15,sternal_posterior_rotator,_,coxa_posterior,11,left_t1,ProAN,thorax
+720575941473429290,IN04B085,720575941639506207,Tergotr. MN,8,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941473429290,IN04B085,720575941642303944,Tergotr. MN,11,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941473429290,IN04B085,720575941668683687,Tergopleural/Pleural promotor MN,6,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941473429290,IN04B085,720575941720479034,,9,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941476033054,IN04B091,720575941402088304,Sternal posterior rotator MN,2,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941476033054,IN04B091,720575941406488494,Acc. ti flexor MN,2,accessory_tibia_flexor,A,tibia_ta_flex_A,46,left_t1,ProLN,femur
+720575941476033054,IN04B091,720575941450546857,Acc. ti flexor MN,2,accessory_tibia_flexor,A,tibia_ta_flex_A,48,left_t1,ProLN,femur
+720575941476033054,IN04B091,720575941455787245,Sternal anterior rotator MN,3,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941476033054,IN04B091,720575941461333648,Tergotr. MN,3,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941476033054,IN04B091,720575941464194902,Acc. ti flexor MN,5,accessory_tibia_flexor,B,tibia_ta_flex_B,54,left_t1,ProLN,femur
+720575941476033054,IN04B091,720575941464925462,ltm1-tibia MN,1,long_tendon_muscle,B,ltm_B,62,left_t1,ProLN,ltm
+720575941476033054,IN04B091,720575941479472258,Acc. ti flexor MN,1,accessory_tibia_flexor,B,tibia_ta_flex_B,52,left_t1,ProLN,femur
+720575941476033054,IN04B091,720575941481179066,Ti flexor MN,3,tibia_flexor,Fast,tibia_ta_flex_A,44,left_t1,ProLN,femur
+720575941476033054,IN04B091,720575941483515389,Sternotrochanter MN,9,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941476033054,IN04B091,720575941497568199,Ti flexor MN,8,tibia_flexor,_,tibia_ta_flex_A,42,left_t1,ProLN,femur
+720575941476033054,IN04B091,720575941498960546,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941476033054,IN04B091,720575941501929010,ltm MN,1,long_tendon_muscle,A,ltm_A,57,left_t1,ProLN,ltm
+720575941476033054,IN04B091,720575941506261538,Tergopleural/Pleural promotor MN,3,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941476033054,IN04B091,720575941515355795,Acc. ti flexor MN,1,accessory_tibia_flexor,A_out_of_bundle,tibia_ta_flex_A,45,left_t1,ProLN,femur
+720575941476033054,IN04B091,720575941516874094,Sternotrochanter MN,9,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941476033054,IN04B091,720575941524365337,ltm MN,1,long_tendon_muscle,A,ltm_A,56,left_t1,ProLN,ltm
+720575941476033054,IN04B091,720575941531923147,Sternal anterior rotator MN,1,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941476033054,IN04B091,720575941542454876,Ti flexor MN,5,tibia_flexor,_,tibia_ta_flex_A,43,left_t1,ProLN,femur
+720575941476033054,IN04B091,720575941561204626,Fe reductor MN,1,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941476033054,IN04B091,720575941582911865,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941476033054,IN04B091,720575941595856540,Acc. ti flexor MN,1,accessory_tibia_flexor,B,tibia_ta_flex_B,50,left_t1,ProLN,femur
+720575941476033054,IN04B091,720575941610029642,Acc. ti flexor MN,1,accessory_tibia_flexor,B,tibia_ta_flex_B,51,left_t1,ProLN,femur
+720575941476033054,IN04B091,720575941627155238,Acc. ti flexor MN,4,accessory_tibia_flexor,B,tibia_ta_flex_B,53,left_t1,ProLN,femur
+720575941476033054,IN04B091,720575941643180901,Acc. ti flexor MN,5,accessory_tibia_flexor,A,tibia_ta_flex_A,47,left_t1,ProLN,femur
+720575941476033054,IN04B091,720575941667370739,Ti flexor MN,2,tibia_flexor,_,tibia_ta_flex_A,40,left_t1,ProLN,femur
+720575941476033054,IN04B091,720575941668683687,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941476033054,IN04B091,720575941720479034,,13,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941477927298,IN04B059,720575941408338862,Tergotr. MN,18,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941477927298,IN04B059,720575941450546857,Acc. ti flexor MN,1,accessory_tibia_flexor,A,tibia_ta_flex_A,48,left_t1,ProLN,femur
+720575941477927298,IN04B059,720575941455787245,Sternal anterior rotator MN,2,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941477927298,IN04B059,720575941461333648,Tergotr. MN,34,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941477927298,IN04B059,720575941481179066,Ti flexor MN,3,tibia_flexor,Fast,tibia_ta_flex_A,44,left_t1,ProLN,femur
+720575941477927298,IN04B059,720575941516874094,Sternotrochanter MN,8,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941477927298,IN04B059,720575941531923147,Sternal anterior rotator MN,1,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941477927298,IN04B059,720575941625808330,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,11,left_t1,ProAN,thorax
+720575941477927298,IN04B059,720575941627155238,Acc. ti flexor MN,1,accessory_tibia_flexor,B,tibia_ta_flex_B,53,left_t1,ProLN,femur
+720575941477927298,IN04B059,720575941639506207,Tergotr. MN,26,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941477927298,IN04B059,720575941642303944,Tergotr. MN,18,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941477927298,IN04B059,720575941720479034,,3,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941478849857,IN04B066,720575941402088304,Sternal posterior rotator MN,2,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941478849857,IN04B066,720575941408338862,Tergotr. MN,2,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941478849857,IN04B066,720575941460703245,Fe reductor MN,1,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941478849857,IN04B066,720575941461333648,Tergotr. MN,2,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941478849857,IN04B066,720575941478577231,Ti extensor MN,7,tibia_extensor,SETi,tibia_extend,38,left_t1,ProLN,femur
+720575941478849857,IN04B066,720575941483515389,Sternotrochanter MN,5,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941478849857,IN04B066,720575941498960546,Tergopleural/Pleural promotor MN,2,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941478849857,IN04B066,720575941506261538,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941478849857,IN04B066,720575941516874094,Sternotrochanter MN,2,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941478849857,IN04B066,720575941518133464,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,9,left_t1,ProAN,thorax
+720575941478849857,IN04B066,720575941531923147,Sternal anterior rotator MN,1,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941478849857,IN04B066,720575941582911865,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941478849857,IN04B066,720575941583323358,Acc. ti flexor MN,1,accessory_tibia_flexor,C,tibia_ta_flex_C,55,left_t1,ProLN,femur
+720575941478849857,IN04B066,720575941625808330,Sternal posterior rotator MN,2,sternal_posterior_rotator,_,coxa_posterior,11,left_t1,ProAN,thorax
+720575941478849857,IN04B066,720575941639506207,Tergotr. MN,1,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941478849857,IN04B066,720575941642303944,Tergotr. MN,8,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941478849857,IN04B066,720575941643180901,Acc. ti flexor MN,1,accessory_tibia_flexor,A,tibia_ta_flex_A,47,left_t1,ProLN,femur
+720575941478849857,IN04B066,720575941720479034,,9,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941479094211,IN04B031,720575941402088304,Sternal posterior rotator MN,2,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941479094211,IN04B031,720575941406488494,Acc. ti flexor MN,1,accessory_tibia_flexor,A,tibia_ta_flex_A,46,left_t1,ProLN,femur
+720575941479094211,IN04B031,720575941408338862,Tergotr. MN,4,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941479094211,IN04B031,720575941455787245,Sternal anterior rotator MN,2,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941479094211,IN04B031,720575941457290733,EN00B008,1,VUM,left_ProAN_left_ProLN_left_VProN_right_ProAN_right_VProN_right_ProLN,VUM,1,left_right_t1,left_ProAN_left_ProLN_left_VProN_right_ProAN_right_VProN_right_ProLN,unknown
+720575941479094211,IN04B031,720575941460703245,Fe reductor MN,2,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941479094211,IN04B031,720575941461333648,Tergotr. MN,8,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941479094211,IN04B031,720575941478577231,Ti extensor MN,31,tibia_extensor,SETi,tibia_extend,38,left_t1,ProLN,femur
+720575941479094211,IN04B031,720575941481179066,Ti flexor MN,2,tibia_flexor,Fast,tibia_ta_flex_A,44,left_t1,ProLN,femur
+720575941479094211,IN04B031,720575941483515389,Sternotrochanter MN,5,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941479094211,IN04B031,720575941498960546,Tergopleural/Pleural promotor MN,19,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941479094211,IN04B031,720575941506261538,Tergopleural/Pleural promotor MN,27,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941479094211,IN04B031,720575941516874094,Sternotrochanter MN,4,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941479094211,IN04B031,720575941518133464,Sternal posterior rotator MN,2,sternal_posterior_rotator,_,coxa_posterior,9,left_t1,ProAN,thorax
+720575941479094211,IN04B031,720575941518851694,Tr flexor MN,2,trochanter_flexor,ProAN,trochanter_flex,22,left_t1,ProAN,coxa
+720575941479094211,IN04B031,720575941527458562,Tr flexor MN,1,trochanter_flexor,ProAN,trochanter_flex,25,left_t1,ProAN,coxa
+720575941479094211,IN04B031,720575941536923624,Tr flexor MN,1,trochanter_flexor,ProAN,trochanter_flex,24,left_t1,ProAN,coxa
+720575941479094211,IN04B031,720575941551356570,Tr flexor MN,1,trochanter_flexor,VProN,trochanter_flex,28,left_t1,VProN,coxa
+720575941479094211,IN04B031,720575941561204626,Fe reductor MN,1,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941479094211,IN04B031,720575941582911865,Tergopleural/Pleural promotor MN,3,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941479094211,IN04B031,720575941639281525,Ti extensor MN,65,tibia_extensor,FETi,tibia_extend,39,left_t1,ProLN,femur
+720575941479094211,IN04B031,720575941642303944,Tergotr. MN,3,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941479094211,IN04B031,720575941668683687,Tergopleural/Pleural promotor MN,2,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941479094211,IN04B031,720575941720479034,,16,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941479887267,IN04B066,720575941402088304,Sternal posterior rotator MN,4,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941479887267,IN04B066,720575941461333648,Tergotr. MN,1,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941479887267,IN04B066,720575941483515389,Sternotrochanter MN,1,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941479887267,IN04B066,720575941486064962,Fe reductor MN,1,femur_reductor,_,femur_reduct,35,left_t1,ProLN,trochanter
+720575941479887267,IN04B066,720575941494164864,Pleural remotor/abductor MN,2,pleural_remotor_and_abductor,_,coxa_posterior,8,left_t1,ProAN,thorax
+720575941479887267,IN04B066,720575941498960546,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941479887267,IN04B066,720575941506261538,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941479887267,IN04B066,720575941516874094,Sternotrochanter MN,5,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941479887267,IN04B066,720575941548546696,,2,pleural_remotor_and_abductor,_,coxa_posterior,7,left_t1,ProAN,thorax
+720575941479887267,IN04B066,720575941639281525,Ti extensor MN,1,tibia_extensor,FETi,tibia_extend,39,left_t1,ProLN,femur
+720575941479887267,IN04B066,720575941720479034,,2,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941481979075,IN04B081,720575941402088304,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941481979075,IN04B081,720575941406488494,Acc. ti flexor MN,1,accessory_tibia_flexor,A,tibia_ta_flex_A,46,left_t1,ProLN,femur
+720575941481979075,IN04B081,720575941455787245,Sternal anterior rotator MN,28,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941481979075,IN04B081,720575941460703245,Fe reductor MN,1,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941481979075,IN04B081,720575941494164864,Pleural remotor/abductor MN,1,pleural_remotor_and_abductor,_,coxa_posterior,8,left_t1,ProAN,thorax
+720575941481979075,IN04B081,720575941498960546,Tergopleural/Pleural promotor MN,17,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941481979075,IN04B081,720575941506261538,Tergopleural/Pleural promotor MN,17,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941481979075,IN04B081,720575941527847608,Sternal adductor MN,1,sternal_adductor,_,coxa_rotate_adduct,6,left_t1,ProAN,thorax
+720575941481979075,IN04B081,720575941531923147,Sternal anterior rotator MN,21,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941481979075,IN04B081,720575941561204626,Fe reductor MN,7,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941481979075,IN04B081,720575941573516296,Tr flexor MN,1,accessory_trochanter_flexor,posterior_soma_ProLN,trochanter_flex,31,left_t1,ProLN,coxa
+720575941481979075,IN04B081,720575941582911865,Tergopleural/Pleural promotor MN,3,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941481979075,IN04B081,720575941667370739,Ti flexor MN,1,tibia_flexor,_,tibia_ta_flex_A,40,left_t1,ProLN,femur
+720575941481979075,IN04B081,720575941668683687,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941482086854,IN04B038,720575941402088304,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941482086854,IN04B038,720575941455787245,Sternal anterior rotator MN,3,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941482086854,IN04B038,720575941460703245,Fe reductor MN,19,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941482086854,IN04B038,720575941478577231,Ti extensor MN,13,tibia_extensor,SETi,tibia_extend,38,left_t1,ProLN,femur
+720575941482086854,IN04B038,720575941483515389,Sternotrochanter MN,2,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941482086854,IN04B038,720575941498960546,Tergopleural/Pleural promotor MN,33,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941482086854,IN04B038,720575941506261538,Tergopleural/Pleural promotor MN,24,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941482086854,IN04B038,720575941527458562,Tr flexor MN,1,trochanter_flexor,ProAN,trochanter_flex,25,left_t1,ProAN,coxa
+720575941482086854,IN04B038,720575941531923147,Sternal anterior rotator MN,1,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941482086854,IN04B038,720575941536923624,Tr flexor MN,1,trochanter_flexor,ProAN,trochanter_flex,24,left_t1,ProAN,coxa
+720575941482086854,IN04B038,720575941561204626,Fe reductor MN,39,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941482086854,IN04B038,720575941568724980,Tr flexor MN,2,trochanter_flexor,VProN,trochanter_flex,26,left_t1,VProN,coxa
+720575941482086854,IN04B038,720575941573516296,Tr flexor MN,1,accessory_trochanter_flexor,posterior_soma_ProLN,trochanter_flex,31,left_t1,ProLN,coxa
+720575941482086854,IN04B038,720575941621725948,Ta depressor MN,1,tarsus_depressor,dipalpha_ventralU,tarsus_depress_ventralU,65,left_t1,ProLN,tibia
+720575941482086854,IN04B038,720575941625808330,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,11,left_t1,ProAN,thorax
+720575941482086854,IN04B038,720575941639281525,Ti extensor MN,8,tibia_extensor,FETi,tibia_extend,39,left_t1,ProLN,femur
+720575941482086854,IN04B038,720575941642303944,Tergotr. MN,3,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941482086854,IN04B038,720575941668683687,Tergopleural/Pleural promotor MN,9,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941482086854,IN04B038,720575941720479034,,5,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941485267920,IN04B091,720575941406488494,Acc. ti flexor MN,4,accessory_tibia_flexor,A,tibia_ta_flex_A,46,left_t1,ProLN,femur
+720575941485267920,IN04B091,720575941408338862,Tergotr. MN,1,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941485267920,IN04B091,720575941450546857,Acc. ti flexor MN,7,accessory_tibia_flexor,A,tibia_ta_flex_A,48,left_t1,ProLN,femur
+720575941485267920,IN04B091,720575941457290733,EN00B008,1,VUM,left_ProAN_left_ProLN_left_VProN_right_ProAN_right_VProN_right_ProLN,VUM,1,left_right_t1,left_ProAN_left_ProLN_left_VProN_right_ProAN_right_VProN_right_ProLN,unknown
+720575941485267920,IN04B091,720575941464194902,Acc. ti flexor MN,2,accessory_tibia_flexor,B,tibia_ta_flex_B,54,left_t1,ProLN,femur
+720575941485267920,IN04B091,720575941464925462,ltm1-tibia MN,5,long_tendon_muscle,B,ltm_B,62,left_t1,ProLN,ltm
+720575941485267920,IN04B091,720575941479472258,Acc. ti flexor MN,1,accessory_tibia_flexor,B,tibia_ta_flex_B,52,left_t1,ProLN,femur
+720575941485267920,IN04B091,720575941481179066,Ti flexor MN,1,tibia_flexor,Fast,tibia_ta_flex_A,44,left_t1,ProLN,femur
+720575941485267920,IN04B091,720575941483515389,Sternotrochanter MN,4,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941485267920,IN04B091,720575941488205769,Ti flexor MN,2,tibia_flexor,_,tibia_ta_flex_A,41,left_t1,ProLN,femur
+720575941485267920,IN04B091,720575941489123047,ltm1-tibia MN,2,long_tendon_muscle,B,ltm_B,61,left_t1,ProLN,ltm
+720575941485267920,IN04B091,720575941494164864,Pleural remotor/abductor MN,3,pleural_remotor_and_abductor,_,coxa_posterior,8,left_t1,ProAN,thorax
+720575941485267920,IN04B091,720575941497568199,Ti flexor MN,14,tibia_flexor,_,tibia_ta_flex_A,42,left_t1,ProLN,femur
+720575941485267920,IN04B091,720575941501929010,ltm MN,2,long_tendon_muscle,A,ltm_A,57,left_t1,ProLN,ltm
+720575941485267920,IN04B091,720575941507031612,Sternotrochanter MN,6,sternotrochanter_extensor,_,trochanter_extend,17,left_t1,VProN,thorax
+720575941485267920,IN04B091,720575941516874094,Sternotrochanter MN,16,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941485267920,IN04B091,720575941536923624,Tr flexor MN,2,trochanter_flexor,ProAN,trochanter_flex,24,left_t1,ProAN,coxa
+720575941485267920,IN04B091,720575941542454876,Ti flexor MN,9,tibia_flexor,_,tibia_ta_flex_A,43,left_t1,ProLN,femur
+720575941485267920,IN04B091,720575941545479868,Tr flexor MN,3,accessory_trochanter_flexor,_,trochanter_flex,29,left_t1,ProLN,coxa
+720575941485267920,IN04B091,720575941582911865,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941485267920,IN04B091,720575941590872171,Acc. ti flexor MN,8,accessory_tibia_flexor,A,tibia_ta_flex_A,49,left_t1,ProLN,femur
+720575941485267920,IN04B091,720575941595856540,Acc. ti flexor MN,3,accessory_tibia_flexor,B,tibia_ta_flex_B,50,left_t1,ProLN,femur
+720575941485267920,IN04B091,720575941643180901,Acc. ti flexor MN,1,accessory_tibia_flexor,A,tibia_ta_flex_A,47,left_t1,ProLN,femur
+720575941485267920,IN04B091,720575941668683687,Tergopleural/Pleural promotor MN,4,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941485267920,IN04B091,720575941720479034,,14,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941486839046,AN04B004,720575941455787245,Sternal anterior rotator MN,1,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941486839046,AN04B004,720575941460703245,Fe reductor MN,13,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941486839046,AN04B004,720575941481179066,Ti flexor MN,1,tibia_flexor,Fast,tibia_ta_flex_A,44,left_t1,ProLN,femur
+720575941486839046,AN04B004,720575941498960546,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941486839046,AN04B004,720575941506261538,Tergopleural/Pleural promotor MN,4,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941486839046,AN04B004,720575941518851694,Tr flexor MN,3,trochanter_flexor,ProAN,trochanter_flex,22,left_t1,ProAN,coxa
+720575941486839046,AN04B004,720575941524746573,Tr flexor MN,2,trochanter_flexor,VProN,trochanter_flex,27,left_t1,VProN,coxa
+720575941486839046,AN04B004,720575941527458562,Tr flexor MN,2,trochanter_flexor,ProAN,trochanter_flex,25,left_t1,ProAN,coxa
+720575941486839046,AN04B004,720575941532427754,Tr flexor MN,2,trochanter_flexor,posterior_soma,trochanter_flex,23,left_t1,ProAN,coxa
+720575941486839046,AN04B004,720575941536923624,Tr flexor MN,6,trochanter_flexor,ProAN,trochanter_flex,24,left_t1,ProAN,coxa
+720575941486839046,AN04B004,720575941537008370,Sternal adductor MN,1,accessory_trochanter_flexor,_,trochanter_flex,24,left_t2,MesoLN,coxa
+720575941486839046,AN04B004,720575941561204626,Fe reductor MN,21,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941486839046,AN04B004,720575941568724980,Tr flexor MN,8,trochanter_flexor,VProN,trochanter_flex,26,left_t1,VProN,coxa
+720575941486839046,AN04B004,720575941631437548,MNml79,4,tarsus_depressor,dipalpha_ventralU,tarsus_depress_ventralU,57,left_t2,MesoLN,ltm
+720575941490860464,IN04B070,720575941408338862,Tergotr. MN,6,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941490860464,IN04B070,720575941450546857,Acc. ti flexor MN,2,accessory_tibia_flexor,A,tibia_ta_flex_A,48,left_t1,ProLN,femur
+720575941490860464,IN04B070,720575941455787245,Sternal anterior rotator MN,1,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941490860464,IN04B070,720575941461333648,Tergotr. MN,14,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941490860464,IN04B070,720575941479472258,Acc. ti flexor MN,2,accessory_tibia_flexor,B,tibia_ta_flex_B,52,left_t1,ProLN,femur
+720575941490860464,IN04B070,720575941481179066,Ti flexor MN,1,tibia_flexor,Fast,tibia_ta_flex_A,44,left_t1,ProLN,femur
+720575941490860464,IN04B070,720575941507031612,Sternotrochanter MN,1,sternotrochanter_extensor,_,trochanter_extend,17,left_t1,VProN,thorax
+720575941490860464,IN04B070,720575941516874094,Sternotrochanter MN,2,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941490860464,IN04B070,720575941524748877,ltm1-tibia MN,1,long_tendon_muscle,B_femur,ltm_B,63,left_t1,ProLN,ltm
+720575941490860464,IN04B070,720575941531923147,Sternal anterior rotator MN,3,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941490860464,IN04B070,720575941542454876,Ti flexor MN,1,tibia_flexor,_,tibia_ta_flex_A,43,left_t1,ProLN,femur
+720575941490860464,IN04B070,720575941590872171,Acc. ti flexor MN,2,accessory_tibia_flexor,A,tibia_ta_flex_A,49,left_t1,ProLN,femur
+720575941490860464,IN04B070,720575941625808330,Sternal posterior rotator MN,3,sternal_posterior_rotator,_,coxa_posterior,11,left_t1,ProAN,thorax
+720575941490860464,IN04B070,720575941639506207,Tergotr. MN,7,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941490860464,IN04B070,720575941642303944,Tergotr. MN,12,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941496273633,IN04B101,720575941455787245,Sternal anterior rotator MN,7,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941496273633,IN04B101,720575941498960546,Tergopleural/Pleural promotor MN,13,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941496273633,IN04B101,720575941506261538,Tergopleural/Pleural promotor MN,13,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941496273633,IN04B101,720575941508205185,Fe reductor MN,2,femur_reductor,tiny,femur_reduct,33,left_t1,ProLN,trochanter
+720575941496273633,IN04B101,720575941536923624,Tr flexor MN,1,trochanter_flexor,ProAN,trochanter_flex,24,left_t1,ProAN,coxa
+720575941496273633,IN04B101,720575941551356570,Tr flexor MN,3,trochanter_flexor,VProN,trochanter_flex,28,left_t1,VProN,coxa
+720575941496273633,IN04B101,720575941561204626,Fe reductor MN,7,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941496273633,IN04B101,720575941582911865,Tergopleural/Pleural promotor MN,6,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941496273633,IN04B101,720575941668683687,Tergopleural/Pleural promotor MN,9,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941502541291,IN04B101,720575941455787245,Sternal anterior rotator MN,52,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941502541291,IN04B101,720575941460703245,Fe reductor MN,11,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941502541291,IN04B101,720575941486064962,Fe reductor MN,2,femur_reductor,_,femur_reduct,35,left_t1,ProLN,trochanter
+720575941502541291,IN04B101,720575941498960546,Tergopleural/Pleural promotor MN,25,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941502541291,IN04B101,720575941506261538,Tergopleural/Pleural promotor MN,43,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941502541291,IN04B101,720575941508205185,Fe reductor MN,2,femur_reductor,tiny,femur_reduct,33,left_t1,ProLN,trochanter
+720575941502541291,IN04B101,720575941516874094,Sternotrochanter MN,1,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941502541291,IN04B101,720575941518133464,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,9,left_t1,ProAN,thorax
+720575941502541291,IN04B101,720575941518851694,Tr flexor MN,1,trochanter_flexor,ProAN,trochanter_flex,22,left_t1,ProAN,coxa
+720575941502541291,IN04B101,720575941524746573,Tr flexor MN,1,trochanter_flexor,VProN,trochanter_flex,27,left_t1,VProN,coxa
+720575941502541291,IN04B101,720575941527458562,Tr flexor MN,2,trochanter_flexor,ProAN,trochanter_flex,25,left_t1,ProAN,coxa
+720575941502541291,IN04B101,720575941527847608,Sternal adductor MN,4,sternal_adductor,_,coxa_rotate_adduct,6,left_t1,ProAN,thorax
+720575941502541291,IN04B101,720575941531923147,Sternal anterior rotator MN,30,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941502541291,IN04B101,720575941536923624,Tr flexor MN,1,trochanter_flexor,ProAN,trochanter_flex,24,left_t1,ProAN,coxa
+720575941502541291,IN04B101,720575941551356570,Tr flexor MN,9,trochanter_flexor,VProN,trochanter_flex,28,left_t1,VProN,coxa
+720575941502541291,IN04B101,720575941561204626,Fe reductor MN,18,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941502541291,IN04B101,720575941568724980,Tr flexor MN,5,trochanter_flexor,VProN,trochanter_flex,26,left_t1,VProN,coxa
+720575941502541291,IN04B101,720575941573516296,Tr flexor MN,3,accessory_trochanter_flexor,posterior_soma_ProLN,trochanter_flex,31,left_t1,ProLN,coxa
+720575941502541291,IN04B101,720575941582911865,Tergopleural/Pleural promotor MN,15,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941502541291,IN04B101,720575941668683687,Tergopleural/Pleural promotor MN,4,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941502541291,IN04B101,720575941720479034,,1,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941503517234,IN04B073,720575941455787245,Sternal anterior rotator MN,1,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941503517234,IN04B073,720575941460703245,Fe reductor MN,20,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941503517234,IN04B073,720575941461333648,Tergotr. MN,1,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941503517234,IN04B073,720575941469052535,Fe reductor MN,3,femur_reductor,_,femur_reduct,34,left_t1,ProLN,trochanter
+720575941503517234,IN04B073,720575941483515389,Sternotrochanter MN,5,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941503517234,IN04B073,720575941486064962,Fe reductor MN,5,femur_reductor,_,femur_reduct,35,left_t1,ProLN,trochanter
+720575941503517234,IN04B073,720575941498960546,Tergopleural/Pleural promotor MN,20,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941503517234,IN04B073,720575941506261538,Tergopleural/Pleural promotor MN,32,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941503517234,IN04B073,720575941507031612,Sternotrochanter MN,2,sternotrochanter_extensor,_,trochanter_extend,17,left_t1,VProN,thorax
+720575941503517234,IN04B073,720575941516874094,Sternotrochanter MN,3,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941503517234,IN04B073,720575941527847608,Sternal adductor MN,1,sternal_adductor,_,coxa_rotate_adduct,6,left_t1,ProAN,thorax
+720575941503517234,IN04B073,720575941561204626,Fe reductor MN,25,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941503517234,IN04B073,720575941582911865,Tergopleural/Pleural promotor MN,12,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941503517234,IN04B073,720575941639506207,Tergotr. MN,1,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941503517234,IN04B073,720575941668683687,Tergopleural/Pleural promotor MN,22,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941503517234,IN04B073,720575941720479034,,34,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941503657893,IN04B015,720575941402088304,Sternal posterior rotator MN,4,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941503657893,IN04B015,720575941455787245,Sternal anterior rotator MN,110,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941503657893,IN04B015,720575941460703245,Fe reductor MN,11,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941503657893,IN04B015,720575941469052535,Fe reductor MN,1,femur_reductor,_,femur_reduct,34,left_t1,ProLN,trochanter
+720575941503657893,IN04B015,720575941478577231,Ti extensor MN,2,tibia_extensor,SETi,tibia_extend,38,left_t1,ProLN,femur
+720575941503657893,IN04B015,720575941486064962,Fe reductor MN,8,femur_reductor,_,femur_reduct,35,left_t1,ProLN,trochanter
+720575941503657893,IN04B015,720575941498960546,Tergopleural/Pleural promotor MN,33,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941503657893,IN04B015,720575941506261538,Tergopleural/Pleural promotor MN,45,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941503657893,IN04B015,720575941518851694,Tr flexor MN,1,trochanter_flexor,ProAN,trochanter_flex,22,left_t1,ProAN,coxa
+720575941503657893,IN04B015,720575941524746573,Tr flexor MN,3,trochanter_flexor,VProN,trochanter_flex,27,left_t1,VProN,coxa
+720575941503657893,IN04B015,720575941527458562,Tr flexor MN,2,trochanter_flexor,ProAN,trochanter_flex,25,left_t1,ProAN,coxa
+720575941503657893,IN04B015,720575941527847608,Sternal adductor MN,4,sternal_adductor,_,coxa_rotate_adduct,6,left_t1,ProAN,thorax
+720575941503657893,IN04B015,720575941531923147,Sternal anterior rotator MN,88,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941503657893,IN04B015,720575941551356570,Tr flexor MN,5,trochanter_flexor,VProN,trochanter_flex,28,left_t1,VProN,coxa
+720575941503657893,IN04B015,720575941561204626,Fe reductor MN,24,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941503657893,IN04B015,720575941573516296,Tr flexor MN,2,accessory_trochanter_flexor,posterior_soma_ProLN,trochanter_flex,31,left_t1,ProLN,coxa
+720575941503657893,IN04B015,720575941582911865,Tergopleural/Pleural promotor MN,18,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941503657893,IN04B015,720575941642303944,Tergotr. MN,1,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941503657893,IN04B015,720575941668683687,Tergopleural/Pleural promotor MN,14,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941503657893,IN04B015,720575941720479034,,1,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941503657893,IN04B015,720575941720492346,Ta levator MN,1,tarsus_retro_depressor,medial,tarsus_depress_medial,64,left_t1,ProLN,tibia
+720575941504558661,IN04B101,720575941455787245,Sternal anterior rotator MN,13,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941504558661,IN04B101,720575941460703245,Fe reductor MN,13,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941504558661,IN04B101,720575941469052535,Fe reductor MN,2,femur_reductor,_,femur_reduct,34,left_t1,ProLN,trochanter
+720575941504558661,IN04B101,720575941486064962,Fe reductor MN,2,femur_reductor,_,femur_reduct,35,left_t1,ProLN,trochanter
+720575941504558661,IN04B101,720575941498960546,Tergopleural/Pleural promotor MN,17,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941504558661,IN04B101,720575941506261538,Tergopleural/Pleural promotor MN,11,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941504558661,IN04B101,720575941524746573,Tr flexor MN,1,trochanter_flexor,VProN,trochanter_flex,27,left_t1,VProN,coxa
+720575941504558661,IN04B101,720575941527458562,Tr flexor MN,3,trochanter_flexor,ProAN,trochanter_flex,25,left_t1,ProAN,coxa
+720575941504558661,IN04B101,720575941527847608,Sternal adductor MN,2,sternal_adductor,_,coxa_rotate_adduct,6,left_t1,ProAN,thorax
+720575941504558661,IN04B101,720575941531923147,Sternal anterior rotator MN,7,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941504558661,IN04B101,720575941551356570,Tr flexor MN,2,trochanter_flexor,VProN,trochanter_flex,28,left_t1,VProN,coxa
+720575941504558661,IN04B101,720575941561204626,Fe reductor MN,22,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941504558661,IN04B101,720575941568724980,Tr flexor MN,2,trochanter_flexor,VProN,trochanter_flex,26,left_t1,VProN,coxa
+720575941504558661,IN04B101,720575941582911865,Tergopleural/Pleural promotor MN,6,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941504558661,IN04B101,720575941625808330,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,11,left_t1,ProAN,thorax
+720575941504558661,IN04B101,720575941639281525,Ti extensor MN,1,tibia_extensor,FETi,tibia_extend,39,left_t1,ProLN,femur
+720575941504558661,IN04B101,720575941668683687,Tergopleural/Pleural promotor MN,2,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941504723138,IN04B047,720575941402088304,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941504723138,IN04B047,720575941460703245,Fe reductor MN,3,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941504723138,IN04B047,720575941494164864,Pleural remotor/abductor MN,8,pleural_remotor_and_abductor,_,coxa_posterior,8,left_t1,ProAN,thorax
+720575941504723138,IN04B047,720575941498960546,Tergopleural/Pleural promotor MN,45,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941504723138,IN04B047,720575941506261538,Tergopleural/Pleural promotor MN,29,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941504723138,IN04B047,720575941508205185,Fe reductor MN,3,femur_reductor,tiny,femur_reduct,33,left_t1,ProLN,trochanter
+720575941504723138,IN04B047,720575941518851694,Tr flexor MN,3,trochanter_flexor,ProAN,trochanter_flex,22,left_t1,ProAN,coxa
+720575941504723138,IN04B047,720575941532427754,Tr flexor MN,4,trochanter_flexor,posterior_soma,trochanter_flex,23,left_t1,ProAN,coxa
+720575941504723138,IN04B047,720575941548546696,,5,pleural_remotor_and_abductor,_,coxa_posterior,7,left_t1,ProAN,thorax
+720575941504723138,IN04B047,720575941561204626,Fe reductor MN,1,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941504723138,IN04B047,720575941582911865,Tergopleural/Pleural promotor MN,8,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941504723138,IN04B047,720575941643180901,Acc. ti flexor MN,5,accessory_tibia_flexor,A,tibia_ta_flex_A,47,left_t1,ProLN,femur
+720575941504723138,IN04B047,720575941668683687,Tergopleural/Pleural promotor MN,5,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941504723138,IN04B047,720575941720479034,,12,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941504759612,IN04B100,720575941402088304,Sternal posterior rotator MN,20,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941504759612,IN04B100,720575941408338862,Tergotr. MN,14,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941504759612,IN04B100,720575941461333648,Tergotr. MN,3,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941504759612,IN04B100,720575941483515389,Sternotrochanter MN,7,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941504759612,IN04B100,720575941486064962,Fe reductor MN,1,femur_reductor,_,femur_reduct,35,left_t1,ProLN,trochanter
+720575941504759612,IN04B100,720575941494164864,Pleural remotor/abductor MN,13,pleural_remotor_and_abductor,_,coxa_posterior,8,left_t1,ProAN,thorax
+720575941504759612,IN04B100,720575941498960546,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941504759612,IN04B100,720575941507031612,Sternotrochanter MN,8,sternotrochanter_extensor,_,trochanter_extend,17,left_t1,VProN,thorax
+720575941504759612,IN04B100,720575941515355795,Acc. ti flexor MN,1,accessory_tibia_flexor,A_out_of_bundle,tibia_ta_flex_A,45,left_t1,ProLN,femur
+720575941504759612,IN04B100,720575941516874094,Sternotrochanter MN,2,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941504759612,IN04B100,720575941518133464,Sternal posterior rotator MN,6,sternal_posterior_rotator,_,coxa_posterior,9,left_t1,ProAN,thorax
+720575941504759612,IN04B100,720575941527847608,Sternal adductor MN,1,sternal_adductor,_,coxa_rotate_adduct,6,left_t1,ProAN,thorax
+720575941504759612,IN04B100,720575941531504357,Tr flexor MN,3,accessory_trochanter_flexor,posterior_soma_ProLN,trochanter_flex,30,left_t1,ProLN,coxa
+720575941504759612,IN04B100,720575941551356570,Tr flexor MN,1,trochanter_flexor,VProN,trochanter_flex,28,left_t1,VProN,coxa
+720575941504759612,IN04B100,720575941561204626,Fe reductor MN,1,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941504759612,IN04B100,720575941625808330,Sternal posterior rotator MN,22,sternal_posterior_rotator,_,coxa_posterior,11,left_t1,ProAN,thorax
+720575941504759612,IN04B100,720575941639506207,Tergotr. MN,8,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941504759612,IN04B100,720575941642303944,Tergotr. MN,22,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941504759612,IN04B100,720575941720479034,,1,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941505874561,IN04B031,720575941402088304,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941505874561,IN04B031,720575941408338862,Tergotr. MN,5,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941505874561,IN04B031,720575941455787245,Sternal anterior rotator MN,3,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941505874561,IN04B031,720575941461333648,Tergotr. MN,14,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941505874561,IN04B031,720575941478577231,Ti extensor MN,25,tibia_extensor,SETi,tibia_extend,38,left_t1,ProLN,femur
+720575941505874561,IN04B031,720575941498960546,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941505874561,IN04B031,720575941501929010,ltm MN,2,long_tendon_muscle,A,ltm_A,57,left_t1,ProLN,ltm
+720575941505874561,IN04B031,720575941506261538,Tergopleural/Pleural promotor MN,4,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941505874561,IN04B031,720575941516874094,Sternotrochanter MN,3,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941505874561,IN04B031,720575941524746573,Tr flexor MN,1,trochanter_flexor,VProN,trochanter_flex,27,left_t1,VProN,coxa
+720575941505874561,IN04B031,720575941531923147,Sternal anterior rotator MN,1,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941505874561,IN04B031,720575941536923624,Tr flexor MN,1,trochanter_flexor,ProAN,trochanter_flex,24,left_t1,ProAN,coxa
+720575941505874561,IN04B031,720575941561204626,Fe reductor MN,5,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941505874561,IN04B031,720575941570833736,Acc. ti flexor MN,1,tarsus_depressor,B,tibia_ta_flex_B,67,left_t1,ProLN,tibia
+720575941505874561,IN04B031,720575941582911865,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941505874561,IN04B031,720575941639281525,Ti extensor MN,37,tibia_extensor,FETi,tibia_extend,39,left_t1,ProLN,femur
+720575941505874561,IN04B031,720575941639506207,Tergotr. MN,1,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941505874561,IN04B031,720575941642303944,Tergotr. MN,8,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941505874561,IN04B031,720575941720479034,,8,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941511407057,IN04B081,720575941406488494,Acc. ti flexor MN,1,accessory_tibia_flexor,A,tibia_ta_flex_A,46,left_t1,ProLN,femur
+720575941511407057,IN04B081,720575941455787245,Sternal anterior rotator MN,44,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941511407057,IN04B081,720575941460703245,Fe reductor MN,1,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941511407057,IN04B081,720575941481179066,Ti flexor MN,4,tibia_flexor,Fast,tibia_ta_flex_A,44,left_t1,ProLN,femur
+720575941511407057,IN04B081,720575941483515389,Sternotrochanter MN,1,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941511407057,IN04B081,720575941494164864,Pleural remotor/abductor MN,1,pleural_remotor_and_abductor,_,coxa_posterior,8,left_t1,ProAN,thorax
+720575941511407057,IN04B081,720575941498960546,Tergopleural/Pleural promotor MN,16,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941511407057,IN04B081,720575941506261538,Tergopleural/Pleural promotor MN,19,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941511407057,IN04B081,720575941527847608,Sternal adductor MN,3,sternal_adductor,_,coxa_rotate_adduct,6,left_t1,ProAN,thorax
+720575941511407057,IN04B081,720575941531923147,Sternal anterior rotator MN,39,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941511407057,IN04B081,720575941561204626,Fe reductor MN,5,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941511407057,IN04B081,720575941582911865,Tergopleural/Pleural promotor MN,3,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941511407057,IN04B081,720575941627155238,Acc. ti flexor MN,1,accessory_tibia_flexor,B,tibia_ta_flex_B,53,left_t1,ProLN,femur
+720575941511407057,IN04B081,720575941668683687,Tergopleural/Pleural promotor MN,2,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941511407057,IN04B081,720575941720479034,,1,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941511836944,AN04B023,720575941515355795,Acc. ti flexor MN,1,accessory_tibia_flexor,A_out_of_bundle,tibia_ta_flex_A,45,left_t1,ProLN,femur
+720575941511836944,AN04B023,720575941639281525,Ti extensor MN,1,tibia_extensor,FETi,tibia_extend,39,left_t1,ProLN,femur
+720575941512518211,IN04B092,720575941406488494,Acc. ti flexor MN,1,accessory_tibia_flexor,A,tibia_ta_flex_A,46,left_t1,ProLN,femur
+720575941512518211,IN04B092,720575941408338862,Tergotr. MN,17,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941512518211,IN04B092,720575941455787245,Sternal anterior rotator MN,4,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941512518211,IN04B092,720575941461333648,Tergotr. MN,18,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941512518211,IN04B092,720575941483515389,Sternotrochanter MN,1,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941512518211,IN04B092,720575941507031612,Sternotrochanter MN,3,sternotrochanter_extensor,_,trochanter_extend,17,left_t1,VProN,thorax
+720575941512518211,IN04B092,720575941516874094,Sternotrochanter MN,11,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941512518211,IN04B092,720575941531923147,Sternal anterior rotator MN,2,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941512518211,IN04B092,720575941625808330,Sternal posterior rotator MN,2,sternal_posterior_rotator,_,coxa_posterior,11,left_t1,ProAN,thorax
+720575941512518211,IN04B092,720575941639506207,Tergotr. MN,15,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941512518211,IN04B092,720575941642303944,Tergotr. MN,21,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941512518211,IN04B092,720575941720479034,,11,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941514625539,IN04B067,720575941455787245,Sternal anterior rotator MN,1,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941514625539,IN04B067,720575941460703245,Fe reductor MN,2,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941514625539,IN04B067,720575941483515389,Sternotrochanter MN,2,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941514625539,IN04B067,720575941501929010,ltm MN,3,long_tendon_muscle,A,ltm_A,57,left_t1,ProLN,ltm
+720575941514625539,IN04B067,720575941506261538,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941514625539,IN04B067,720575941507031612,Sternotrochanter MN,7,sternotrochanter_extensor,_,trochanter_extend,17,left_t1,VProN,thorax
+720575941514625539,IN04B067,720575941516874094,Sternotrochanter MN,20,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941514625539,IN04B067,720575941524365337,ltm MN,7,long_tendon_muscle,A,ltm_A,56,left_t1,ProLN,ltm
+720575941514625539,IN04B067,720575941583323358,Acc. ti flexor MN,4,accessory_tibia_flexor,C,tibia_ta_flex_C,55,left_t1,ProLN,femur
+720575941514625539,IN04B067,720575941621725948,Ta depressor MN,2,tarsus_depressor,dipalpha_ventralU,tarsus_depress_ventralU,65,left_t1,ProLN,tibia
+720575941514625539,IN04B067,720575941668683687,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941514625539,IN04B067,720575941720479034,,24,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941520258414,AN04B003,720575941402088304,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941520258414,AN04B003,720575941455787245,Sternal anterior rotator MN,1,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941520258414,AN04B003,720575941506261538,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941520258414,AN04B003,720575941516874094,Sternotrochanter MN,1,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941520258414,AN04B003,720575941531923147,Sternal anterior rotator MN,2,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941520258414,AN04B003,720575941548546696,,1,pleural_remotor_and_abductor,_,coxa_posterior,7,left_t1,ProAN,thorax
+720575941524192100,IN04B069,720575941402088304,Sternal posterior rotator MN,2,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941524192100,IN04B069,720575941455787245,Sternal anterior rotator MN,1,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941524192100,IN04B069,720575941460703245,Fe reductor MN,1,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941524192100,IN04B069,720575941461333648,Tergotr. MN,5,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941524192100,IN04B069,720575941464194902,Acc. ti flexor MN,2,accessory_tibia_flexor,B,tibia_ta_flex_B,54,left_t1,ProLN,femur
+720575941524192100,IN04B069,720575941478577231,Ti extensor MN,5,tibia_extensor,SETi,tibia_extend,38,left_t1,ProLN,femur
+720575941524192100,IN04B069,720575941483515389,Sternotrochanter MN,2,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941524192100,IN04B069,720575941498960546,Tergopleural/Pleural promotor MN,2,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941524192100,IN04B069,720575941506261538,Tergopleural/Pleural promotor MN,5,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941524192100,IN04B069,720575941507031612,Sternotrochanter MN,1,sternotrochanter_extensor,_,trochanter_extend,17,left_t1,VProN,thorax
+720575941524192100,IN04B069,720575941516874094,Sternotrochanter MN,2,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941524192100,IN04B069,720575941518851694,Tr flexor MN,1,trochanter_flexor,ProAN,trochanter_flex,22,left_t1,ProAN,coxa
+720575941524192100,IN04B069,720575941524746573,Tr flexor MN,3,trochanter_flexor,VProN,trochanter_flex,27,left_t1,VProN,coxa
+720575941524192100,IN04B069,720575941527458562,Tr flexor MN,1,trochanter_flexor,ProAN,trochanter_flex,25,left_t1,ProAN,coxa
+720575941524192100,IN04B069,720575941527847608,Sternal adductor MN,1,sternal_adductor,_,coxa_rotate_adduct,6,left_t1,ProAN,thorax
+720575941524192100,IN04B069,720575941531504357,Tr flexor MN,2,accessory_trochanter_flexor,posterior_soma_ProLN,trochanter_flex,30,left_t1,ProLN,coxa
+720575941524192100,IN04B069,720575941532427754,Tr flexor MN,3,trochanter_flexor,posterior_soma,trochanter_flex,23,left_t1,ProAN,coxa
+720575941524192100,IN04B069,720575941536923624,Tr flexor MN,9,trochanter_flexor,ProAN,trochanter_flex,24,left_t1,ProAN,coxa
+720575941524192100,IN04B069,720575941548546696,,2,pleural_remotor_and_abductor,_,coxa_posterior,7,left_t1,ProAN,thorax
+720575941524192100,IN04B069,720575941561204626,Fe reductor MN,2,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941524192100,IN04B069,720575941568724980,Tr flexor MN,4,trochanter_flexor,VProN,trochanter_flex,26,left_t1,VProN,coxa
+720575941524192100,IN04B069,720575941582911865,Tergopleural/Pleural promotor MN,2,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941524192100,IN04B069,720575941583323358,Acc. ti flexor MN,9,accessory_tibia_flexor,C,tibia_ta_flex_C,55,left_t1,ProLN,femur
+720575941524192100,IN04B069,720575941625808330,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,11,left_t1,ProAN,thorax
+720575941524192100,IN04B069,720575941627155238,Acc. ti flexor MN,2,accessory_tibia_flexor,B,tibia_ta_flex_B,53,left_t1,ProLN,femur
+720575941524192100,IN04B069,720575941639281525,Ti extensor MN,2,tibia_extensor,FETi,tibia_extend,39,left_t1,ProLN,femur
+720575941524192100,IN04B069,720575941642303944,Tergotr. MN,3,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941524192100,IN04B069,720575941668683687,Tergopleural/Pleural promotor MN,4,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941526037273,IN04B028,720575941402088304,Sternal posterior rotator MN,2,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941526037273,IN04B028,720575941478577231,Ti extensor MN,1,tibia_extensor,SETi,tibia_extend,38,left_t1,ProLN,femur
+720575941526037273,IN04B028,720575941481179066,Ti flexor MN,1,tibia_flexor,Fast,tibia_ta_flex_A,44,left_t1,ProLN,femur
+720575941526037273,IN04B028,720575941483515389,Sternotrochanter MN,1,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941526037273,IN04B028,720575941497568199,Ti flexor MN,1,tibia_flexor,_,tibia_ta_flex_A,42,left_t1,ProLN,femur
+720575941526037273,IN04B028,720575941498960546,Tergopleural/Pleural promotor MN,13,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941526037273,IN04B028,720575941506261538,Tergopleural/Pleural promotor MN,8,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941526037273,IN04B028,720575941542454876,Ti flexor MN,1,tibia_flexor,_,tibia_ta_flex_A,43,left_t1,ProLN,femur
+720575941526037273,IN04B028,720575941548546696,,1,pleural_remotor_and_abductor,_,coxa_posterior,7,left_t1,ProAN,thorax
+720575941526037273,IN04B028,720575941561204626,Fe reductor MN,1,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941526037273,IN04B028,720575941627155238,Acc. ti flexor MN,2,accessory_tibia_flexor,B,tibia_ta_flex_B,53,left_t1,ProLN,femur
+720575941526037273,IN04B028,720575941639281525,Ti extensor MN,2,tibia_extensor,FETi,tibia_extend,39,left_t1,ProLN,femur
+720575941526489220,IN04B115,720575941542454876,Ti flexor MN,1,tibia_flexor,_,tibia_ta_flex_A,43,left_t1,ProLN,femur
+720575941526489220,IN04B115,720575941570833736,Acc. ti flexor MN,1,tarsus_depressor,B,tibia_ta_flex_B,67,left_t1,ProLN,tibia
+720575941526489220,IN04B115,720575941627155238,Acc. ti flexor MN,1,accessory_tibia_flexor,B,tibia_ta_flex_B,53,left_t1,ProLN,femur
+720575941532495704,IN04B015,720575941408338862,Tergotr. MN,1,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941532495704,IN04B015,720575941435830546,ltm1-tibia MN,1,long_tendon_muscle,B_femur,ltm_B,59,left_t1,ProLN,ltm
+720575941532495704,IN04B015,720575941455787245,Sternal anterior rotator MN,108,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941532495704,IN04B015,720575941460703245,Fe reductor MN,2,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941532495704,IN04B015,720575941481179066,Ti flexor MN,2,tibia_flexor,Fast,tibia_ta_flex_A,44,left_t1,ProLN,femur
+720575941532495704,IN04B015,720575941486064962,Fe reductor MN,1,femur_reductor,_,femur_reduct,35,left_t1,ProLN,trochanter
+720575941532495704,IN04B015,720575941497568199,Ti flexor MN,1,tibia_flexor,_,tibia_ta_flex_A,42,left_t1,ProLN,femur
+720575941532495704,IN04B015,720575941498960546,Tergopleural/Pleural promotor MN,18,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941532495704,IN04B015,720575941506261538,Tergopleural/Pleural promotor MN,25,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941532495704,IN04B015,720575941508205185,Fe reductor MN,1,femur_reductor,tiny,femur_reduct,33,left_t1,ProLN,trochanter
+720575941532495704,IN04B015,720575941524365337,ltm MN,1,long_tendon_muscle,A,ltm_A,56,left_t1,ProLN,ltm
+720575941532495704,IN04B015,720575941527847608,Sternal adductor MN,5,sternal_adductor,_,coxa_rotate_adduct,6,left_t1,ProAN,thorax
+720575941532495704,IN04B015,720575941531923147,Sternal anterior rotator MN,98,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941532495704,IN04B015,720575941551356570,Tr flexor MN,2,trochanter_flexor,VProN,trochanter_flex,28,left_t1,VProN,coxa
+720575941532495704,IN04B015,720575941561204626,Fe reductor MN,3,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941532495704,IN04B015,720575941568724980,Tr flexor MN,1,trochanter_flexor,VProN,trochanter_flex,26,left_t1,VProN,coxa
+720575941532495704,IN04B015,720575941573516296,Tr flexor MN,2,accessory_trochanter_flexor,posterior_soma_ProLN,trochanter_flex,31,left_t1,ProLN,coxa
+720575941532495704,IN04B015,720575941582911865,Tergopleural/Pleural promotor MN,14,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941532495704,IN04B015,720575941668683687,Tergopleural/Pleural promotor MN,13,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941534424298,IN04B066,720575941408338862,Tergotr. MN,3,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941534424298,IN04B066,720575941455787245,Sternal anterior rotator MN,1,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941534424298,IN04B066,720575941461333648,Tergotr. MN,2,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941534424298,IN04B066,720575941478577231,Ti extensor MN,5,tibia_extensor,SETi,tibia_extend,38,left_t1,ProLN,femur
+720575941534424298,IN04B066,720575941486064962,Fe reductor MN,2,femur_reductor,_,femur_reduct,35,left_t1,ProLN,trochanter
+720575941534424298,IN04B066,720575941494164864,Pleural remotor/abductor MN,4,pleural_remotor_and_abductor,_,coxa_posterior,8,left_t1,ProAN,thorax
+720575941534424298,IN04B066,720575941498960546,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941534424298,IN04B066,720575941506261538,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941534424298,IN04B066,720575941507031612,Sternotrochanter MN,2,sternotrochanter_extensor,_,trochanter_extend,17,left_t1,VProN,thorax
+720575941534424298,IN04B066,720575941516874094,Sternotrochanter MN,5,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941534424298,IN04B066,720575941518133464,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,9,left_t1,ProAN,thorax
+720575941534424298,IN04B066,720575941527847608,Sternal adductor MN,2,sternal_adductor,_,coxa_rotate_adduct,6,left_t1,ProAN,thorax
+720575941534424298,IN04B066,720575941531504357,Tr flexor MN,1,accessory_trochanter_flexor,posterior_soma_ProLN,trochanter_flex,30,left_t1,ProLN,coxa
+720575941534424298,IN04B066,720575941531923147,Sternal anterior rotator MN,1,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941534424298,IN04B066,720575941568724980,Tr flexor MN,1,trochanter_flexor,VProN,trochanter_flex,26,left_t1,VProN,coxa
+720575941534424298,IN04B066,720575941573516296,Tr flexor MN,1,accessory_trochanter_flexor,posterior_soma_ProLN,trochanter_flex,31,left_t1,ProLN,coxa
+720575941534424298,IN04B066,720575941583323358,Acc. ti flexor MN,3,accessory_tibia_flexor,C,tibia_ta_flex_C,55,left_t1,ProLN,femur
+720575941534424298,IN04B066,720575941611361811,Ta depressor MN,1,tarsus_levator,D,tibia_ta_flex_C,68,left_t1,ProLN,tibia
+720575941534424298,IN04B066,720575941625808330,Sternal posterior rotator MN,2,sternal_posterior_rotator,_,coxa_posterior,11,left_t1,ProAN,thorax
+720575941534424298,IN04B066,720575941639281525,Ti extensor MN,3,tibia_extensor,FETi,tibia_extend,39,left_t1,ProLN,femur
+720575941534424298,IN04B066,720575941642303944,Tergotr. MN,2,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941534424298,IN04B066,720575941720479034,,2,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941535048458,IN04B100,720575941460703245,Fe reductor MN,12,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941535048458,IN04B100,720575941469052535,Fe reductor MN,3,femur_reductor,_,femur_reduct,34,left_t1,ProLN,trochanter
+720575941535048458,IN04B100,720575941478577231,Ti extensor MN,1,tibia_extensor,SETi,tibia_extend,38,left_t1,ProLN,femur
+720575941535048458,IN04B100,720575941486064962,Fe reductor MN,3,femur_reductor,_,femur_reduct,35,left_t1,ProLN,trochanter
+720575941535048458,IN04B100,720575941507031612,Sternotrochanter MN,1,sternotrochanter_extensor,_,trochanter_extend,17,left_t1,VProN,thorax
+720575941535048458,IN04B100,720575941527458562,Tr flexor MN,1,trochanter_flexor,ProAN,trochanter_flex,25,left_t1,ProAN,coxa
+720575941535048458,IN04B100,720575941532427754,Tr flexor MN,1,trochanter_flexor,posterior_soma,trochanter_flex,23,left_t1,ProAN,coxa
+720575941535048458,IN04B100,720575941561204626,Fe reductor MN,23,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941535048458,IN04B100,720575941582911865,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941535048458,IN04B100,720575941583323358,Acc. ti flexor MN,1,accessory_tibia_flexor,C,tibia_ta_flex_C,55,left_t1,ProLN,femur
+720575941535048458,IN04B100,720575941642303944,Tergotr. MN,1,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941535048458,IN04B100,720575941720479034,,6,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941536297109,IN04B100,720575941402088304,Sternal posterior rotator MN,2,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941536297109,IN04B100,720575941460703245,Fe reductor MN,12,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941536297109,IN04B100,720575941469052535,Fe reductor MN,1,femur_reductor,_,femur_reduct,34,left_t1,ProLN,trochanter
+720575941536297109,IN04B100,720575941486064962,Fe reductor MN,2,femur_reductor,_,femur_reduct,35,left_t1,ProLN,trochanter
+720575941536297109,IN04B100,720575941516874094,Sternotrochanter MN,1,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941536297109,IN04B100,720575941561204626,Fe reductor MN,19,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941536297109,IN04B100,720575941720479034,,2,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941542477916,IN04B100,720575941402088304,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941542477916,IN04B100,720575941548546696,,1,pleural_remotor_and_abductor,_,coxa_posterior,7,left_t1,ProAN,thorax
+720575941542477916,IN04B100,720575941561204626,Fe reductor MN,3,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941542477916,IN04B100,720575941621725948,Ta depressor MN,1,tarsus_depressor,dipalpha_ventralU,tarsus_depress_ventralU,65,left_t1,ProLN,tibia
+720575941542477916,IN04B100,720575941720479034,,1,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941547816041,IN04B014,720575941406488494,Acc. ti flexor MN,1,accessory_tibia_flexor,A,tibia_ta_flex_A,46,left_t1,ProLN,femur
+720575941547816041,IN04B014,720575941408338862,Tergotr. MN,3,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941547816041,IN04B014,720575941455787245,Sternal anterior rotator MN,1,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941547816041,IN04B014,720575941461333648,Tergotr. MN,17,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941547816041,IN04B014,720575941464194902,Acc. ti flexor MN,2,accessory_tibia_flexor,B,tibia_ta_flex_B,54,left_t1,ProLN,femur
+720575941547816041,IN04B014,720575941464925462,ltm1-tibia MN,3,long_tendon_muscle,B,ltm_B,62,left_t1,ProLN,ltm
+720575941547816041,IN04B014,720575941478577231,Ti extensor MN,3,tibia_extensor,SETi,tibia_extend,38,left_t1,ProLN,femur
+720575941547816041,IN04B014,720575941489123047,ltm1-tibia MN,1,long_tendon_muscle,B,ltm_B,61,left_t1,ProLN,ltm
+720575941547816041,IN04B014,720575941498960546,Tergopleural/Pleural promotor MN,73,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941547816041,IN04B014,720575941501929010,ltm MN,1,long_tendon_muscle,A,ltm_A,57,left_t1,ProLN,ltm
+720575941547816041,IN04B014,720575941506261538,Tergopleural/Pleural promotor MN,25,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941547816041,IN04B014,720575941516874094,Sternotrochanter MN,11,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941547816041,IN04B014,720575941531923147,Sternal anterior rotator MN,1,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941547816041,IN04B014,720575941542454876,Ti flexor MN,1,tibia_flexor,_,tibia_ta_flex_A,43,left_t1,ProLN,femur
+720575941547816041,IN04B014,720575941561977088,Acc. ti flexor MN,1,tarsus_depressor,B,tibia_ta_flex_B,66,left_t1,ProLN,tibia
+720575941547816041,IN04B014,720575941583323358,Acc. ti flexor MN,3,accessory_tibia_flexor,C,tibia_ta_flex_C,55,left_t1,ProLN,femur
+720575941547816041,IN04B014,720575941627155238,Acc. ti flexor MN,1,accessory_tibia_flexor,B,tibia_ta_flex_B,53,left_t1,ProLN,femur
+720575941547816041,IN04B014,720575941639281525,Ti extensor MN,33,tibia_extensor,FETi,tibia_extend,39,left_t1,ProLN,femur
+720575941547816041,IN04B014,720575941642303944,Tergotr. MN,1,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941547816041,IN04B014,720575941720479034,,5,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941552529665,IN04B104,720575941402088304,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941552529665,IN04B104,720575941408338862,Tergotr. MN,27,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941552529665,IN04B104,720575941455787245,Sternal anterior rotator MN,6,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941552529665,IN04B104,720575941460703245,Fe reductor MN,4,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941552529665,IN04B104,720575941461333648,Tergotr. MN,19,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941552529665,IN04B104,720575941469052535,Fe reductor MN,1,femur_reductor,_,femur_reduct,34,left_t1,ProLN,trochanter
+720575941552529665,IN04B104,720575941483515389,Sternotrochanter MN,6,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941552529665,IN04B104,720575941486064962,Fe reductor MN,1,femur_reductor,_,femur_reduct,35,left_t1,ProLN,trochanter
+720575941552529665,IN04B104,720575941494164864,Pleural remotor/abductor MN,1,pleural_remotor_and_abductor,_,coxa_posterior,8,left_t1,ProAN,thorax
+720575941552529665,IN04B104,720575941497568199,Ti flexor MN,1,tibia_flexor,_,tibia_ta_flex_A,42,left_t1,ProLN,femur
+720575941552529665,IN04B104,720575941507031612,Sternotrochanter MN,9,sternotrochanter_extensor,_,trochanter_extend,17,left_t1,VProN,thorax
+720575941552529665,IN04B104,720575941516874094,Sternotrochanter MN,16,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941552529665,IN04B104,720575941531923147,Sternal anterior rotator MN,11,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941552529665,IN04B104,720575941548546696,,1,pleural_remotor_and_abductor,_,coxa_posterior,7,left_t1,ProAN,thorax
+720575941552529665,IN04B104,720575941561204626,Fe reductor MN,12,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941552529665,IN04B104,720575941582911865,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941552529665,IN04B104,720575941625808330,Sternal posterior rotator MN,6,sternal_posterior_rotator,_,coxa_posterior,11,left_t1,ProAN,thorax
+720575941552529665,IN04B104,720575941639506207,Tergotr. MN,23,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941552529665,IN04B104,720575941642303944,Tergotr. MN,37,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941552529665,IN04B104,720575941720479034,,20,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941553996627,IN04B098,720575941408338862,Tergotr. MN,16,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941553996627,IN04B098,720575941455787245,Sternal anterior rotator MN,5,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941553996627,IN04B098,720575941461333648,Tergotr. MN,4,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941553996627,IN04B098,720575941506261538,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941553996627,IN04B098,720575941507031612,Sternotrochanter MN,3,sternotrochanter_extensor,_,trochanter_extend,17,left_t1,VProN,thorax
+720575941553996627,IN04B098,720575941516874094,Sternotrochanter MN,20,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941553996627,IN04B098,720575941518133464,Sternal posterior rotator MN,3,sternal_posterior_rotator,_,coxa_posterior,9,left_t1,ProAN,thorax
+720575941553996627,IN04B098,720575941527847608,Sternal adductor MN,2,sternal_adductor,_,coxa_rotate_adduct,6,left_t1,ProAN,thorax
+720575941553996627,IN04B098,720575941531923147,Sternal anterior rotator MN,13,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941553996627,IN04B098,720575941548546696,,1,pleural_remotor_and_abductor,_,coxa_posterior,7,left_t1,ProAN,thorax
+720575941553996627,IN04B098,720575941561204626,Fe reductor MN,4,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941553996627,IN04B098,720575941625808330,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,11,left_t1,ProAN,thorax
+720575941553996627,IN04B098,720575941639506207,Tergotr. MN,8,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941553996627,IN04B098,720575941642303944,Tergotr. MN,17,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941553996627,IN04B098,720575941720479034,,6,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941554177927,IN04B073,720575941408338862,Tergotr. MN,6,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941554177927,IN04B073,720575941455787245,Sternal anterior rotator MN,2,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941554177927,IN04B073,720575941460703245,Fe reductor MN,4,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941554177927,IN04B073,720575941461333648,Tergotr. MN,2,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941554177927,IN04B073,720575941483515389,Sternotrochanter MN,7,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941554177927,IN04B073,720575941486064962,Fe reductor MN,1,femur_reductor,_,femur_reduct,35,left_t1,ProLN,trochanter
+720575941554177927,IN04B073,720575941498960546,Tergopleural/Pleural promotor MN,7,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941554177927,IN04B073,720575941506261538,Tergopleural/Pleural promotor MN,8,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941554177927,IN04B073,720575941507031612,Sternotrochanter MN,6,sternotrochanter_extensor,_,trochanter_extend,17,left_t1,VProN,thorax
+720575941554177927,IN04B073,720575941516874094,Sternotrochanter MN,8,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941554177927,IN04B073,720575941518133464,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,9,left_t1,ProAN,thorax
+720575941554177927,IN04B073,720575941527458562,Tr flexor MN,1,trochanter_flexor,ProAN,trochanter_flex,25,left_t1,ProAN,coxa
+720575941554177927,IN04B073,720575941531923147,Sternal anterior rotator MN,1,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941554177927,IN04B073,720575941561204626,Fe reductor MN,4,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941554177927,IN04B073,720575941582911865,Tergopleural/Pleural promotor MN,2,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941554177927,IN04B073,720575941642303944,Tergotr. MN,5,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941554177927,IN04B073,720575941668683687,Tergopleural/Pleural promotor MN,9,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941554177927,IN04B073,720575941720479034,,17,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941559961359,IN04B078,720575941460703245,Fe reductor MN,6,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941559961359,IN04B078,720575941478577231,Ti extensor MN,8,tibia_extensor,SETi,tibia_extend,38,left_t1,ProLN,femur
+720575941559961359,IN04B078,720575941481179066,Ti flexor MN,1,tibia_flexor,Fast,tibia_ta_flex_A,44,left_t1,ProLN,femur
+720575941559961359,IN04B078,720575941498960546,Tergopleural/Pleural promotor MN,2,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941559961359,IN04B078,720575941506261538,Tergopleural/Pleural promotor MN,4,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941559961359,IN04B078,720575941518851694,Tr flexor MN,4,trochanter_flexor,ProAN,trochanter_flex,22,left_t1,ProAN,coxa
+720575941559961359,IN04B078,720575941561204626,Fe reductor MN,19,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941559961359,IN04B078,720575941568724980,Tr flexor MN,5,trochanter_flexor,VProN,trochanter_flex,26,left_t1,VProN,coxa
+720575941559961359,IN04B078,720575941583323358,Acc. ti flexor MN,12,accessory_tibia_flexor,C,tibia_ta_flex_C,55,left_t1,ProLN,femur
+720575941559961359,IN04B078,720575941611361811,Ta depressor MN,1,tarsus_levator,D,tibia_ta_flex_C,68,left_t1,ProLN,tibia
+720575941559961359,IN04B078,720575941639281525,Ti extensor MN,6,tibia_extensor,FETi,tibia_extend,39,left_t1,ProLN,femur
+720575941559961359,IN04B078,720575941668683687,Tergopleural/Pleural promotor MN,2,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941559961359,IN04B078,720575941720479034,,1,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941561394066,IN04B094,720575941455787245,Sternal anterior rotator MN,1,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941561394066,IN04B094,720575941460703245,Fe reductor MN,4,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941561394066,IN04B094,720575941464194902,Acc. ti flexor MN,2,accessory_tibia_flexor,B,tibia_ta_flex_B,54,left_t1,ProLN,femur
+720575941561394066,IN04B094,720575941478577231,Ti extensor MN,12,tibia_extensor,SETi,tibia_extend,38,left_t1,ProLN,femur
+720575941561394066,IN04B094,720575941483515389,Sternotrochanter MN,12,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941561394066,IN04B094,720575941486064962,Fe reductor MN,3,femur_reductor,_,femur_reduct,35,left_t1,ProLN,trochanter
+720575941561394066,IN04B094,720575941498960546,Tergopleural/Pleural promotor MN,27,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941561394066,IN04B094,720575941506261538,Tergopleural/Pleural promotor MN,10,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941561394066,IN04B094,720575941561204626,Fe reductor MN,6,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941561394066,IN04B094,720575941561977088,Acc. ti flexor MN,1,tarsus_depressor,B,tibia_ta_flex_B,66,left_t1,ProLN,tibia
+720575941561394066,IN04B094,720575941582911865,Tergopleural/Pleural promotor MN,2,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941561394066,IN04B094,720575941595856540,Acc. ti flexor MN,1,accessory_tibia_flexor,B,tibia_ta_flex_B,50,left_t1,ProLN,femur
+720575941561394066,IN04B094,720575941621725948,Ta depressor MN,1,tarsus_depressor,dipalpha_ventralU,tarsus_depress_ventralU,65,left_t1,ProLN,tibia
+720575941561394066,IN04B094,720575941627155238,Acc. ti flexor MN,1,accessory_tibia_flexor,B,tibia_ta_flex_B,53,left_t1,ProLN,femur
+720575941561394066,IN04B094,720575941639281525,Ti extensor MN,1,tibia_extensor,FETi,tibia_extend,39,left_t1,ProLN,femur
+720575941561394066,IN04B094,720575941668683687,Tergopleural/Pleural promotor MN,15,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941561394066,IN04B094,720575941720479034,,8,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941565120007,IN04B008,720575941455787245,Sternal anterior rotator MN,21,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941565120007,IN04B008,720575941460703245,Fe reductor MN,15,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941565120007,IN04B008,720575941469052535,Fe reductor MN,5,femur_reductor,_,femur_reduct,34,left_t1,ProLN,trochanter
+720575941565120007,IN04B008,720575941478577231,Ti extensor MN,1,tibia_extensor,SETi,tibia_extend,38,left_t1,ProLN,femur
+720575941565120007,IN04B008,720575941483515389,Sternotrochanter MN,1,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941565120007,IN04B008,720575941486064962,Fe reductor MN,11,femur_reductor,_,femur_reduct,35,left_t1,ProLN,trochanter
+720575941565120007,IN04B008,720575941494164864,Pleural remotor/abductor MN,3,pleural_remotor_and_abductor,_,coxa_posterior,8,left_t1,ProAN,thorax
+720575941565120007,IN04B008,720575941498960546,Tergopleural/Pleural promotor MN,6,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941565120007,IN04B008,720575941501929010,ltm MN,1,long_tendon_muscle,A,ltm_A,57,left_t1,ProLN,ltm
+720575941565120007,IN04B008,720575941506261538,Tergopleural/Pleural promotor MN,2,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941565120007,IN04B008,720575941524365337,ltm MN,1,long_tendon_muscle,A,ltm_A,56,left_t1,ProLN,ltm
+720575941565120007,IN04B008,720575941527847608,Sternal adductor MN,1,sternal_adductor,_,coxa_rotate_adduct,6,left_t1,ProAN,thorax
+720575941565120007,IN04B008,720575941531923147,Sternal anterior rotator MN,46,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941565120007,IN04B008,720575941561204626,Fe reductor MN,12,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941565120007,IN04B008,720575941573516296,Tr flexor MN,2,accessory_trochanter_flexor,posterior_soma_ProLN,trochanter_flex,31,left_t1,ProLN,coxa
+720575941565120007,IN04B008,720575941720492346,Ta levator MN,1,tarsus_retro_depressor,medial,tarsus_depress_medial,64,left_t1,ProLN,tibia
+720575941565369490,IN04B094,720575941461333648,Tergotr. MN,5,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941565369490,IN04B094,720575941478577231,Ti extensor MN,12,tibia_extensor,SETi,tibia_extend,38,left_t1,ProLN,femur
+720575941565369490,IN04B094,720575941483515389,Sternotrochanter MN,4,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941565369490,IN04B094,720575941498960546,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941565369490,IN04B094,720575941506261538,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941565369490,IN04B094,720575941516874094,Sternotrochanter MN,2,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941565369490,IN04B094,720575941545479868,Tr flexor MN,2,accessory_trochanter_flexor,_,trochanter_flex,29,left_t1,ProLN,coxa
+720575941565369490,IN04B094,720575941639281525,Ti extensor MN,4,tibia_extensor,FETi,tibia_extend,39,left_t1,ProLN,femur
+720575941565369490,IN04B094,720575941642303944,Tergotr. MN,5,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941565369490,IN04B094,720575941720479034,,7,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941566848250,IN04B078,720575941478577231,Ti extensor MN,5,tibia_extensor,SETi,tibia_extend,38,left_t1,ProLN,femur
+720575941566848250,IN04B078,720575941483515389,Sternotrochanter MN,1,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941566848250,IN04B078,720575941561204626,Fe reductor MN,2,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941566848250,IN04B078,720575941583323358,Acc. ti flexor MN,10,accessory_tibia_flexor,C,tibia_ta_flex_C,55,left_t1,ProLN,femur
+720575941566848250,IN04B078,720575941668683687,Tergopleural/Pleural promotor MN,2,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941568298746,IN04B050,720575941402088304,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941568298746,IN04B050,720575941408338862,Tergotr. MN,9,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941568298746,IN04B050,720575941455787245,Sternal anterior rotator MN,3,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941568298746,IN04B050,720575941460703245,Fe reductor MN,3,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941568298746,IN04B050,720575941461333648,Tergotr. MN,1,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941568298746,IN04B050,720575941483515389,Sternotrochanter MN,2,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941568298746,IN04B050,720575941486064962,Fe reductor MN,1,femur_reductor,_,femur_reduct,35,left_t1,ProLN,trochanter
+720575941568298746,IN04B050,720575941494164864,Pleural remotor/abductor MN,11,pleural_remotor_and_abductor,_,coxa_posterior,8,left_t1,ProAN,thorax
+720575941568298746,IN04B050,720575941507031612,Sternotrochanter MN,2,sternotrochanter_extensor,_,trochanter_extend,17,left_t1,VProN,thorax
+720575941568298746,IN04B050,720575941516874094,Sternotrochanter MN,5,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941568298746,IN04B050,720575941518133464,Sternal posterior rotator MN,2,sternal_posterior_rotator,_,coxa_posterior,9,left_t1,ProAN,thorax
+720575941568298746,IN04B050,720575941527847608,Sternal adductor MN,2,sternal_adductor,_,coxa_rotate_adduct,6,left_t1,ProAN,thorax
+720575941568298746,IN04B050,720575941531923147,Sternal anterior rotator MN,7,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941568298746,IN04B050,720575941561204626,Fe reductor MN,4,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941568298746,IN04B050,720575941625808330,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,11,left_t1,ProAN,thorax
+720575941568298746,IN04B050,720575941639506207,Tergotr. MN,4,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941568298746,IN04B050,720575941642303944,Tergotr. MN,5,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941568298746,IN04B050,720575941720479034,,3,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941572131593,IN04B097,720575941408338862,Tergotr. MN,12,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941572131593,IN04B097,720575941435830546,ltm1-tibia MN,3,long_tendon_muscle,B_femur,ltm_B,59,left_t1,ProLN,ltm
+720575941572131593,IN04B097,720575941455787245,Sternal anterior rotator MN,1,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941572131593,IN04B097,720575941461333648,Tergotr. MN,19,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941572131593,IN04B097,720575941481179066,Ti flexor MN,1,tibia_flexor,Fast,tibia_ta_flex_A,44,left_t1,ProLN,femur
+720575941572131593,IN04B097,720575941488205769,Ti flexor MN,2,tibia_flexor,_,tibia_ta_flex_A,41,left_t1,ProLN,femur
+720575941572131593,IN04B097,720575941497568199,Ti flexor MN,2,tibia_flexor,_,tibia_ta_flex_A,42,left_t1,ProLN,femur
+720575941572131593,IN04B097,720575941516874094,Sternotrochanter MN,2,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941572131593,IN04B097,720575941524748877,ltm1-tibia MN,4,long_tendon_muscle,B_femur,ltm_B,63,left_t1,ProLN,ltm
+720575941572131593,IN04B097,720575941542454876,Ti flexor MN,8,tibia_flexor,_,tibia_ta_flex_A,43,left_t1,ProLN,femur
+720575941572131593,IN04B097,720575941639506207,Tergotr. MN,10,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941572131593,IN04B097,720575941642303944,Tergotr. MN,6,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941572131593,IN04B097,720575941667370739,Ti flexor MN,1,tibia_flexor,_,tibia_ta_flex_A,40,left_t1,ProLN,femur
+720575941572131593,IN04B097,720575941720479034,,1,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941572797597,IN04B085,720575941402088304,Sternal posterior rotator MN,14,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941572797597,IN04B085,720575941406488494,Acc. ti flexor MN,1,accessory_tibia_flexor,A,tibia_ta_flex_A,46,left_t1,ProLN,femur
+720575941572797597,IN04B085,720575941408338862,Tergotr. MN,10,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941572797597,IN04B085,720575941450546857,Acc. ti flexor MN,1,accessory_tibia_flexor,A,tibia_ta_flex_A,48,left_t1,ProLN,femur
+720575941572797597,IN04B085,720575941455787245,Sternal anterior rotator MN,8,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941572797597,IN04B085,720575941460703245,Fe reductor MN,2,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941572797597,IN04B085,720575941461333648,Tergotr. MN,4,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941572797597,IN04B085,720575941478577231,Ti extensor MN,1,tibia_extensor,SETi,tibia_extend,38,left_t1,ProLN,femur
+720575941572797597,IN04B085,720575941494164864,Pleural remotor/abductor MN,13,pleural_remotor_and_abductor,_,coxa_posterior,8,left_t1,ProAN,thorax
+720575941572797597,IN04B085,720575941507031612,Sternotrochanter MN,4,sternotrochanter_extensor,_,trochanter_extend,17,left_t1,VProN,thorax
+720575941572797597,IN04B085,720575941516874094,Sternotrochanter MN,2,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941572797597,IN04B085,720575941518133464,Sternal posterior rotator MN,10,sternal_posterior_rotator,_,coxa_posterior,9,left_t1,ProAN,thorax
+720575941572797597,IN04B085,720575941518851694,Tr flexor MN,1,trochanter_flexor,ProAN,trochanter_flex,22,left_t1,ProAN,coxa
+720575941572797597,IN04B085,720575941524746573,Tr flexor MN,8,trochanter_flexor,VProN,trochanter_flex,27,left_t1,VProN,coxa
+720575941572797597,IN04B085,720575941527458562,Tr flexor MN,2,trochanter_flexor,ProAN,trochanter_flex,25,left_t1,ProAN,coxa
+720575941572797597,IN04B085,720575941527847608,Sternal adductor MN,3,sternal_adductor,_,coxa_rotate_adduct,6,left_t1,ProAN,thorax
+720575941572797597,IN04B085,720575941531923147,Sternal anterior rotator MN,8,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941572797597,IN04B085,720575941532427754,Tr flexor MN,10,trochanter_flexor,posterior_soma,trochanter_flex,23,left_t1,ProAN,coxa
+720575941572797597,IN04B085,720575941536923624,Tr flexor MN,1,trochanter_flexor,ProAN,trochanter_flex,24,left_t1,ProAN,coxa
+720575941572797597,IN04B085,720575941548546696,,2,pleural_remotor_and_abductor,_,coxa_posterior,7,left_t1,ProAN,thorax
+720575941572797597,IN04B085,720575941549009663,IN03A066,3,sternal_posterior_rotator,_,coxa_posterior,10,left_t1,ProAN,thorax
+720575941572797597,IN04B085,720575941551356570,Tr flexor MN,2,trochanter_flexor,VProN,trochanter_flex,28,left_t1,VProN,coxa
+720575941572797597,IN04B085,720575941561204626,Fe reductor MN,6,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941572797597,IN04B085,720575941568724980,Tr flexor MN,7,trochanter_flexor,VProN,trochanter_flex,26,left_t1,VProN,coxa
+720575941572797597,IN04B085,720575941573516296,Tr flexor MN,2,accessory_trochanter_flexor,posterior_soma_ProLN,trochanter_flex,31,left_t1,ProLN,coxa
+720575941572797597,IN04B085,720575941583323358,Acc. ti flexor MN,3,accessory_tibia_flexor,C,tibia_ta_flex_C,55,left_t1,ProLN,femur
+720575941572797597,IN04B085,720575941590872171,Acc. ti flexor MN,5,accessory_tibia_flexor,A,tibia_ta_flex_A,49,left_t1,ProLN,femur
+720575941572797597,IN04B085,720575941625808330,Sternal posterior rotator MN,12,sternal_posterior_rotator,_,coxa_posterior,11,left_t1,ProAN,thorax
+720575941572797597,IN04B085,720575941639281525,Ti extensor MN,8,tibia_extensor,FETi,tibia_extend,39,left_t1,ProLN,femur
+720575941572797597,IN04B085,720575941639506207,Tergotr. MN,6,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941572797597,IN04B085,720575941642303944,Tergotr. MN,22,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941572797597,IN04B085,720575941643180901,Acc. ti flexor MN,1,accessory_tibia_flexor,A,tibia_ta_flex_A,47,left_t1,ProLN,femur
+720575941572797597,IN04B085,720575941668683687,Tergopleural/Pleural promotor MN,4,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941572797597,IN04B085,720575941720479034,,4,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941583663070,IN04B093,720575941402088304,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941583663070,IN04B093,720575941408338862,Tergotr. MN,6,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941583663070,IN04B093,720575941435830546,ltm1-tibia MN,1,long_tendon_muscle,B_femur,ltm_B,59,left_t1,ProLN,ltm
+720575941583663070,IN04B093,720575941464925462,ltm1-tibia MN,1,long_tendon_muscle,B,ltm_B,62,left_t1,ProLN,ltm
+720575941583663070,IN04B093,720575941481179066,Ti flexor MN,1,tibia_flexor,Fast,tibia_ta_flex_A,44,left_t1,ProLN,femur
+720575941583663070,IN04B093,720575941488205769,Ti flexor MN,2,tibia_flexor,_,tibia_ta_flex_A,41,left_t1,ProLN,femur
+720575941583663070,IN04B093,720575941497568199,Ti flexor MN,2,tibia_flexor,_,tibia_ta_flex_A,42,left_t1,ProLN,femur
+720575941583663070,IN04B093,720575941507031612,Sternotrochanter MN,1,sternotrochanter_extensor,_,trochanter_extend,17,left_t1,VProN,thorax
+720575941583663070,IN04B093,720575941542454876,Ti flexor MN,3,tibia_flexor,_,tibia_ta_flex_A,43,left_t1,ProLN,femur
+720575941583663070,IN04B093,720575941570833736,Acc. ti flexor MN,1,tarsus_depressor,B,tibia_ta_flex_B,67,left_t1,ProLN,tibia
+720575941583663070,IN04B093,720575941625808330,Sternal posterior rotator MN,4,sternal_posterior_rotator,_,coxa_posterior,11,left_t1,ProAN,thorax
+720575941583663070,IN04B093,720575941639506207,Tergotr. MN,3,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941583663070,IN04B093,720575941642303944,Tergotr. MN,28,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941583663070,IN04B093,720575941667370739,Ti flexor MN,1,tibia_flexor,_,tibia_ta_flex_A,40,left_t1,ProLN,femur
+720575941583665630,IN04B101,720575941455787245,Sternal anterior rotator MN,5,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941583665630,IN04B101,720575941460703245,Fe reductor MN,1,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941583665630,IN04B101,720575941483515389,Sternotrochanter MN,1,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941583665630,IN04B101,720575941498960546,Tergopleural/Pleural promotor MN,21,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941583665630,IN04B101,720575941506261538,Tergopleural/Pleural promotor MN,20,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941583665630,IN04B101,720575941524746573,Tr flexor MN,6,trochanter_flexor,VProN,trochanter_flex,27,left_t1,VProN,coxa
+720575941583665630,IN04B101,720575941527458562,Tr flexor MN,2,trochanter_flexor,ProAN,trochanter_flex,25,left_t1,ProAN,coxa
+720575941583665630,IN04B101,720575941527847608,Sternal adductor MN,3,sternal_adductor,_,coxa_rotate_adduct,6,left_t1,ProAN,thorax
+720575941583665630,IN04B101,720575941531504357,Tr flexor MN,2,accessory_trochanter_flexor,posterior_soma_ProLN,trochanter_flex,30,left_t1,ProLN,coxa
+720575941583665630,IN04B101,720575941531923147,Sternal anterior rotator MN,3,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941583665630,IN04B101,720575941536923624,Tr flexor MN,2,trochanter_flexor,ProAN,trochanter_flex,24,left_t1,ProAN,coxa
+720575941583665630,IN04B101,720575941551356570,Tr flexor MN,7,trochanter_flexor,VProN,trochanter_flex,28,left_t1,VProN,coxa
+720575941583665630,IN04B101,720575941561204626,Fe reductor MN,3,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941583665630,IN04B101,720575941568724980,Tr flexor MN,3,trochanter_flexor,VProN,trochanter_flex,26,left_t1,VProN,coxa
+720575941583665630,IN04B101,720575941582911865,Tergopleural/Pleural promotor MN,3,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941583665630,IN04B101,720575941668683687,Tergopleural/Pleural promotor MN,4,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941583665630,IN04B101,720575941720492346,Ta levator MN,1,tarsus_retro_depressor,medial,tarsus_depress_medial,64,left_t1,ProLN,tibia
+720575941585902470,IN04B041,720575941455787245,Sternal anterior rotator MN,1,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941585902470,IN04B041,720575941461333648,Tergotr. MN,1,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941585902470,IN04B041,720575941498960546,Tergopleural/Pleural promotor MN,2,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941585902470,IN04B041,720575941507031612,Sternotrochanter MN,2,sternotrochanter_extensor,_,trochanter_extend,17,left_t1,VProN,thorax
+720575941585902470,IN04B041,720575941508205185,Fe reductor MN,1,femur_reductor,tiny,femur_reduct,33,left_t1,ProLN,trochanter
+720575941585902470,IN04B041,720575941516874094,Sternotrochanter MN,9,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941585902470,IN04B041,720575941639506207,Tergotr. MN,2,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941585902470,IN04B041,720575941642303944,Tergotr. MN,2,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941585902470,IN04B041,720575941668683687,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941585902470,IN04B041,720575941720479034,,8,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941594370344,IN04B050,720575941402088304,Sternal posterior rotator MN,2,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941594370344,IN04B050,720575941408338862,Tergotr. MN,8,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941594370344,IN04B050,720575941411709073,,1,trochanter_extensor,LinJ,trochanter_extend,19,right_t1,ProLN,coxa
+720575941594370344,IN04B050,720575941460703245,Fe reductor MN,3,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941594370344,IN04B050,720575941483515389,Sternotrochanter MN,7,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941594370344,IN04B050,720575941486064962,Fe reductor MN,7,femur_reductor,_,femur_reduct,35,left_t1,ProLN,trochanter
+720575941594370344,IN04B050,720575941494164864,Pleural remotor/abductor MN,12,pleural_remotor_and_abductor,_,coxa_posterior,8,left_t1,ProAN,thorax
+720575941594370344,IN04B050,720575941506261538,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941594370344,IN04B050,720575941507031612,Sternotrochanter MN,2,sternotrochanter_extensor,_,trochanter_extend,17,left_t1,VProN,thorax
+720575941594370344,IN04B050,720575941508205185,Fe reductor MN,1,femur_reductor,tiny,femur_reduct,33,left_t1,ProLN,trochanter
+720575941594370344,IN04B050,720575941516874094,Sternotrochanter MN,7,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941594370344,IN04B050,720575941518133464,Sternal posterior rotator MN,6,sternal_posterior_rotator,_,coxa_posterior,9,left_t1,ProAN,thorax
+720575941594370344,IN04B050,720575941527847608,Sternal adductor MN,6,sternal_adductor,_,coxa_rotate_adduct,6,left_t1,ProAN,thorax
+720575941594370344,IN04B050,720575941531923147,Sternal anterior rotator MN,11,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941594370344,IN04B050,720575941561204626,Fe reductor MN,3,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941594370344,IN04B050,720575941573516296,Tr flexor MN,1,accessory_trochanter_flexor,posterior_soma_ProLN,trochanter_flex,31,left_t1,ProLN,coxa
+720575941594370344,IN04B050,720575941582911865,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941594370344,IN04B050,720575941625808330,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,11,left_t1,ProAN,thorax
+720575941594370344,IN04B050,720575941639506207,Tergotr. MN,3,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941594370344,IN04B050,720575941642303944,Tergotr. MN,7,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941594370344,IN04B050,720575941720479034,,5,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941596695591,AN04B001,720575941402088304,Sternal posterior rotator MN,3,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941596695591,AN04B001,720575941442381738,Tr extensor MN,14,sternotrochanter_extensor,MesoLN_dorsal_3,trochanter_extend,10,left_t2,MesoLN,thorax
+720575941596695591,AN04B001,720575941458992031,Tr extensor MN,13,trochanter_extensor,_,trochanter_extend,15,left_t3,MetaLN,coxa
+720575941596695591,AN04B001,720575941461179859,Sternotrochanter MN,3,sternotrochanter_extensor,ventrolateral_ribbon,trochanter_extend,12,left_t3,MetaLN,thorax
+720575941596695591,AN04B001,720575941461333648,Tergotr. MN,1,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941596695591,AN04B001,720575941481634383,MNhl02,19,sternotrochanter_extensor,ventrolateral_ribbon,trochanter_extend,13,left_t3,MetaLN,thorax
+720575941596695591,AN04B001,720575941498960546,Tergopleural/Pleural promotor MN,2,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941596695591,AN04B001,720575941502849623,Sternotrochanter MN,2,trochanter_extensor,LinJ,trochanter_extend,14,left_t3,MetaLN,coxa
+720575941596695591,AN04B001,720575941505496610,MNml80,1,accessory_tibia_flexor,B,tibia_ta_flex_B,47,left_t2,MesoLN,femur
+720575941596695591,AN04B001,720575941507031612,Sternotrochanter MN,9,sternotrochanter_extensor,_,trochanter_extend,17,left_t1,VProN,thorax
+720575941596695591,AN04B001,720575941516874094,Sternotrochanter MN,20,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941596695591,AN04B001,720575941524746573,Tr flexor MN,1,trochanter_flexor,VProN,trochanter_flex,27,left_t1,VProN,coxa
+720575941596695591,AN04B001,720575941526615554,Sternotrochanter MN,2,accessory_tibia_flexor,B,tibia_ta_flex_B,46,left_t3,MetaLN,femur
+720575941596695591,AN04B001,720575941528662438,MNhl02,13,accessory_tibia_flexor,B,tibia_ta_flex_B,48,left_t3,MetaLN,femur
+720575941596695591,AN04B001,720575941548546696,,1,pleural_remotor_and_abductor,_,coxa_posterior,7,left_t1,ProAN,thorax
+720575941596695591,AN04B001,720575941549899892,MNhl02,1,tergotrochanter_extensor,MetaAN,trochanter_extend,10,left_t3,MetaAN,thorax
+720575941596695591,AN04B001,720575941568553330,Tr extensor MN,16,sternotrochanter_extensor,MesoLN_dorsal_3,trochanter_extend,12,left_t2,MesoLN,thorax
+720575941596695591,AN04B001,720575941578679121,Sternotrochanter MN,11,sternotrochanter_extensor,ventrolateral_ribbon,trochanter_extend,11,left_t3,MetaLN,thorax
+720575941596695591,AN04B001,720575941595151237,Tergotr. MN,1,sternotrochanter_extensor,MesoLN_dorsal_3,trochanter_extend,11,left_t2,MesoLN,thorax
+720575941596695591,AN04B001,720575941687653238,Tr extensor MN,23,trochanter_extensor,_,trochanter_extend,14,left_t2,MesoLN,coxa
+720575941596695591,AN04B001,720575941720479034,,9,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941604952685,IN04B031,720575941408338862,Tergotr. MN,1,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941604952685,IN04B031,720575941460703245,Fe reductor MN,1,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941604952685,IN04B031,720575941461333648,Tergotr. MN,1,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941604952685,IN04B031,720575941478577231,Ti extensor MN,18,tibia_extensor,SETi,tibia_extend,38,left_t1,ProLN,femur
+720575941604952685,IN04B031,720575941494164864,Pleural remotor/abductor MN,1,pleural_remotor_and_abductor,_,coxa_posterior,8,left_t1,ProAN,thorax
+720575941604952685,IN04B031,720575941498960546,Tergopleural/Pleural promotor MN,46,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941604952685,IN04B031,720575941506261538,Tergopleural/Pleural promotor MN,56,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941604952685,IN04B031,720575941516874094,Sternotrochanter MN,1,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941604952685,IN04B031,720575941518851694,Tr flexor MN,1,trochanter_flexor,ProAN,trochanter_flex,22,left_t1,ProAN,coxa
+720575941604952685,IN04B031,720575941524365337,ltm MN,1,long_tendon_muscle,A,ltm_A,56,left_t1,ProLN,ltm
+720575941604952685,IN04B031,720575941527458562,Tr flexor MN,1,trochanter_flexor,ProAN,trochanter_flex,25,left_t1,ProAN,coxa
+720575941604952685,IN04B031,720575941527847608,Sternal adductor MN,1,sternal_adductor,_,coxa_rotate_adduct,6,left_t1,ProAN,thorax
+720575941604952685,IN04B031,720575941582911865,Tergopleural/Pleural promotor MN,10,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941604952685,IN04B031,720575941583323358,Acc. ti flexor MN,1,accessory_tibia_flexor,C,tibia_ta_flex_C,55,left_t1,ProLN,femur
+720575941604952685,IN04B031,720575941639281525,Ti extensor MN,37,tibia_extensor,FETi,tibia_extend,39,left_t1,ProLN,femur
+720575941604952685,IN04B031,720575941668683687,Tergopleural/Pleural promotor MN,8,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941604952685,IN04B031,720575941720479034,,5,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941609044589,IN04B053,720575941455787245,Sternal anterior rotator MN,6,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941609044589,IN04B053,720575941460703245,Fe reductor MN,1,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941609044589,IN04B053,720575941478577231,Ti extensor MN,1,tibia_extensor,SETi,tibia_extend,38,left_t1,ProLN,femur
+720575941609044589,IN04B053,720575941483515389,Sternotrochanter MN,2,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941609044589,IN04B053,720575941498960546,Tergopleural/Pleural promotor MN,11,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941609044589,IN04B053,720575941506261538,Tergopleural/Pleural promotor MN,7,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941609044589,IN04B053,720575941507031612,Sternotrochanter MN,1,sternotrochanter_extensor,_,trochanter_extend,17,left_t1,VProN,thorax
+720575941609044589,IN04B053,720575941516874094,Sternotrochanter MN,3,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941609044589,IN04B053,720575941518133464,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,9,left_t1,ProAN,thorax
+720575941609044589,IN04B053,720575941524746573,Tr flexor MN,1,trochanter_flexor,VProN,trochanter_flex,27,left_t1,VProN,coxa
+720575941609044589,IN04B053,720575941527847608,Sternal adductor MN,4,sternal_adductor,_,coxa_rotate_adduct,6,left_t1,ProAN,thorax
+720575941609044589,IN04B053,720575941531923147,Sternal anterior rotator MN,1,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941609044589,IN04B053,720575941561204626,Fe reductor MN,10,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941609044589,IN04B053,720575941583323358,Acc. ti flexor MN,2,accessory_tibia_flexor,C,tibia_ta_flex_C,55,left_t1,ProLN,femur
+720575941609044589,IN04B053,720575941621725948,Ta depressor MN,2,tarsus_depressor,dipalpha_ventralU,tarsus_depress_ventralU,65,left_t1,ProLN,tibia
+720575941609044589,IN04B053,720575941627155238,Acc. ti flexor MN,1,accessory_tibia_flexor,B,tibia_ta_flex_B,53,left_t1,ProLN,femur
+720575941609044589,IN04B053,720575941642303944,Tergotr. MN,3,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941609044589,IN04B053,720575941668683687,Tergopleural/Pleural promotor MN,2,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941609044589,IN04B053,720575941720479034,,8,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941612517529,IN04B091,720575941406488494,Acc. ti flexor MN,2,accessory_tibia_flexor,A,tibia_ta_flex_A,46,left_t1,ProLN,femur
+720575941612517529,IN04B091,720575941450546857,Acc. ti flexor MN,2,accessory_tibia_flexor,A,tibia_ta_flex_A,48,left_t1,ProLN,femur
+720575941612517529,IN04B091,720575941460703245,Fe reductor MN,2,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941612517529,IN04B091,720575941464194902,Acc. ti flexor MN,5,accessory_tibia_flexor,B,tibia_ta_flex_B,54,left_t1,ProLN,femur
+720575941612517529,IN04B091,720575941479472258,Acc. ti flexor MN,5,accessory_tibia_flexor,B,tibia_ta_flex_B,52,left_t1,ProLN,femur
+720575941612517529,IN04B091,720575941481179066,Ti flexor MN,8,tibia_flexor,Fast,tibia_ta_flex_A,44,left_t1,ProLN,femur
+720575941612517529,IN04B091,720575941483515389,Sternotrochanter MN,11,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941612517529,IN04B091,720575941494164864,Pleural remotor/abductor MN,3,pleural_remotor_and_abductor,_,coxa_posterior,8,left_t1,ProAN,thorax
+720575941612517529,IN04B091,720575941497568199,Ti flexor MN,9,tibia_flexor,_,tibia_ta_flex_A,42,left_t1,ProLN,femur
+720575941612517529,IN04B091,720575941498960546,Tergopleural/Pleural promotor MN,5,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941612517529,IN04B091,720575941501929010,ltm MN,1,long_tendon_muscle,A,ltm_A,57,left_t1,ProLN,ltm
+720575941612517529,IN04B091,720575941506261538,Tergopleural/Pleural promotor MN,4,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941612517529,IN04B091,720575941507031612,Sternotrochanter MN,3,sternotrochanter_extensor,_,trochanter_extend,17,left_t1,VProN,thorax
+720575941612517529,IN04B091,720575941516874094,Sternotrochanter MN,1,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941612517529,IN04B091,720575941524365337,ltm MN,1,long_tendon_muscle,A,ltm_A,56,left_t1,ProLN,ltm
+720575941612517529,IN04B091,720575941531923147,Sternal anterior rotator MN,2,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941612517529,IN04B091,720575941542454876,Ti flexor MN,11,tibia_flexor,_,tibia_ta_flex_A,43,left_t1,ProLN,femur
+720575941612517529,IN04B091,720575941561977088,Acc. ti flexor MN,4,tarsus_depressor,B,tibia_ta_flex_B,66,left_t1,ProLN,tibia
+720575941612517529,IN04B091,720575941570833736,Acc. ti flexor MN,2,tarsus_depressor,B,tibia_ta_flex_B,67,left_t1,ProLN,tibia
+720575941612517529,IN04B091,720575941573516296,Tr flexor MN,1,accessory_trochanter_flexor,posterior_soma_ProLN,trochanter_flex,31,left_t1,ProLN,coxa
+720575941612517529,IN04B091,720575941582911865,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941612517529,IN04B091,720575941583323358,Acc. ti flexor MN,1,accessory_tibia_flexor,C,tibia_ta_flex_C,55,left_t1,ProLN,femur
+720575941612517529,IN04B091,720575941590872171,Acc. ti flexor MN,2,accessory_tibia_flexor,A,tibia_ta_flex_A,49,left_t1,ProLN,femur
+720575941612517529,IN04B091,720575941595856540,Acc. ti flexor MN,2,accessory_tibia_flexor,B,tibia_ta_flex_B,50,left_t1,ProLN,femur
+720575941612517529,IN04B091,720575941610029642,Acc. ti flexor MN,3,accessory_tibia_flexor,B,tibia_ta_flex_B,51,left_t1,ProLN,femur
+720575941612517529,IN04B091,720575941627155238,Acc. ti flexor MN,6,accessory_tibia_flexor,B,tibia_ta_flex_B,53,left_t1,ProLN,femur
+720575941612517529,IN04B091,720575941643180901,Acc. ti flexor MN,3,accessory_tibia_flexor,A,tibia_ta_flex_A,47,left_t1,ProLN,femur
+720575941612517529,IN04B091,720575941668683687,Tergopleural/Pleural promotor MN,2,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941612517529,IN04B091,720575941720479034,,6,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941621730300,IN04B094,720575941402088304,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941621730300,IN04B094,720575941450546857,Acc. ti flexor MN,1,accessory_tibia_flexor,A,tibia_ta_flex_A,48,left_t1,ProLN,femur
+720575941621730300,IN04B094,720575941460703245,Fe reductor MN,5,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941621730300,IN04B094,720575941461333648,Tergotr. MN,1,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941621730300,IN04B094,720575941464194902,Acc. ti flexor MN,8,accessory_tibia_flexor,B,tibia_ta_flex_B,54,left_t1,ProLN,femur
+720575941621730300,IN04B094,720575941479472258,Acc. ti flexor MN,10,accessory_tibia_flexor,B,tibia_ta_flex_B,52,left_t1,ProLN,femur
+720575941621730300,IN04B094,720575941481179066,Ti flexor MN,2,tibia_flexor,Fast,tibia_ta_flex_A,44,left_t1,ProLN,femur
+720575941621730300,IN04B094,720575941483515389,Sternotrochanter MN,10,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941621730300,IN04B094,720575941486064962,Fe reductor MN,1,femur_reductor,_,femur_reduct,35,left_t1,ProLN,trochanter
+720575941621730300,IN04B094,720575941488205769,Ti flexor MN,3,tibia_flexor,_,tibia_ta_flex_A,41,left_t1,ProLN,femur
+720575941621730300,IN04B094,720575941494164864,Pleural remotor/abductor MN,2,pleural_remotor_and_abductor,_,coxa_posterior,8,left_t1,ProAN,thorax
+720575941621730300,IN04B094,720575941497568199,Ti flexor MN,4,tibia_flexor,_,tibia_ta_flex_A,42,left_t1,ProLN,femur
+720575941621730300,IN04B094,720575941498960546,Tergopleural/Pleural promotor MN,13,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941621730300,IN04B094,720575941506261538,Tergopleural/Pleural promotor MN,11,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941621730300,IN04B094,720575941516874094,Sternotrochanter MN,1,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941621730300,IN04B094,720575941524365337,ltm MN,3,long_tendon_muscle,A,ltm_A,56,left_t1,ProLN,ltm
+720575941621730300,IN04B094,720575941531504357,Tr flexor MN,1,accessory_trochanter_flexor,posterior_soma_ProLN,trochanter_flex,30,left_t1,ProLN,coxa
+720575941621730300,IN04B094,720575941561204626,Fe reductor MN,1,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941621730300,IN04B094,720575941570833736,Acc. ti flexor MN,1,tarsus_depressor,B,tibia_ta_flex_B,67,left_t1,ProLN,tibia
+720575941621730300,IN04B094,720575941573516296,Tr flexor MN,1,accessory_trochanter_flexor,posterior_soma_ProLN,trochanter_flex,31,left_t1,ProLN,coxa
+720575941621730300,IN04B094,720575941590872171,Acc. ti flexor MN,1,accessory_tibia_flexor,A,tibia_ta_flex_A,49,left_t1,ProLN,femur
+720575941621730300,IN04B094,720575941595856540,Acc. ti flexor MN,2,accessory_tibia_flexor,B,tibia_ta_flex_B,50,left_t1,ProLN,femur
+720575941621730300,IN04B094,720575941610029642,Acc. ti flexor MN,2,accessory_tibia_flexor,B,tibia_ta_flex_B,51,left_t1,ProLN,femur
+720575941621730300,IN04B094,720575941621725948,Ta depressor MN,2,tarsus_depressor,dipalpha_ventralU,tarsus_depress_ventralU,65,left_t1,ProLN,tibia
+720575941621730300,IN04B094,720575941627155238,Acc. ti flexor MN,8,accessory_tibia_flexor,B,tibia_ta_flex_B,53,left_t1,ProLN,femur
+720575941621730300,IN04B094,720575941639281525,Ti extensor MN,1,tibia_extensor,FETi,tibia_extend,39,left_t1,ProLN,femur
+720575941621730300,IN04B094,720575941668683687,Tergopleural/Pleural promotor MN,11,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941621730300,IN04B094,720575941720479034,,1,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941625957019,IN04B081,720575941450546857,Acc. ti flexor MN,1,accessory_tibia_flexor,A,tibia_ta_flex_A,48,left_t1,ProLN,femur
+720575941625957019,IN04B081,720575941455787245,Sternal anterior rotator MN,28,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941625957019,IN04B081,720575941464194902,Acc. ti flexor MN,1,accessory_tibia_flexor,B,tibia_ta_flex_B,54,left_t1,ProLN,femur
+720575941625957019,IN04B081,720575941481179066,Ti flexor MN,2,tibia_flexor,Fast,tibia_ta_flex_A,44,left_t1,ProLN,femur
+720575941625957019,IN04B081,720575941498960546,Tergopleural/Pleural promotor MN,5,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941625957019,IN04B081,720575941506261538,Tergopleural/Pleural promotor MN,6,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941625957019,IN04B081,720575941524746573,Tr flexor MN,3,trochanter_flexor,VProN,trochanter_flex,27,left_t1,VProN,coxa
+720575941625957019,IN04B081,720575941527458562,Tr flexor MN,1,trochanter_flexor,ProAN,trochanter_flex,25,left_t1,ProAN,coxa
+720575941625957019,IN04B081,720575941527847608,Sternal adductor MN,1,sternal_adductor,_,coxa_rotate_adduct,6,left_t1,ProAN,thorax
+720575941625957019,IN04B081,720575941531923147,Sternal anterior rotator MN,54,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941625957019,IN04B081,720575941548546696,,1,pleural_remotor_and_abductor,_,coxa_posterior,7,left_t1,ProAN,thorax
+720575941625957019,IN04B081,720575941549009663,IN03A066,1,sternal_posterior_rotator,_,coxa_posterior,10,left_t1,ProAN,thorax
+720575941625957019,IN04B081,720575941561204626,Fe reductor MN,5,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941625957019,IN04B081,720575941627155238,Acc. ti flexor MN,1,accessory_tibia_flexor,B,tibia_ta_flex_B,53,left_t1,ProLN,femur
+720575941625957019,IN04B081,720575941639506207,Tergotr. MN,3,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941625957019,IN04B081,720575941642303944,Tergotr. MN,1,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941626065772,IN04B002,720575941498960546,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941626065772,IN04B002,720575941505496610,MNml80,1,accessory_tibia_flexor,B,tibia_ta_flex_B,47,left_t2,MesoLN,femur
+720575941629425132,IN04B111,720575941402088304,Sternal posterior rotator MN,3,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941629425132,IN04B111,720575941408338862,Tergotr. MN,9,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941629425132,IN04B111,720575941460703245,Fe reductor MN,9,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941629425132,IN04B111,720575941461333648,Tergotr. MN,1,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941629425132,IN04B111,720575941469052535,Fe reductor MN,1,femur_reductor,_,femur_reduct,34,left_t1,ProLN,trochanter
+720575941629425132,IN04B111,720575941483515389,Sternotrochanter MN,2,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941629425132,IN04B111,720575941486064962,Fe reductor MN,1,femur_reductor,_,femur_reduct,35,left_t1,ProLN,trochanter
+720575941629425132,IN04B111,720575941494164864,Pleural remotor/abductor MN,5,pleural_remotor_and_abductor,_,coxa_posterior,8,left_t1,ProAN,thorax
+720575941629425132,IN04B111,720575941498960546,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941629425132,IN04B111,720575941507031612,Sternotrochanter MN,3,sternotrochanter_extensor,_,trochanter_extend,17,left_t1,VProN,thorax
+720575941629425132,IN04B111,720575941516874094,Sternotrochanter MN,3,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941629425132,IN04B111,720575941531504357,Tr flexor MN,2,accessory_trochanter_flexor,posterior_soma_ProLN,trochanter_flex,30,left_t1,ProLN,coxa
+720575941629425132,IN04B111,720575941561204626,Fe reductor MN,13,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941629425132,IN04B111,720575941583323358,Acc. ti flexor MN,3,accessory_tibia_flexor,C,tibia_ta_flex_C,55,left_t1,ProLN,femur
+720575941629425132,IN04B111,720575941608273226,Fe reductor MN,2,femur_reductor,_,femur_reduct,35,right_t1,ProLN,trochanter
+720575941629425132,IN04B111,720575941625808330,Sternal posterior rotator MN,5,sternal_posterior_rotator,_,coxa_posterior,11,left_t1,ProAN,thorax
+720575941629425132,IN04B111,720575941642303944,Tergotr. MN,2,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941629425132,IN04B111,720575941720479034,,12,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941631875525,IN04B102,720575941402088304,Sternal posterior rotator MN,3,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941631875525,IN04B102,720575941408338862,Tergotr. MN,22,tergotrochanter_extensor,_,trochanter_extend,14,left_t1,VProN,thorax
+720575941631875525,IN04B102,720575941435830546,ltm1-tibia MN,3,long_tendon_muscle,B_femur,ltm_B,59,left_t1,ProLN,ltm
+720575941631875525,IN04B102,720575941455787245,Sternal anterior rotator MN,5,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941631875525,IN04B102,720575941461333648,Tergotr. MN,27,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941631875525,IN04B102,720575941481179066,Ti flexor MN,5,tibia_flexor,Fast,tibia_ta_flex_A,44,left_t1,ProLN,femur
+720575941631875525,IN04B102,720575941497568199,Ti flexor MN,4,tibia_flexor,_,tibia_ta_flex_A,42,left_t1,ProLN,femur
+720575941631875525,IN04B102,720575941507031612,Sternotrochanter MN,1,sternotrochanter_extensor,_,trochanter_extend,17,left_t1,VProN,thorax
+720575941631875525,IN04B102,720575941516874094,Sternotrochanter MN,5,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941631875525,IN04B102,720575941524748877,ltm1-tibia MN,2,long_tendon_muscle,B_femur,ltm_B,63,left_t1,ProLN,ltm
+720575941631875525,IN04B102,720575941527458562,Tr flexor MN,1,trochanter_flexor,ProAN,trochanter_flex,25,left_t1,ProAN,coxa
+720575941631875525,IN04B102,720575941542454876,Ti flexor MN,8,tibia_flexor,_,tibia_ta_flex_A,43,left_t1,ProLN,femur
+720575941631875525,IN04B102,720575941639506207,Tergotr. MN,5,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941631875525,IN04B102,720575941642303944,Tergotr. MN,31,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941631875525,IN04B102,720575941643180901,Acc. ti flexor MN,2,accessory_tibia_flexor,A,tibia_ta_flex_A,47,left_t1,ProLN,femur
+720575941631875525,IN04B102,720575941667370739,Ti flexor MN,7,tibia_flexor,_,tibia_ta_flex_A,40,left_t1,ProLN,femur
+720575941631875525,IN04B102,720575941720479034,,3,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941638178421,IN04B094,720575941455787245,Sternal anterior rotator MN,1,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941638178421,IN04B094,720575941460703245,Fe reductor MN,12,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941638178421,IN04B094,720575941464194902,Acc. ti flexor MN,2,accessory_tibia_flexor,B,tibia_ta_flex_B,54,left_t1,ProLN,femur
+720575941638178421,IN04B094,720575941469052535,Fe reductor MN,4,femur_reductor,_,femur_reduct,34,left_t1,ProLN,trochanter
+720575941638178421,IN04B094,720575941478577231,Ti extensor MN,5,tibia_extensor,SETi,tibia_extend,38,left_t1,ProLN,femur
+720575941638178421,IN04B094,720575941483515389,Sternotrochanter MN,4,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941638178421,IN04B094,720575941486064962,Fe reductor MN,7,femur_reductor,_,femur_reduct,35,left_t1,ProLN,trochanter
+720575941638178421,IN04B094,720575941494164864,Pleural remotor/abductor MN,1,pleural_remotor_and_abductor,_,coxa_posterior,8,left_t1,ProAN,thorax
+720575941638178421,IN04B094,720575941497568199,Ti flexor MN,1,tibia_flexor,_,tibia_ta_flex_A,42,left_t1,ProLN,femur
+720575941638178421,IN04B094,720575941498960546,Tergopleural/Pleural promotor MN,34,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941638178421,IN04B094,720575941506261538,Tergopleural/Pleural promotor MN,24,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941638178421,IN04B094,720575941531923147,Sternal anterior rotator MN,1,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941638178421,IN04B094,720575941561204626,Fe reductor MN,9,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941638178421,IN04B094,720575941582911865,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941638178421,IN04B094,720575941595856540,Acc. ti flexor MN,1,accessory_tibia_flexor,B,tibia_ta_flex_B,50,left_t1,ProLN,femur
+720575941638178421,IN04B094,720575941611361811,Ta depressor MN,1,tarsus_levator,D,tibia_ta_flex_C,68,left_t1,ProLN,tibia
+720575941638178421,IN04B094,720575941621725948,Ta depressor MN,4,tarsus_depressor,dipalpha_ventralU,tarsus_depress_ventralU,65,left_t1,ProLN,tibia
+720575941638178421,IN04B094,720575941627155238,Acc. ti flexor MN,1,accessory_tibia_flexor,B,tibia_ta_flex_B,53,left_t1,ProLN,femur
+720575941638178421,IN04B094,720575941639281525,Ti extensor MN,1,tibia_extensor,FETi,tibia_extend,39,left_t1,ProLN,femur
+720575941638178421,IN04B094,720575941668683687,Tergopleural/Pleural promotor MN,17,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941638178421,IN04B094,720575941720479034,,4,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941638343797,IN04B039,720575941478577231,Ti extensor MN,1,tibia_extensor,SETi,tibia_extend,38,left_t1,ProLN,femur
+720575941638343797,IN04B039,720575941483515389,Sternotrochanter MN,6,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941638343797,IN04B039,720575941494164864,Pleural remotor/abductor MN,16,pleural_remotor_and_abductor,_,coxa_posterior,8,left_t1,ProAN,thorax
+720575941638343797,IN04B039,720575941498960546,Tergopleural/Pleural promotor MN,15,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941638343797,IN04B039,720575941506261538,Tergopleural/Pleural promotor MN,17,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941638343797,IN04B039,720575941508205185,Fe reductor MN,1,femur_reductor,tiny,femur_reduct,33,left_t1,ProLN,trochanter
+720575941638343797,IN04B039,720575941516874094,Sternotrochanter MN,2,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941638343797,IN04B039,720575941518133464,Sternal posterior rotator MN,4,sternal_posterior_rotator,_,coxa_posterior,9,left_t1,ProAN,thorax
+720575941638343797,IN04B039,720575941518851694,Tr flexor MN,2,trochanter_flexor,ProAN,trochanter_flex,22,left_t1,ProAN,coxa
+720575941638343797,IN04B039,720575941527847608,Sternal adductor MN,1,sternal_adductor,_,coxa_rotate_adduct,6,left_t1,ProAN,thorax
+720575941638343797,IN04B039,720575941561204626,Fe reductor MN,1,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941638343797,IN04B039,720575941573516296,Tr flexor MN,2,accessory_trochanter_flexor,posterior_soma_ProLN,trochanter_flex,31,left_t1,ProLN,coxa
+720575941638343797,IN04B039,720575941582911865,Tergopleural/Pleural promotor MN,13,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941638343797,IN04B039,720575941583323358,Acc. ti flexor MN,1,accessory_tibia_flexor,C,tibia_ta_flex_C,55,left_t1,ProLN,femur
+720575941638343797,IN04B039,720575941625808330,Sternal posterior rotator MN,6,sternal_posterior_rotator,_,coxa_posterior,11,left_t1,ProAN,thorax
+720575941638343797,IN04B039,720575941639506207,Tergotr. MN,1,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941638343797,IN04B039,720575941642303944,Tergotr. MN,2,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941638343797,IN04B039,720575941643180901,Acc. ti flexor MN,1,accessory_tibia_flexor,A,tibia_ta_flex_A,47,left_t1,ProLN,femur
+720575941638343797,IN04B039,720575941668683687,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941638343797,IN04B039,720575941720479034,,36,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941644774305,IN04B020,720575941402088304,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941644774305,IN04B020,720575941469052535,Fe reductor MN,1,femur_reductor,_,femur_reduct,34,left_t1,ProLN,trochanter
+720575941644774305,IN04B020,720575941478577231,Ti extensor MN,1,tibia_extensor,SETi,tibia_extend,38,left_t1,ProLN,femur
+720575941644774305,IN04B020,720575941483515389,Sternotrochanter MN,1,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941644774305,IN04B020,720575941494164864,Pleural remotor/abductor MN,34,pleural_remotor_and_abductor,_,coxa_posterior,8,left_t1,ProAN,thorax
+720575941644774305,IN04B020,720575941498960546,Tergopleural/Pleural promotor MN,7,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941644774305,IN04B020,720575941506261538,Tergopleural/Pleural promotor MN,2,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941644774305,IN04B020,720575941507031612,Sternotrochanter MN,5,sternotrochanter_extensor,_,trochanter_extend,17,left_t1,VProN,thorax
+720575941644774305,IN04B020,720575941518133464,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,9,left_t1,ProAN,thorax
+720575941644774305,IN04B020,720575941527847608,Sternal adductor MN,1,sternal_adductor,_,coxa_rotate_adduct,6,left_t1,ProAN,thorax
+720575941644774305,IN04B020,720575941531504357,Tr flexor MN,1,accessory_trochanter_flexor,posterior_soma_ProLN,trochanter_flex,30,left_t1,ProLN,coxa
+720575941644774305,IN04B020,720575941549009663,IN03A066,1,sternal_posterior_rotator,_,coxa_posterior,10,left_t1,ProAN,thorax
+720575941644774305,IN04B020,720575941561204626,Fe reductor MN,2,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941644774305,IN04B020,720575941563973174,Fe reductor MN,1,femur_reductor,tiny,femur_reduct,32,left_t1,ProLN,trochanter
+720575941644774305,IN04B020,720575941611361811,Ta depressor MN,1,tarsus_levator,D,tibia_ta_flex_C,68,left_t1,ProLN,tibia
+720575941644774305,IN04B020,720575941621725948,Ta depressor MN,8,tarsus_depressor,dipalpha_ventralU,tarsus_depress_ventralU,65,left_t1,ProLN,tibia
+720575941644774305,IN04B020,720575941625808330,Sternal posterior rotator MN,19,sternal_posterior_rotator,_,coxa_posterior,11,left_t1,ProAN,thorax
+720575941644774305,IN04B020,720575941639281525,Ti extensor MN,2,tibia_extensor,FETi,tibia_extend,39,left_t1,ProLN,femur
+720575941644774305,IN04B020,720575941642303944,Tergotr. MN,1,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941644774305,IN04B020,720575941668683687,Tergopleural/Pleural promotor MN,2,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941644774305,IN04B020,720575941720492346,Ta levator MN,1,tarsus_retro_depressor,medial,tarsus_depress_medial,64,left_t1,ProLN,tibia
+720575941645255880,IN04B086,720575941402088304,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941645255880,IN04B086,720575941455787245,Sternal anterior rotator MN,8,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941645255880,IN04B086,720575941460703245,Fe reductor MN,7,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941645255880,IN04B086,720575941469052535,Fe reductor MN,2,femur_reductor,_,femur_reduct,34,left_t1,ProLN,trochanter
+720575941645255880,IN04B086,720575941486064962,Fe reductor MN,4,femur_reductor,_,femur_reduct,35,left_t1,ProLN,trochanter
+720575941645255880,IN04B086,720575941494164864,Pleural remotor/abductor MN,1,pleural_remotor_and_abductor,_,coxa_posterior,8,left_t1,ProAN,thorax
+720575941645255880,IN04B086,720575941498960546,Tergopleural/Pleural promotor MN,45,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941645255880,IN04B086,720575941506261538,Tergopleural/Pleural promotor MN,35,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941645255880,IN04B086,720575941508205185,Fe reductor MN,1,femur_reductor,tiny,femur_reduct,33,left_t1,ProLN,trochanter
+720575941645255880,IN04B086,720575941531923147,Sternal anterior rotator MN,2,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941645255880,IN04B086,720575941561204626,Fe reductor MN,21,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941645255880,IN04B086,720575941582911865,Tergopleural/Pleural promotor MN,16,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941645255880,IN04B086,720575941668683687,Tergopleural/Pleural promotor MN,21,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941645255880,IN04B086,720575941720479034,,4,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941652547601,IN04B015,720575941455787245,Sternal anterior rotator MN,89,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941652547601,IN04B015,720575941460703245,Fe reductor MN,5,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941652547601,IN04B015,720575941486064962,Fe reductor MN,4,femur_reductor,_,femur_reduct,35,left_t1,ProLN,trochanter
+720575941652547601,IN04B015,720575941498960546,Tergopleural/Pleural promotor MN,17,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941652547601,IN04B015,720575941506261538,Tergopleural/Pleural promotor MN,46,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941652547601,IN04B015,720575941508205185,Fe reductor MN,1,femur_reductor,tiny,femur_reduct,33,left_t1,ProLN,trochanter
+720575941652547601,IN04B015,720575941518133464,Sternal posterior rotator MN,1,sternal_posterior_rotator,_,coxa_posterior,9,left_t1,ProAN,thorax
+720575941652547601,IN04B015,720575941527847608,Sternal adductor MN,4,sternal_adductor,_,coxa_rotate_adduct,6,left_t1,ProAN,thorax
+720575941652547601,IN04B015,720575941531923147,Sternal anterior rotator MN,73,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941652547601,IN04B015,720575941536923624,Tr flexor MN,3,trochanter_flexor,ProAN,trochanter_flex,24,left_t1,ProAN,coxa
+720575941652547601,IN04B015,720575941542454876,Ti flexor MN,1,tibia_flexor,_,tibia_ta_flex_A,43,left_t1,ProLN,femur
+720575941652547601,IN04B015,720575941551356570,Tr flexor MN,11,trochanter_flexor,VProN,trochanter_flex,28,left_t1,VProN,coxa
+720575941652547601,IN04B015,720575941561204626,Fe reductor MN,16,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941652547601,IN04B015,720575941568724980,Tr flexor MN,3,trochanter_flexor,VProN,trochanter_flex,26,left_t1,VProN,coxa
+720575941652547601,IN04B015,720575941582911865,Tergopleural/Pleural promotor MN,20,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941652547601,IN04B015,720575941668683687,Tergopleural/Pleural promotor MN,12,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941652547601,IN04B015,720575941720479034,,1,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
+720575941656100176,IN04B081,720575941402088304,Sternal posterior rotator MN,2,sternal_posterior_rotator,_,coxa_posterior,12,left_t1,ProAN,thorax
+720575941656100176,IN04B081,720575941455787245,Sternal anterior rotator MN,59,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941656100176,IN04B081,720575941460703245,Fe reductor MN,1,femur_reductor,_,femur_reduct,36,left_t1,ProLN,trochanter
+720575941656100176,IN04B081,720575941464194902,Acc. ti flexor MN,2,accessory_tibia_flexor,B,tibia_ta_flex_B,54,left_t1,ProLN,femur
+720575941656100176,IN04B081,720575941479472258,Acc. ti flexor MN,1,accessory_tibia_flexor,B,tibia_ta_flex_B,52,left_t1,ProLN,femur
+720575941656100176,IN04B081,720575941486064962,Fe reductor MN,1,femur_reductor,_,femur_reduct,35,left_t1,ProLN,trochanter
+720575941656100176,IN04B081,720575941494164864,Pleural remotor/abductor MN,5,pleural_remotor_and_abductor,_,coxa_posterior,8,left_t1,ProAN,thorax
+720575941656100176,IN04B081,720575941498960546,Tergopleural/Pleural promotor MN,6,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941656100176,IN04B081,720575941506261538,Tergopleural/Pleural promotor MN,7,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941656100176,IN04B081,720575941527847608,Sternal adductor MN,3,sternal_adductor,_,coxa_rotate_adduct,6,left_t1,ProAN,thorax
+720575941656100176,IN04B081,720575941531923147,Sternal anterior rotator MN,48,sternal_anterior_rotator,_,coxa_rotate_adduct,4,left_t1,VProN,thorax
+720575941656100176,IN04B081,720575941549009663,IN03A066,1,sternal_posterior_rotator,_,coxa_posterior,10,left_t1,ProAN,thorax
+720575941656100176,IN04B081,720575941561204626,Fe reductor MN,3,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941656100176,IN04B081,720575941582911865,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,1,left_t1,DProN,thorax
+720575941656100176,IN04B081,720575941639506207,Tergotr. MN,1,tergotrochanter_extensor,_,trochanter_extend,13,left_t1,VProN,thorax
+720575941690789851,IN04B094,720575941455787245,Sternal anterior rotator MN,1,sternal_anterior_rotator,_,coxa_rotate_adduct,5,left_t1,VProN,thorax
+720575941690789851,IN04B094,720575941461333648,Tergotr. MN,2,tergotrochanter_extensor,_,trochanter_extend,16,left_t1,VProN,thorax
+720575941690789851,IN04B094,720575941464194902,Acc. ti flexor MN,1,accessory_tibia_flexor,B,tibia_ta_flex_B,54,left_t1,ProLN,femur
+720575941690789851,IN04B094,720575941478577231,Ti extensor MN,9,tibia_extensor,SETi,tibia_extend,38,left_t1,ProLN,femur
+720575941690789851,IN04B094,720575941483515389,Sternotrochanter MN,2,trochanter_extensor,LinJ,trochanter_extend,19,left_t1,ProLN,coxa
+720575941690789851,IN04B094,720575941498960546,Tergopleural/Pleural promotor MN,3,tergopleural_promotor_pleural_promotor,_,coxa_promote,3,left_t1,DProN,thorax
+720575941690789851,IN04B094,720575941506261538,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,2,left_t1,DProN,thorax
+720575941690789851,IN04B094,720575941516874094,Sternotrochanter MN,3,sternotrochanter_extensor,_,trochanter_extend,18,left_t1,VProN,thorax
+720575941690789851,IN04B094,720575941561204626,Fe reductor MN,2,femur_reductor,_,femur_reduct,37,left_t1,ProLN,trochanter
+720575941690789851,IN04B094,720575941621725948,Ta depressor MN,1,tarsus_depressor,dipalpha_ventralU,tarsus_depress_ventralU,65,left_t1,ProLN,tibia
+720575941690789851,IN04B094,720575941639281525,Ti extensor MN,2,tibia_extensor,FETi,tibia_extend,39,left_t1,ProLN,femur
+720575941690789851,IN04B094,720575941642303944,Tergotr. MN,1,tergotrochanter_extensor,_,trochanter_extend,15,left_t1,VProN,thorax
+720575941690789851,IN04B094,720575941668683687,Tergopleural/Pleural promotor MN,1,tergopleural_promotor_pleural_promotor,_,coxa_promote,0,left_t1,DProN,thorax
+720575941690789851,IN04B094,720575941720479034,,19,trochanter_extensor,_,trochanter_extend,20,left_t1,ProLN,coxa
