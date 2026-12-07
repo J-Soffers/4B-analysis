@@ -1,0 +1,7 @@
+root_id_v933_left,muscle,mn_identifier,order_left,root_id_v933_right,order_right,same_order
+720575941435278350,trochanter_extensor,LinJ,13,720575941443799643,13,True
+720575941613602025,tibia_extensor,SETi,31,720575941605982393,32,False
+720575941572036852,tibia_extensor,FETi,32,720575941613635049,31,False
+720575941416842129,accessory_tibia_flexor,C,48,720575941598334065,49,False
+720575941598254705,tarsus_depressor,dipalpha_ventralU,57,720575941461188336,58,False
+720575941444309967,tarsus_levator,D_reductor,62,720575941441846751,62,True

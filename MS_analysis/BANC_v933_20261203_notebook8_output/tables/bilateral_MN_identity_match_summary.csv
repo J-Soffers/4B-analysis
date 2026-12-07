@@ -1,0 +1,4 @@
+segment,total_left_MNs,total_right_MNs,matched_pairs,matched_MNs,percent_MNs_matched,same_order,different_order
+T1,69,70,9,18,12.949640287769784,4,5
+T2,63,63,6,12,9.523809523809524,2,4
+T3,62,63,10,20,16.0,6,4

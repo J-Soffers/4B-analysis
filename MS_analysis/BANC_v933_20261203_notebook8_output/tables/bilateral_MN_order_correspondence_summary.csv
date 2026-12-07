@@ -1,0 +1,4 @@
+segment,total_left_MNs,total_right_MNs,unique_orders,one_to_one_pairs,validated_pairs,unmatched_orders,duplicate_orders,muscle_mismatches
+T1,69,70,70,69,66,1,0,3
+T2,63,63,63,63,60,0,0,3
+T3,62,63,63,62,58,1,0,4

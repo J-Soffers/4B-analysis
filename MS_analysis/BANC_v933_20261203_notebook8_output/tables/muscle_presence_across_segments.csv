@@ -1,0 +1,24 @@
+Muscle identity,T1,T2,T3
+tergopleural_promotor_pleural_promotor,True,False,False
+pleural_promotor,False,False,True
+sternal_promotor,False,True,True
+sternal_anterior_rotator,True,False,False
+sternal_adductor,True,False,False
+pleural_remotor,False,False,True
+pleural_remotor_and_abductor,True,False,False
+sternal_remotor,False,True,True
+sternal_posterior_rotator,True,False,False
+tergotrochanter_extensor,True,True,True
+sternotrochanter_extensor,True,True,True
+trochanter_extensor,True,True,True
+pleural_trochanter_flexor,False,True,False
+trochanter_flexor,True,True,True
+accessory_trochanter_flexor,True,True,True
+femur_reductor,True,True,True
+tibia_extensor,True,True,True
+tibia_flexor,True,True,True
+accessory_tibia_flexor,True,True,True
+long_tendon_muscle,True,True,True
+tarsus_depressor,True,True,True
+tarsus_retro_depressor,True,False,False
+tarsus_levator,True,True,True
