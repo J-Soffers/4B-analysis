@@ -1,7 +1,0 @@
-Neuromere,04B_neurons,04B_contacting_MNs,MN_targets,MN_connections,Total_output_synapses,MN_output_synapses,Percent_output_to_MNs,MN_targets_without_MANC_name
-T1_left,79,76,91,1354,190881,9173,4.81,3
-T1_right,80,80,98,1502,176894,11016,6.23,6
-T2_left,78,76,92,1244,175899,7528,4.28,4
-T2_right,77,76,107,1406,187710,8774,4.67,4
-T3_left,80,80,97,1581,186069,11369,6.11,12
-T3_right,79,79,96,1392,157791,8617,5.46,4
